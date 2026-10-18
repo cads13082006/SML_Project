@@ -1,0 +1,670 @@
+{
+  "2022_held_out": {
+    "persistence": {
+      "dataset": "2022_held_out",
+      "overall_accuracy": 61.68,
+      "balanced_accuracy": 59.25,
+      "macro_f1": 0.5893,
+      "cm": [
+        [
+          116,
+          89,
+          7,
+          5,
+          0,
+          0
+        ],
+        [
+          99,
+          1139,
+          389,
+          45,
+          10,
+          0
+        ],
+        [
+          12,
+          444,
+          1876,
+          590,
+          89,
+          2
+        ],
+        [
+          1,
+          22,
+          644,
+          2125,
+          663,
+          34
+        ],
+        [
+          0,
+          0,
+          57,
+          706,
+          1451,
+          183
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          202,
+          213
+        ]
+      ],
+      "good_recall": 53.46,
+      "good_precision": 50.88,
+      "good_f1": 0.5213,
+      "good_support": 217.0,
+      "satisfactory_recall": 67.72,
+      "satisfactory_precision": 67.24,
+      "satisfactory_f1": 0.6748,
+      "satisfactory_support": 1682.0,
+      "moderate_recall": 62.26,
+      "moderate_precision": 63.1,
+      "moderate_f1": 0.6268,
+      "moderate_support": 3013.0,
+      "poor_recall": 60.91,
+      "poor_precision": 61.12,
+      "poor_f1": 0.6101,
+      "poor_support": 3489.0,
+      "very_poor_recall": 60.53,
+      "very_poor_precision": 60.08,
+      "very_poor_f1": 0.6031,
+      "very_poor_support": 2397.0,
+      "severe_recall": 50.59,
+      "severe_precision": 49.31,
+      "severe_f1": 0.4994,
+      "severe_support": 421.0,
+      "mae": 37.75,
+      "rmse": 52.49,
+      "r2": 0.7459
+    },
+    "v3_regressor_standard": {
+      "dataset": "2022_held_out",
+      "overall_accuracy": 63.35,
+      "balanced_accuracy": 49.86,
+      "macro_f1": 0.5231,
+      "cm": [
+        [
+          17,
+          180,
+          15,
+          5,
+          0,
+          0
+        ],
+        [
+          12,
+          1054,
+          544,
+          69,
+          3,
+          0
+        ],
+        [
+          0,
+          314,
+          1955,
+          695,
+          49,
+          0
+        ],
+        [
+          0,
+          2,
+          579,
+          2459,
+          425,
+          24
+        ],
+        [
+          0,
+          0,
+          51,
+          805,
+          1491,
+          50
+        ],
+        [
+          0,
+          0,
+          1,
+          8,
+          281,
+          131
+        ]
+      ],
+      "good_recall": 7.83,
+      "good_precision": 58.62,
+      "good_f1": 0.1382,
+      "good_support": 217.0,
+      "satisfactory_recall": 62.66,
+      "satisfactory_precision": 68.0,
+      "satisfactory_f1": 0.6522,
+      "satisfactory_support": 1682.0,
+      "moderate_recall": 64.89,
+      "moderate_precision": 62.16,
+      "moderate_f1": 0.6349,
+      "moderate_support": 3013.0,
+      "poor_recall": 70.48,
+      "poor_precision": 60.85,
+      "poor_f1": 0.6531,
+      "poor_support": 3489.0,
+      "very_poor_recall": 62.2,
+      "very_poor_precision": 66.3,
+      "very_poor_f1": 0.6418,
+      "very_poor_support": 2397.0,
+      "severe_recall": 31.12,
+      "severe_precision": 63.9,
+      "severe_f1": 0.4185,
+      "severe_support": 421.0,
+      "mae": 35.36,
+      "rmse": 48.16,
+      "r2": 0.7861
+    },
+    "v3_regressor_advisory_tau375": {
+      "dataset": "2022_held_out",
+      "overall_accuracy": 62.87,
+      "balanced_accuracy": 53.67,
+      "macro_f1": 0.5373,
+      "cm": [
+        [
+          17,
+          180,
+          15,
+          5,
+          0,
+          0
+        ],
+        [
+          12,
+          1054,
+          544,
+          69,
+          3,
+          0
+        ],
+        [
+          0,
+          314,
+          1955,
+          695,
+          40,
+          9
+        ],
+        [
+          0,
+          2,
+          579,
+          2459,
+          406,
+          43
+        ],
+        [
+          0,
+          0,
+          51,
+          805,
+          1309,
+          232
+        ],
+        [
+          0,
+          0,
+          1,
+          8,
+          153,
+          259
+        ]
+      ],
+      "good_recall": 7.83,
+      "good_precision": 58.62,
+      "good_f1": 0.1382,
+      "good_support": 217.0,
+      "satisfactory_recall": 62.66,
+      "satisfactory_precision": 68.0,
+      "satisfactory_f1": 0.6522,
+      "satisfactory_support": 1682.0,
+      "moderate_recall": 64.89,
+      "moderate_precision": 62.16,
+      "moderate_f1": 0.6349,
+      "moderate_support": 3013.0,
+      "poor_recall": 70.48,
+      "poor_precision": 60.85,
+      "poor_f1": 0.6531,
+      "poor_support": 3489.0,
+      "very_poor_recall": 54.61,
+      "very_poor_precision": 68.5,
+      "very_poor_f1": 0.6077,
+      "very_poor_support": 2397.0,
+      "severe_recall": 61.52,
+      "severe_precision": 47.7,
+      "severe_f1": 0.5373,
+      "severe_support": 421.0,
+      "mae": 35.36,
+      "rmse": 48.16,
+      "r2": 0.7861
+    },
+    "c9_dual_head": {
+      "dataset": "2022_held_out",
+      "overall_accuracy": 62.41,
+      "balanced_accuracy": 57.74,
+      "macro_f1": 0.5736,
+      "cm": [
+        [
+          70,
+          136,
+          6,
+          5,
+          0,
+          0
+        ],
+        [
+          98,
+          1229,
+          284,
+          66,
+          5,
+          0
+        ],
+        [
+          8,
+          595,
+          1706,
+          639,
+          58,
+          7
+        ],
+        [
+          0,
+          6,
+          612,
+          2301,
+          529,
+          41
+        ],
+        [
+          0,
+          0,
+          59,
+          699,
+          1452,
+          187
+        ],
+        [
+          0,
+          0,
+          1,
+          7,
+          169,
+          244
+        ]
+      ],
+      "good_recall": 32.26,
+      "good_precision": 39.77,
+      "good_f1": 0.3562,
+      "good_support": 217.0,
+      "satisfactory_recall": 73.07,
+      "satisfactory_precision": 62.51,
+      "satisfactory_f1": 0.6738,
+      "satisfactory_support": 1682.0,
+      "moderate_recall": 56.62,
+      "moderate_precision": 63.94,
+      "moderate_f1": 0.6006,
+      "moderate_support": 3013.0,
+      "poor_recall": 65.95,
+      "poor_precision": 61.9,
+      "poor_f1": 0.6386,
+      "poor_support": 3489.0,
+      "very_poor_recall": 60.58,
+      "very_poor_precision": 65.61,
+      "very_poor_f1": 0.6299,
+      "very_poor_support": 2397.0,
+      "severe_recall": 57.96,
+      "severe_precision": 50.94,
+      "severe_f1": 0.5422,
+      "severe_support": 421.0,
+      "mae": 35.36,
+      "rmse": 48.16,
+      "r2": 0.7861
+    }
+  },
+  "2023_historical_benchmark": {
+    "persistence": {
+      "dataset": "2023_benchmark",
+      "overall_accuracy": 62.42,
+      "balanced_accuracy": 58.84,
+      "macro_f1": 0.5903,
+      "cm": [
+        [
+          59,
+          60,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          63,
+          1038,
+          479,
+          34,
+          0,
+          0
+        ],
+        [
+          2,
+          501,
+          2874,
+          644,
+          97,
+          6
+        ],
+        [
+          0,
+          16,
+          690,
+          1334,
+          437,
+          39
+        ],
+        [
+          0,
+          0,
+          67,
+          507,
+          1259,
+          270
+        ],
+        [
+          0,
+          0,
+          5,
+          27,
+          298,
+          496
+        ]
+      ],
+      "good_recall": 46.09,
+      "good_precision": 47.58,
+      "good_f1": 0.4683,
+      "good_support": 128.0,
+      "satisfactory_recall": 64.31,
+      "satisfactory_precision": 64.27,
+      "satisfactory_f1": 0.6429,
+      "satisfactory_support": 1614.0,
+      "moderate_recall": 69.69,
+      "moderate_precision": 69.69,
+      "moderate_f1": 0.6969,
+      "moderate_support": 4124.0,
+      "poor_recall": 53.02,
+      "poor_precision": 52.4,
+      "poor_f1": 0.5271,
+      "poor_support": 2516.0,
+      "very_poor_recall": 59.87,
+      "very_poor_precision": 60.21,
+      "very_poor_f1": 0.6004,
+      "very_poor_support": 2103.0,
+      "severe_recall": 60.05,
+      "severe_precision": 61.16,
+      "severe_f1": 0.606,
+      "severe_support": 826.0,
+      "mae": 38.46,
+      "rmse": 54.05,
+      "r2": 0.7649
+    },
+    "v3_regressor_standard": {
+      "dataset": "2023_benchmark",
+      "overall_accuracy": 65.16,
+      "balanced_accuracy": 51.73,
+      "macro_f1": 0.5394,
+      "cm": [
+        [
+          7,
+          109,
+          11,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          924,
+          650,
+          39,
+          0,
+          0
+        ],
+        [
+          0,
+          286,
+          3069,
+          697,
+          67,
+          5
+        ],
+        [
+          0,
+          1,
+          577,
+          1557,
+          350,
+          31
+        ],
+        [
+          0,
+          0,
+          30,
+          532,
+          1471,
+          70
+        ],
+        [
+          0,
+          0,
+          5,
+          16,
+          463,
+          342
+        ]
+      ],
+      "good_recall": 5.47,
+      "good_precision": 87.5,
+      "good_f1": 0.1029,
+      "good_support": 128.0,
+      "satisfactory_recall": 57.25,
+      "satisfactory_precision": 70.0,
+      "satisfactory_f1": 0.6299,
+      "satisfactory_support": 1614.0,
+      "moderate_recall": 74.42,
+      "moderate_precision": 70.68,
+      "moderate_f1": 0.725,
+      "moderate_support": 4124.0,
+      "poor_recall": 61.88,
+      "poor_precision": 54.79,
+      "poor_f1": 0.5812,
+      "poor_support": 2516.0,
+      "very_poor_recall": 69.95,
+      "very_poor_precision": 62.57,
+      "very_poor_f1": 0.6605,
+      "very_poor_support": 2103.0,
+      "severe_recall": 41.4,
+      "severe_precision": 76.34,
+      "severe_f1": 0.5369,
+      "severe_support": 826.0,
+      "mae": 35.15,
+      "rmse": 48.69,
+      "r2": 0.8092
+    },
+    "v3_regressor_advisory_tau375": {
+      "dataset": "2023_benchmark",
+      "overall_accuracy": 65.15,
+      "balanced_accuracy": 54.65,
+      "macro_f1": 0.553,
+      "cm": [
+        [
+          7,
+          109,
+          11,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          924,
+          650,
+          39,
+          0,
+          0
+        ],
+        [
+          0,
+          286,
+          3069,
+          697,
+          65,
+          7
+        ],
+        [
+          0,
+          1,
+          577,
+          1557,
+          337,
+          44
+        ],
+        [
+          0,
+          0,
+          30,
+          532,
+          1231,
+          310
+        ],
+        [
+          0,
+          0,
+          5,
+          16,
+          224,
+          581
+        ]
+      ],
+      "good_recall": 5.47,
+      "good_precision": 87.5,
+      "good_f1": 0.1029,
+      "good_support": 128.0,
+      "satisfactory_recall": 57.25,
+      "satisfactory_precision": 70.0,
+      "satisfactory_f1": 0.6299,
+      "satisfactory_support": 1614.0,
+      "moderate_recall": 74.42,
+      "moderate_precision": 70.68,
+      "moderate_f1": 0.725,
+      "moderate_support": 4124.0,
+      "poor_recall": 61.88,
+      "poor_precision": 54.79,
+      "poor_f1": 0.5812,
+      "poor_support": 2516.0,
+      "very_poor_recall": 58.54,
+      "very_poor_precision": 66.29,
+      "very_poor_f1": 0.6217,
+      "very_poor_support": 2103.0,
+      "severe_recall": 70.34,
+      "severe_precision": 61.68,
+      "severe_f1": 0.6572,
+      "severe_support": 826.0,
+      "mae": 35.15,
+      "rmse": 48.69,
+      "r2": 0.8092
+    },
+    "c9_dual_head": {
+      "dataset": "2023_benchmark",
+      "overall_accuracy": 63.87,
+      "balanced_accuracy": 58.0,
+      "macro_f1": 0.5778,
+      "cm": [
+        [
+          32,
+          88,
+          7,
+          1,
+          0,
+          0
+        ],
+        [
+          66,
+          1103,
+          412,
+          33,
+          0,
+          0
+        ],
+        [
+          1,
+          650,
+          2750,
+          644,
+          73,
+          6
+        ],
+        [
+          0,
+          5,
+          606,
+          1458,
+          405,
+          42
+        ],
+        [
+          0,
+          0,
+          35,
+          459,
+          1329,
+          280
+        ],
+        [
+          0,
+          0,
+          5,
+          13,
+          256,
+          552
+        ]
+      ],
+      "good_recall": 25.0,
+      "good_precision": 32.32,
+      "good_f1": 0.2819,
+      "good_support": 128.0,
+      "satisfactory_recall": 68.34,
+      "satisfactory_precision": 59.75,
+      "satisfactory_f1": 0.6376,
+      "satisfactory_support": 1614.0,
+      "moderate_recall": 66.68,
+      "moderate_precision": 72.08,
+      "moderate_f1": 0.6928,
+      "moderate_support": 4124.0,
+      "poor_recall": 57.95,
+      "poor_precision": 55.9,
+      "poor_f1": 0.5691,
+      "poor_support": 2516.0,
+      "very_poor_recall": 63.2,
+      "very_poor_precision": 64.42,
+      "very_poor_f1": 0.638,
+      "very_poor_support": 2103.0,
+      "severe_recall": 66.83,
+      "severe_precision": 62.73,
+      "severe_f1": 0.6471,
+      "severe_support": 826.0,
+      "mae": 35.15,
+      "rmse": 48.69,
+      "r2": 0.8092
+    }
+  }
+}

@@ -1,0 +1,12 @@
+comparison_pair,evaluation_protocol,target_metric,mean_difference,ci_95_lower,ci_95_upper,p_value,significance_verdict
+Random Forest vs IDW Baseline,"Protocol A (Station-Cluster Bootstrap, B=1000)",Balanced Accuracy,+8.17%,+6.61%,+9.94%,< 0.001,Statistically Significant (RF Advantage)
+Random Forest vs IDW Baseline,"Protocol A (Station-Cluster Bootstrap, B=1000)",Severe Category Recall,+18.40%,+14.39%,+22.82%,< 0.001,Statistically Significant (RF Advantage)
+Random Forest vs IDW Baseline,"Protocol A (Station-Cluster Bootstrap, B=1000)",Macro-F1 Score,+0.0367,+0.0172,+0.0552,< 0.001,Statistically Significant (RF Advantage)
+Random Forest vs IDW Baseline,"Protocol A (Station-Cluster Bootstrap, B=1000)",Overall Accuracy,-0.85%,-2.61%,+1.02%,0.386,Not Significant (Statistical Parity)
+Random Forest vs HistGradientBoosting,"Protocol A (Station-Cluster Bootstrap, B=1000)",Balanced Accuracy,+2.13%,+0.71%,+3.48%,< 0.001,Statistically Significant (RF Advantage)
+Random Forest vs HistGradientBoosting,"Protocol A (Station-Cluster Bootstrap, B=1000)",Severe Category Recall,+7.20%,+2.21%,+12.65%,0.008,Statistically Significant (RF Advantage)
+Random Forest vs HistGradientBoosting,"Protocol A (Station-Cluster Bootstrap, B=1000)",Macro-F1 Score,+0.0064,-0.0061,+0.0190,0.314,Not Significant (Statistical Parity)
+Random Forest vs IDW Baseline,"Protocol B (Block-Stratified Bootstrap, B=1000)",Balanced Accuracy,+6.75%,+5.20%,+8.17%,< 0.001,Statistically Significant (RF Advantage)
+Random Forest vs IDW Baseline,"Protocol B (Block-Stratified Bootstrap, B=1000)",Severe Category Recall,+19.15%,+16.49%,+21.83%,< 0.001,Statistically Significant (RF Advantage)
+Random Forest vs IDW Baseline,"Protocol B (Block-Stratified Bootstrap, B=1000)",Macro-F1 Score,+0.0292,+0.0125,+0.0455,0.002,Statistically Significant (RF Advantage)
+Random Forest vs IDW Baseline,"Protocol B (Block-Stratified Bootstrap, B=1000)",Overall Accuracy,-3.03%,-4.23%,-1.90%,< 0.001,Statistically Significant (IDW Majority Class Advantage)

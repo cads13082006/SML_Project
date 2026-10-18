@@ -1,0 +1,160 @@
+{
+  "milestone": "Checkpoint 4-A (CP4-A: ML Readiness & Model Protocol)",
+  "project_name": "UrbanAirQualityPatternClassifier",
+  "branch": "main",
+  "git_baseline_commit": "0e66e00dfcd616424531b7d54e8dfb914dfc60eb",
+  "generated_at": "2026-11-16T17:07:30",
+  "reproducibility": {
+    "random_seed": 42,
+    "numpy_seed": 42,
+    "sklearn_seed": 42
+  },
+  "datasets": {
+    "training_dataset_path": "data/processed/train_ready/delhi_staml_training_dataset.parquet",
+    "training_dataset_sha256": "fef9acdaea2fb34071f4c701f5f388784f14d5ffdb46fbd6a5aa7a85c9ba8b81",
+    "training_rows": 12203,
+    "training_cols": 59,
+    "inference_dataset_path": "data/processed/train_ready/delhi_staml_full_grid_inference_2023.parquet",
+    "inference_dataset_sha256": "651c08c849d6661fbce2206c6cbec8ab04c2889b8d11474e2ed6e367c169a712",
+    "inference_rows": 1137340,
+    "inference_cols": 50,
+    "feature_count": 46,
+    "hash_manifest_path": "data/processed/train_ready/dataset_hashes.sha256"
+  },
+  "target_specification": {
+    "classification_target": "target_aqi_overpass_category",
+    "continuous_target": "target_aqi_overpass",
+    "num_classes": 6,
+    "classes": [
+      "Good",
+      "Satisfactory",
+      "Moderate",
+      "Poor",
+      "Very Poor",
+      "Severe"
+    ],
+    "mapping": {
+      "Good": 0,
+      "Satisfactory": 1,
+      "Moderate": 2,
+      "Poor": 3,
+      "Very Poor": 4,
+      "Severe": 5
+    },
+    "naqi_breakpoints": {
+      "Good": [0.0, 50.0],
+      "Satisfactory": [50.1, 100.0],
+      "Moderate": [100.1, 200.0],
+      "Poor": [200.1, 300.0],
+      "Very Poor": [300.1, 400.0],
+      "Severe": [400.1, 500.0]
+    },
+    "class_counts": {
+      "Good": 344,
+      "Satisfactory": 2069,
+      "Moderate": 5232,
+      "Poor": 1800,
+      "Very Poor": 1893,
+      "Severe": 865
+    },
+    "class_percentages": {
+      "Good": 2.819,
+      "Satisfactory": 16.955,
+      "Moderate": 42.875,
+      "Poor": 14.750,
+      "Very Poor": 15.513,
+      "Severe": 7.088
+    },
+    "target_nulls": 0
+  },
+  "cross_validation_protocol": {
+    "primary_protocol": "Station_Grouped_5Fold_Out_Of_Fold",
+    "n_splits": 5,
+    "fold_column": "station_cv_fold",
+    "group_column": "station_id",
+    "total_stations": 38,
+    "collocated_pairs_locked": {
+      "Pusa": ["CPCB_DEL_030", "CPCB_DEL_031"],
+      "Pusa_fold": 4,
+      "Lodhi_Road": ["CPCB_DEL_017", "CPCB_DEL_018"],
+      "Lodhi_Road_fold": 2
+    },
+    "stations_per_fold": {
+      "0": 8,
+      "1": 7,
+      "2": 8,
+      "3": 7,
+      "4": 8
+    },
+    "rows_per_fold": {
+      "0": 2509,
+      "1": 2357,
+      "2": 2444,
+      "3": 2334,
+      "4": 2559
+    }
+  },
+  "models": {
+    "random_forest": {
+      "model_type": "RandomForestClassifier",
+      "library": "sklearn.ensemble",
+      "preprocessing": "SimpleImputer(strategy='median') inside training fold",
+      "hyperparameters": {
+        "n_estimators": 200,
+        "max_depth": 20,
+        "min_samples_split": 5,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "random_state": 42,
+        "n_jobs": -1
+      }
+    },
+    "hist_gradient_boosting": {
+      "model_type": "HistGradientBoostingClassifier",
+      "library": "sklearn.ensemble",
+      "preprocessing": "Native NaN handling (zero imputation needed)",
+      "hyperparameters": {
+        "max_iter": 150,
+        "learning_rate": 0.08,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 20,
+        "l2_regularization": 1.0,
+        "class_weight": "balanced",
+        "random_state": 42
+      }
+    }
+  },
+  "benchmark_baselines_to_beat": {
+    "IDW_Spatial_Interpolation": {
+      "macro_f1": 0.5702,
+      "accuracy": 0.6174,
+      "mae": 33.63,
+      "r2": 0.8188
+    },
+    "Temporal_Persistence": {
+      "macro_f1": 0.4705,
+      "accuracy": 0.5057,
+      "mae": 53.54,
+      "r2": 0.5406
+    },
+    "Global_Climatology": {
+      "macro_f1": 0.2372,
+      "accuracy": 0.4287,
+      "mae": 82.52,
+      "r2": 0.0000
+    }
+  },
+  "evaluation_metrics": [
+    "accuracy",
+    "balanced_accuracy",
+    "macro_f1",
+    "weighted_f1",
+    "per_class_precision",
+    "per_class_recall",
+    "per_class_f1",
+    "confusion_matrix",
+    "false_positive_rate_by_class",
+    "false_negative_rate_by_class"
+  ]
+}

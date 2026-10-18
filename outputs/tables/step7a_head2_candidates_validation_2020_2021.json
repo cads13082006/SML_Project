@@ -1,0 +1,842 @@
+[
+  {
+    "candidate_id": "C0",
+    "candidate_name": "Persistence_Baseline",
+    "architecture_type": "Baseline",
+    "accuracy": 62.0,
+    "balanced_accuracy": 57.73,
+    "macro_f1": 0.5765,
+    "good_recall": 41.1,
+    "good_precision": 40.46,
+    "satisfactory_recall": 67.87,
+    "satisfactory_precision": 67.85,
+    "moderate_recall": 68.4,
+    "moderate_precision": 67.98,
+    "poor_recall": 52.64,
+    "poor_precision": 52.94,
+    "very_poor_recall": 59.38,
+    "very_poor_precision": 60.24,
+    "severe_recall": 57.01,
+    "severe_precision": 55.9,
+    "confusion_matrix": [
+      [
+        231,
+        298,
+        19,
+        14,
+        0,
+        0
+      ],
+      [
+        321,
+        3143,
+        1074,
+        92,
+        1,
+        0
+      ],
+      [
+        18,
+        1137,
+        4885,
+        960,
+        129,
+        13
+      ],
+      [
+        1,
+        41,
+        1149,
+        2411,
+        863,
+        115
+      ],
+      [
+        0,
+        13,
+        58,
+        1044,
+        2433,
+        549
+      ],
+      [
+        0,
+        0,
+        1,
+        33,
+        613,
+        858
+      ]
+    ]
+  },
+  {
+    "candidate_id": "C1",
+    "candidate_name": "Head1_Regressor_Standard_CPCB",
+    "architecture_type": "Continuous_Regressor",
+    "accuracy": 62.5,
+    "balanced_accuracy": 50.39,
+    "macro_f1": 0.5185,
+    "good_recall": 5.34,
+    "good_precision": 68.18,
+    "satisfactory_recall": 57.05,
+    "satisfactory_precision": 72.62,
+    "moderate_recall": 74.03,
+    "moderate_precision": 65.01,
+    "poor_recall": 59.91,
+    "poor_precision": 53.49,
+    "very_poor_recall": 68.51,
+    "very_poor_precision": 59.47,
+    "severe_recall": 37.48,
+    "severe_precision": 66.2,
+    "confusion_matrix": [
+      [
+        30,
+        468,
+        49,
+        15,
+        0,
+        0
+      ],
+      [
+        14,
+        2642,
+        1875,
+        100,
+        0,
+        0
+      ],
+      [
+        0,
+        521,
+        5287,
+        1226,
+        103,
+        5
+      ],
+      [
+        0,
+        4,
+        878,
+        2744,
+        890,
+        64
+      ],
+      [
+        0,
+        3,
+        44,
+        1024,
+        2807,
+        219
+      ],
+      [
+        0,
+        0,
+        0,
+        21,
+        920,
+        564
+      ]
+    ]
+  },
+  {
+    "candidate_id": "C2",
+    "candidate_name": "Head1_Regressor_Advisory_Tau375",
+    "architecture_type": "Continuous_Regressor",
+    "accuracy": 62.46,
+    "balanced_accuracy": 53.03,
+    "macro_f1": 0.532,
+    "good_recall": 5.34,
+    "good_precision": 68.18,
+    "satisfactory_recall": 57.05,
+    "satisfactory_precision": 72.62,
+    "moderate_recall": 74.03,
+    "moderate_precision": 65.01,
+    "poor_recall": 59.91,
+    "poor_precision": 53.49,
+    "very_poor_recall": 58.87,
+    "very_poor_precision": 62.39,
+    "severe_recall": 62.99,
+    "severe_precision": 55.57,
+    "confusion_matrix": [
+      [
+        30,
+        468,
+        49,
+        15,
+        0,
+        0
+      ],
+      [
+        14,
+        2642,
+        1875,
+        100,
+        0,
+        0
+      ],
+      [
+        0,
+        521,
+        5287,
+        1226,
+        98,
+        10
+      ],
+      [
+        0,
+        4,
+        878,
+        2744,
+        820,
+        134
+      ],
+      [
+        0,
+        3,
+        44,
+        1024,
+        2412,
+        614
+      ],
+      [
+        0,
+        0,
+        0,
+        21,
+        536,
+        948
+      ]
+    ]
+  },
+  {
+    "candidate_id": "C3",
+    "candidate_name": "Direct_HistGB_Unweighted",
+    "architecture_type": "Direct_Multiclass_GBDT",
+    "accuracy": 61.25,
+    "balanced_accuracy": 52.25,
+    "macro_f1": 0.5345,
+    "good_recall": 14.77,
+    "good_precision": 41.71,
+    "satisfactory_recall": 59.34,
+    "satisfactory_precision": 70.14,
+    "moderate_recall": 70.55,
+    "moderate_precision": 64.7,
+    "poor_recall": 55.02,
+    "poor_precision": 54.01,
+    "very_poor_recall": 65.17,
+    "very_poor_precision": 58.23,
+    "severe_recall": 48.64,
+    "severe_precision": 53.78,
+    "confusion_matrix": [
+      [
+        83,
+        412,
+        65,
+        2,
+        0,
+        0
+      ],
+      [
+        115,
+        2748,
+        1674,
+        88,
+        6,
+        0
+      ],
+      [
+        1,
+        740,
+        5039,
+        1185,
+        170,
+        7
+      ],
+      [
+        0,
+        11,
+        902,
+        2520,
+        1000,
+        147
+      ],
+      [
+        0,
+        7,
+        104,
+        841,
+        2670,
+        475
+      ],
+      [
+        0,
+        0,
+        4,
+        30,
+        739,
+        732
+      ]
+    ]
+  },
+  {
+    "candidate_id": "C4",
+    "candidate_name": "Direct_HistGB_Tempered_Gamma0.25",
+    "architecture_type": "Direct_Multiclass_GBDT",
+    "accuracy": 61.98,
+    "balanced_accuracy": 53.76,
+    "macro_f1": 0.5496,
+    "good_recall": 19.22,
+    "good_precision": 43.2,
+    "satisfactory_recall": 59.45,
+    "satisfactory_precision": 69.87,
+    "moderate_recall": 69.97,
+    "moderate_precision": 65.65,
+    "poor_recall": 55.59,
+    "poor_precision": 55.05,
+    "very_poor_recall": 68.29,
+    "very_poor_precision": 59.25,
+    "severe_recall": 50.03,
+    "severe_precision": 55.0,
+    "confusion_matrix": [
+      [
+        108,
+        397,
+        55,
+        2,
+        0,
+        0
+      ],
+      [
+        138,
+        2753,
+        1644,
+        86,
+        10,
+        0
+      ],
+      [
+        4,
+        769,
+        4997,
+        1195,
+        168,
+        9
+      ],
+      [
+        0,
+        11,
+        850,
+        2546,
+        1020,
+        153
+      ],
+      [
+        0,
+        10,
+        64,
+        771,
+        2798,
+        454
+      ],
+      [
+        0,
+        0,
+        1,
+        25,
+        726,
+        753
+      ]
+    ]
+  },
+  {
+    "candidate_id": "C5",
+    "candidate_name": "Direct_HistGB_Tempered_Gamma0.50",
+    "architecture_type": "Direct_Multiclass_GBDT",
+    "accuracy": 61.28,
+    "balanced_accuracy": 53.6,
+    "macro_f1": 0.5445,
+    "good_recall": 18.51,
+    "good_precision": 39.1,
+    "satisfactory_recall": 63.31,
+    "satisfactory_precision": 69.09,
+    "moderate_recall": 67.14,
+    "moderate_precision": 66.62,
+    "poor_recall": 53.8,
+    "poor_precision": 52.99,
+    "very_poor_recall": 66.17,
+    "very_poor_precision": 57.57,
+    "severe_recall": 52.69,
+    "severe_precision": 54.65,
+    "confusion_matrix": [
+      [
+        104,
+        407,
+        42,
+        9,
+        0,
+        0
+      ],
+      [
+        160,
+        2932,
+        1422,
+        110,
+        7,
+        0
+      ],
+      [
+        2,
+        875,
+        4795,
+        1261,
+        203,
+        6
+      ],
+      [
+        0,
+        18,
+        843,
+        2464,
+        1104,
+        151
+      ],
+      [
+        0,
+        12,
+        91,
+        782,
+        2711,
+        501
+      ],
+      [
+        0,
+        0,
+        4,
+        24,
+        684,
+        793
+      ]
+    ]
+  },
+  {
+    "candidate_id": "C6",
+    "candidate_name": "Direct_HistGB_Balanced_Full",
+    "architecture_type": "Direct_Multiclass_GBDT",
+    "accuracy": 60.81,
+    "balanced_accuracy": 55.97,
+    "macro_f1": 0.5577,
+    "good_recall": 30.43,
+    "good_precision": 37.42,
+    "satisfactory_recall": 64.41,
+    "satisfactory_precision": 67.53,
+    "moderate_recall": 64.52,
+    "moderate_precision": 67.76,
+    "poor_recall": 52.18,
+    "poor_precision": 52.95,
+    "very_poor_recall": 64.46,
+    "very_poor_precision": 57.34,
+    "severe_recall": 59.8,
+    "severe_precision": 52.23,
+    "confusion_matrix": [
+      [
+        171,
+        350,
+        23,
+        18,
+        0,
+        0
+      ],
+      [
+        276,
+        2983,
+        1256,
+        108,
+        8,
+        0
+      ],
+      [
+        10,
+        1053,
+        4608,
+        1251,
+        209,
+        11
+      ],
+      [
+        0,
+        17,
+        828,
+        2390,
+        1161,
+        184
+      ],
+      [
+        0,
+        14,
+        80,
+        734,
+        2641,
+        628
+      ],
+      [
+        0,
+        0,
+        5,
+        13,
+        587,
+        900
+      ]
+    ]
+  },
+  {
+    "candidate_id": "C7",
+    "candidate_name": "Monotonic_Ordinal_Binary_Cascade",
+    "architecture_type": "Ordinal_Decomposition",
+    "accuracy": 61.31,
+    "balanced_accuracy": 53.28,
+    "macro_f1": 0.5463,
+    "good_recall": 20.82,
+    "good_precision": 39.0,
+    "satisfactory_recall": 58.67,
+    "satisfactory_precision": 70.37,
+    "moderate_recall": 69.83,
+    "moderate_precision": 64.97,
+    "poor_recall": 53.78,
+    "poor_precision": 52.46,
+    "very_poor_recall": 68.15,
+    "very_poor_precision": 58.9,
+    "severe_recall": 48.44,
+    "severe_precision": 58.55,
+    "confusion_matrix": [
+      [
+        117,
+        385,
+        53,
+        7,
+        0,
+        0
+      ],
+      [
+        175,
+        2717,
+        1615,
+        119,
+        5,
+        0
+      ],
+      [
+        8,
+        737,
+        4987,
+        1246,
+        156,
+        8
+      ],
+      [
+        0,
+        11,
+        910,
+        2463,
+        1067,
+        129
+      ],
+      [
+        0,
+        11,
+        105,
+        810,
+        2792,
+        379
+      ],
+      [
+        0,
+        0,
+        6,
+        50,
+        720,
+        729
+      ]
+    ]
+  },
+  {
+    "candidate_id": "C8",
+    "candidate_name": "DualHead_Logistic_Calibrated_G0.40",
+    "architecture_type": "DualHead_Calibrated_Link",
+    "accuracy": 62.93,
+    "balanced_accuracy": 57.63,
+    "macro_f1": 0.5811,
+    "good_recall": 33.45,
+    "good_precision": 42.44,
+    "satisfactory_recall": 68.19,
+    "satisfactory_precision": 67.38,
+    "moderate_recall": 66.51,
+    "moderate_precision": 68.8,
+    "poor_recall": 54.76,
+    "poor_precision": 55.01,
+    "very_poor_recall": 66.27,
+    "very_poor_precision": 60.78,
+    "severe_recall": 56.61,
+    "severe_precision": 58.48,
+    "confusion_matrix": [
+      [
+        188,
+        336,
+        24,
+        14,
+        0,
+        0
+      ],
+      [
+        250,
+        3158,
+        1135,
+        88,
+        0,
+        0
+      ],
+      [
+        5,
+        1170,
+        4750,
+        1084,
+        124,
+        9
+      ],
+      [
+        0,
+        14,
+        951,
+        2508,
+        990,
+        117
+      ],
+      [
+        0,
+        9,
+        44,
+        850,
+        2715,
+        479
+      ],
+      [
+        0,
+        0,
+        0,
+        15,
+        638,
+        852
+      ]
+    ]
+  },
+  {
+    "candidate_id": "C9",
+    "candidate_name": "DualHead_Logistic_Calibrated_G0.50",
+    "architecture_type": "DualHead_Calibrated_Link",
+    "accuracy": 62.48,
+    "balanced_accuracy": 58.21,
+    "macro_f1": 0.5797,
+    "good_recall": 38.43,
+    "good_precision": 37.7,
+    "satisfactory_recall": 67.11,
+    "satisfactory_precision": 66.47,
+    "moderate_recall": 65.53,
+    "moderate_precision": 69.06,
+    "poor_recall": 54.39,
+    "poor_precision": 55.0,
+    "very_poor_recall": 66.0,
+    "very_poor_precision": 60.66,
+    "severe_recall": 57.81,
+    "severe_precision": 57.85,
+    "confusion_matrix": [
+      [
+        216,
+        309,
+        23,
+        14,
+        0,
+        0
+      ],
+      [
+        350,
+        3108,
+        1085,
+        88,
+        0,
+        0
+      ],
+      [
+        7,
+        1232,
+        4680,
+        1085,
+        129,
+        9
+      ],
+      [
+        0,
+        18,
+        945,
+        2491,
+        1004,
+        122
+      ],
+      [
+        0,
+        9,
+        44,
+        837,
+        2704,
+        503
+      ],
+      [
+        0,
+        0,
+        0,
+        14,
+        621,
+        870
+      ]
+    ]
+  },
+  {
+    "candidate_id": "C10",
+    "candidate_name": "DualHead_Empirical_Quantile_Cutoffs",
+    "architecture_type": "DualHead_Ordinal_Quantile",
+    "accuracy": 62.89,
+    "balanced_accuracy": 57.33,
+    "macro_f1": 0.5793,
+    "good_recall": 36.65,
+    "good_precision": 40.39,
+    "satisfactory_recall": 62.19,
+    "satisfactory_precision": 69.82,
+    "moderate_recall": 70.37,
+    "moderate_precision": 67.59,
+    "poor_recall": 54.61,
+    "poor_precision": 55.04,
+    "very_poor_recall": 67.15,
+    "very_poor_precision": 60.36,
+    "severe_recall": 53.02,
+    "severe_precision": 59.38,
+    "confusion_matrix": [
+      [
+        206,
+        316,
+        26,
+        14,
+        0,
+        0
+      ],
+      [
+        298,
+        2880,
+        1366,
+        87,
+        0,
+        0
+      ],
+      [
+        6,
+        912,
+        5026,
+        1067,
+        123,
+        8
+      ],
+      [
+        0,
+        11,
+        970,
+        2501,
+        993,
+        105
+      ],
+      [
+        0,
+        6,
+        48,
+        859,
+        2751,
+        433
+      ],
+      [
+        0,
+        0,
+        0,
+        16,
+        691,
+        798
+      ]
+    ]
+  },
+  {
+    "candidate_id": "C11",
+    "candidate_name": "DualHead_Probability_Blend_HistGB_Logistic",
+    "architecture_type": "DualHead_Hybrid_Ensemble",
+    "accuracy": 62.77,
+    "balanced_accuracy": 55.52,
+    "macro_f1": 0.5632,
+    "good_recall": 21.71,
+    "good_precision": 40.26,
+    "satisfactory_recall": 65.84,
+    "satisfactory_precision": 68.53,
+    "moderate_recall": 67.84,
+    "moderate_precision": 68.44,
+    "poor_recall": 55.55,
+    "poor_precision": 54.74,
+    "very_poor_recall": 66.93,
+    "very_poor_precision": 59.93,
+    "severe_recall": 55.28,
+    "severe_precision": 56.83,
+    "confusion_matrix": [
+      [
+        122,
+        397,
+        31,
+        12,
+        0,
+        0
+      ],
+      [
+        179,
+        3049,
+        1304,
+        98,
+        1,
+        0
+      ],
+      [
+        2,
+        978,
+        4845,
+        1164,
+        145,
+        8
+      ],
+      [
+        0,
+        13,
+        855,
+        2544,
+        1030,
+        138
+      ],
+      [
+        0,
+        12,
+        44,
+        813,
+        2742,
+        486
+      ],
+      [
+        0,
+        0,
+        0,
+        16,
+        657,
+        832
+      ]
+    ]
+  }
+]

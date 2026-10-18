@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "milestone": "Checkpoint 3-F (CP3-F: 12-Point Leakage Audit)",
+    "audit_date": "2026-11-16T16:14:26.780029",
+    "target_population": "Delhi NCT Overpass Evaluation Population (12,203 rows, 38 stations)"
+  },
+  "checks": {
+    "check_01_station_overlap": {
+      "description": "Train and test station sets must be completely disjoint (=0 overlap)",
+      "protocol_a_overlap_counts": {
+        "fold_0": 0,
+        "fold_1": 0,
+        "fold_2": 0,
+        "fold_3": 0,
+        "fold_4": 0
+      },
+      "protocol_b_overlap_counts": {
+        "Block_North": 0,
+        "Block_East": 0,
+        "Block_Central": 0,
+        "Block_South": 0,
+        "Block_West": 0
+      },
+      "status": "PASS"
+    },
+    "check_02_block_overlap": {
+      "description": "Geographic blocks in train and test must be completely disjoint (=0)",
+      "block_overlap_counts": {
+        "Block_North": 0,
+        "Block_East": 0,
+        "Block_Central": 0,
+        "Block_South": 0,
+        "Block_West": 0
+      },
+      "status": "PASS"
+    },
+    "check_03_temporal_date_overlap": {
+      "description": "Seasonal out-of-time splits must have strictly zero train/test date overlap",
+      "season_date_overlap_counts": {
+        "Winter": 0,
+        "Pre-Monsoon": 0,
+        "Monsoon": 0,
+        "Post-Monsoon": 0
+      },
+      "status": "PASS"
+    },
+    "check_04_duplicate_station_dates": {
+      "description": "Duplicate (station_id, date) pairs must be exactly 0 across all tables",
+      "duplicate_in_manifest": 0,
+      "duplicate_in_splits": 0,
+      "duplicate_in_targets": 0,
+      "status": "PASS"
+    },
+    "check_05_duplicate_cell_dates": {
+      "description": "Duplicate (cell_id, date) pairs must be exactly 0 in grid targets and master panel",
+      "duplicate_in_grid_targets": 0,
+      "duplicate_in_master_panel": 0,
+      "status": "PASS"
+    },
+    "check_06_buffer_distance_invariance": {
+      "description": "Actual minimum distance between retained train stations and test stations must strictly exceed buffer threshold",
+      "buffer_audits": {
+        "Block_Central_5km": {
+          "buffer_threshold_meters": 5000.0,
+          "actual_min_distance_meters": 5491.05,
+          "violations_count": 0
+        },
+        "Block_East_5km": {
+          "buffer_threshold_meters": 5000.0,
+          "actual_min_distance_meters": 5026.4,
+          "violations_count": 0
+        },
+        "Block_North_5km": {
+          "buffer_threshold_meters": 5000.0,
+          "actual_min_distance_meters": 5373.12,
+          "violations_count": 0
+        },
+        "Block_South_5km": {
+          "buffer_threshold_meters": 5000.0,
+          "actual_min_distance_meters": 5549.14,
+          "violations_count": 0
+        },
+        "Block_West_5km": {
+          "buffer_threshold_meters": 5000.0,
+          "actual_min_distance_meters": 5373.12,
+          "violations_count": 0
+        },
+        "Block_Central_10km": {
+          "buffer_threshold_meters": 10000.0,
+          "actual_min_distance_meters": 10506.78,
+          "violations_count": 0
+        },
+        "Block_East_10km": {
+          "buffer_threshold_meters": 10000.0,
+          "actual_min_distance_meters": 11232.69,
+          "violations_count": 0
+        },
+        "Block_North_10km": {
+          "buffer_threshold_meters": 10000.0,
+          "actual_min_distance_meters": 10113.87,
+          "violations_count": 0
+        },
+        "Block_South_10km": {
+          "buffer_threshold_meters": 10000.0,
+          "actual_min_distance_meters": 10747.99,
+          "violations_count": 0
+        },
+        "Block_West_10km": {
+          "buffer_threshold_meters": 10000.0,
+          "actual_min_distance_meters": 10246.26,
+          "violations_count": 0
+        }
+      },
+      "status": "PASS"
+    },
+    "check_07_invalid_evaluation_targets": {
+      "description": "Evaluation population must have exactly 0 missing, negative, or infinite target values",
+      "nan_count": 0,
+      "negative_count": 0,
+      "inf_count": 0,
+      "status": "PASS"
+    },
+    "check_08_unmonitored_cell_leakage": {
+      "description": "Unmonitored grid cells (3,079) must have 100% NaN ground truth and NEVER enter evaluation population",
+      "unmonitored_cells_with_all_nan_targets": 3079,
+      "expected_unmonitored_cells": 3079,
+      "eval_cells_outside_monitored_set": 0,
+      "status": "PASS"
+    },
+    "check_09_no_idw_in_ground_truth": {
+      "description": "Ground targets must be strictly computed from authentic raw CPCB hourly observations, never IDW",
+      "max_discrepancy_vs_raw_hourly_mean": 0.0,
+      "status": "PASS"
+    },
+    "check_10_satellite_feature_target_independence": {
+      "description": "Target labels must be authentic ground AQI, independent from satellite predictors (corr != 1.0)",
+      "ground_aqi_vs_modis_aod_corr": 0.6403,
+      "ground_aqi_vs_sentinel5p_no2_corr": 0.4734,
+      "status": "PASS"
+    },
+    "check_11_feature_construction_leakage": {
+      "description": "Predictor features must be purely derived from satellite/MERRA2/geometry with zero target leakage",
+      "target_leakage_columns": [],
+      "verified_clean_predictor_features_count": 38,
+      "verified_clean_predictor_features": [
+        "centroid_lat",
+        "centroid_lon",
+        "sinu_x_m",
+        "sinu_y_m",
+        "cell_area_m2",
+        "nct_intersection_area_m2",
+        "nct_overlap_fraction",
+        "is_inside_nct_polygon",
+        "is_intersecting_nct",
+        "cell_classification",
+        "month",
+        "day_of_month",
+        "day_of_week",
+        "is_weekend",
+        "season",
+        "sin_doy",
+        "cos_doy",
+        "modis_mean_aod_055",
+        "modis_mean_aod_047",
+        "modis_valid_coverage_fraction",
+        "modis_valid_passes_count",
+        "modis_total_passes_count",
+        "modis_cloud_screened_passes",
+        "s5p_area_weighted_no2_mol_m2",
+        "s5p_valid_coverage_fraction",
+        "s5p_contributing_footprints_count",
+        "s5p_mean_qa",
+        "merra2_pblh_overpass",
+        "merra2_t2m_overpass",
+        "merra2_u10m_overpass",
+        "merra2_v10m_overpass",
+        "merra2_wind_speed_overpass",
+        "merra2_rh_overpass",
+        "merra2_qv2m_overpass",
+        "merra2_ps_overpass",
+        "merra2_pblh_daily_mean",
+        "merra2_t2m_daily_mean",
+        "merra2_wind_speed_daily_mean"
+      ],
+      "status": "PASS"
+    },
+    "check_12_fold_level_isolation": {
+      "description": "Baseline parameters and predictions must be strictly computed per-fold without global test leakage",
+      "protocol_a_evaluated": true,
+      "protocol_b_evaluated": true,
+      "protocol_c_evaluated": true,
+      "protocol_d_evaluated": true,
+      "status": "PASS"
+    }
+  },
+  "summary": {
+    "total_checks": 12,
+    "passed_checks": 12,
+    "failed_checks": 0,
+    "all_passed": true,
+    "elapsed_seconds": 1.34
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "task1_numeric": {
+    "Persistence Baseline": {
+      "name": "Persistence Baseline",
+      "mae": 39.94218444824219,
+      "rmse": 56.38735183767389,
+      "r2": 0.29617488384246826,
+      "acc": 63.49367088607595,
+      "bacc": 56.2749149340955,
+      "mf1": 0.5628441744646078,
+      "sev_rec": 65.94427244582043
+    },
+    "Step 4-C Operational HistGB (24 feat)": {
+      "name": "Step 4-C Operational HistGB (24 feat)",
+      "mae": 38.90938814771466,
+      "rmse": 53.232429644784105,
+      "r2": 0.3727307896161476,
+      "acc": 63.44303797468355,
+      "bacc": 54.35861884378811,
+      "mf1": 0.5467007673127425,
+      "sev_rec": 55.57275541795666
+    },
+    "HistGB Expanded (39 feat)": {
+      "name": "HistGB Expanded (39 feat)",
+      "mae": 40.970735589347804,
+      "rmse": 53.952877764588415,
+      "r2": 0.3556369602973015,
+      "acc": 60.25316455696203,
+      "bacc": 55.157353964654476,
+      "mf1": 0.5584380930791042,
+      "sev_rec": 42.10526315789473
+    },
+    "Ridge Regressor (39 feat, alpha=100)": {
+      "name": "Ridge Regressor (39 feat, alpha=100)",
+      "mae": 49.37732248814375,
+      "rmse": 62.78555763749057,
+      "r2": 0.12738855506746438,
+      "acc": 53.620253164556964,
+      "bacc": 50.11808527119872,
+      "mf1": 0.497337972285813,
+      "sev_rec": 9.13312693498452
+    },
+    "ExtraTrees Regressor (39 feat)": {
+      "name": "ExtraTrees Regressor (39 feat)",
+      "mae": 41.43938135706105,
+      "rmse": 53.54376643253054,
+      "r2": 0.36537200183980023,
+      "acc": 60.91139240506329,
+      "bacc": 40.08966415587808,
+      "mf1": 0.4100481269682608,
+      "sev_rec": 34.21052631578947
+    },
+    "RandomForest Regressor (39 feat)": {
+      "name": "RandomForest Regressor (39 feat)",
+      "mae": 44.312793896362805,
+      "rmse": 56.560116421786496,
+      "r2": 0.29185534327945084,
+      "acc": 55.34177215189874,
+      "bacc": 45.255640735641734,
+      "mf1": 0.46885031356727547,
+      "sev_rec": 25.696594427244584
+    },
+    "Ensemble (50% HGB + 30% Ridge + 20% ET)": {
+      "name": "Ensemble (50% HGB + 30% Ridge + 20% ET)",
+      "mae": 42.09633823686475,
+      "rmse": 54.49892540645673,
+      "r2": 0.3425279861732078,
+      "acc": 58.379746835443036,
+      "bacc": 46.31703851592995,
+      "mf1": 0.48578087122248415,
+      "sev_rec": 26.78018575851393
+    }
+  },
+  "task2_category": {
+    "Persistence Category": {
+      "name": "Persistence Category",
+      "acc": 63.49367088607595,
+      "bacc": 56.2749149340955,
+      "mf1": 0.5628441744646078,
+      "wf1": 0.6351224190350623,
+      "sev_rec": 65.94427244582043,
+      "vp_rec": 68.04435483870968,
+      "p_rec": 46.103896103896105
+    },
+    "Converted from Step 4-C Numeric Regressor": {
+      "name": "Converted from Step 4-C Numeric Regressor",
+      "acc": 63.44303797468355,
+      "bacc": 54.35861884378811,
+      "mf1": 0.5467007673127425,
+      "wf1": 0.6338662980099676,
+      "sev_rec": 55.57275541795666,
+      "vp_rec": 72.58064516129032,
+      "p_rec": 53.896103896103895
+    },
+    "Direct HistGB Classifier (Unweighted)": {
+      "name": "Direct HistGB Classifier (Unweighted)",
+      "acc": 53.21518987341772,
+      "bacc": 48.835680469369166,
+      "mf1": 0.3896375682166269,
+      "wf1": 0.42761249113774724,
+      "sev_rec": 10.371517027863778,
+      "vp_rec": 95.26209677419355,
+      "p_rec": 6.493506493506493
+    },
+    "Direct HistGB Classifier (Balanced)": {
+      "name": "Direct HistGB Classifier (Balanced)",
+      "acc": 56.35443037974683,
+      "bacc": 46.722203276932134,
+      "mf1": 0.44393590043071607,
+      "wf1": 0.4900034930820745,
+      "sev_rec": 23.374613003095977,
+      "vp_rec": 93.14516129032258,
+      "p_rec": 8.116883116883116
+    },
+    "Direct ExtraTrees Classifier": {
+      "name": "Direct ExtraTrees Classifier",
+      "acc": 54.58227848101266,
+      "bacc": 26.823927283642156,
+      "mf1": 0.2626181983671604,
+      "wf1": 0.46295305863873354,
+      "sev_rec": 13.622291021671826,
+      "vp_rec": 93.6491935483871,
+      "p_rec": 19.155844155844157
+    },
+    "Direct RandomForest Classifier": {
+      "name": "Direct RandomForest Classifier",
+      "acc": 55.291139240506325,
+      "bacc": 42.03768238984957,
+      "mf1": 0.41546821311128584,
+      "wf1": 0.47003530678381167,
+      "sev_rec": 11.609907120743033,
+      "vp_rec": 93.75,
+      "p_rec": 26.623376623376622
+    },
+    "Direct ExtraTrees (tau=0.21 calibrated on Oct)": {
+      "name": "Direct ExtraTrees (tau=0.21 calibrated on Oct)",
+      "acc": 58.78481012658228,
+      "bacc": 32.24438069420842,
+      "mf1": 0.3311526321631034,
+      "wf1": 0.5674162600496663,
+      "sev_rec": 67.3374613003096,
+      "vp_rec": 67.03629032258065,
+      "p_rec": 19.155844155844157
+    },
+    "Direct Soft Voting Ensemble (tau=0.30)": {
+      "name": "Direct Soft Voting Ensemble (tau=0.30)",
+      "acc": 56.00000000000001,
+      "bacc": 45.13347404451469,
+      "mf1": 0.4392413488775208,
+      "wf1": 0.5009147968045731,
+      "sev_rec": 25.851393188854487,
+      "vp_rec": 89.71774193548387,
+      "p_rec": 12.662337662337661
+    }
+  },
+  "best_tau_october": 0.21000000000000002
+}

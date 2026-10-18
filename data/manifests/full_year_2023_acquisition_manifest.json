@@ -1,0 +1,2853 @@
+[
+  {
+    "month": 1,
+    "start_date": "2023-01-01",
+    "end_date": "2023-01-31",
+    "elapsed_seconds": 249.3,
+    "s5p_granules_total": 37,
+    "s5p_granules_streamed": 20,
+    "modis_tiles_total": 31,
+    "modis_tiles_downloaded": 17,
+    "merra2_days_total": 31,
+    "merra2_days_downloaded": 13,
+    "s5p_records": [
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230101T064919_20230101T083049_27040_03_020400_20230103T111816.nc",
+        "date": "2023-01-01",
+        "orbit": 27040,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 120,
+        "qa_gt_50": 120,
+        "qa_gt_75": 120,
+        "parquet_bytes": 13712,
+        "sha256": "326ffe8a838a30796d951344935aacc4a0c722d7a95c97f4e635b5700560b5df"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230102T063019_20230102T081149_27054_03_020400_20230103T234640.nc",
+        "date": "2023-01-02",
+        "orbit": 27054,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 71,
+        "qa_gt_50": 71,
+        "qa_gt_75": 0,
+        "parquet_bytes": 12453,
+        "sha256": "6ee82fe49d3dcd2e4e5667620c8884c6c61ccf050ad69b450d6c1a271057aa66"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230103T061120_20230103T075250_27068_03_020400_20230104T223305.nc",
+        "date": "2023-01-03",
+        "orbit": 27068,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 37,
+        "qa_gt_50": 37,
+        "qa_gt_75": 0,
+        "parquet_bytes": 11448,
+        "sha256": "d0a2a710674d4514e761f59fdbf2ca37bb23c83c81b00f630c5711f1f243e0f6"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230103T075250_20230103T093420_27069_03_020400_20230105T000529.nc",
+        "date": "2023-01-03",
+        "orbit": 27069,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 57,
+        "qa_gt_50": 57,
+        "qa_gt_75": 48,
+        "parquet_bytes": 11994,
+        "sha256": "87c37c50cff61df45eaf2a004d125f6d0d03d367916b76d37d9c3965df26eadf"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230104T073351_20230104T091521_27083_03_020400_20230105T234940.nc",
+        "date": "2023-01-04",
+        "orbit": 27083,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 57,
+        "qa_gt_50": 57,
+        "qa_gt_75": 57,
+        "parquet_bytes": 11979,
+        "sha256": "e4a76b5db5b6a65129e4bbd6282e7e75759e2492064de088c5218934b2bc8929"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230105T071451_20230105T085622_27097_03_020400_20230106T233901.nc",
+        "date": "2023-01-05",
+        "orbit": 27097,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 104,
+        "qa_gt_50": 104,
+        "qa_gt_75": 72,
+        "parquet_bytes": 13322,
+        "sha256": "0c834df427d1462f9dbbc367dd3765c6a6142a230536aab18212a75dca58d73b"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230106T065552_20230106T083723_27111_03_020400_20230107T232431.nc",
+        "date": "2023-01-06",
+        "orbit": 27111,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 132,
+        "qa_gt_50": 132,
+        "qa_gt_75": 129,
+        "parquet_bytes": 14117,
+        "sha256": "4233644398ed522d52343f22118bbf623acf7f2b77bef513cce4e8fea1133d83"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230107T063653_20230107T081824_27125_03_020400_20230108T230236.nc",
+        "date": "2023-01-07",
+        "orbit": 27125,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 88,
+        "qa_gt_50": 88,
+        "qa_gt_75": 84,
+        "parquet_bytes": 12895,
+        "sha256": "d47a221d23d35ca7da9bf76f3aa518326b5bc65e863cfa6c3fae070505900cb4"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230108T061755_20230108T075925_27139_03_020400_20230109T223215.nc",
+        "date": "2023-01-08",
+        "orbit": 27139,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 47,
+        "qa_gt_50": 47,
+        "qa_gt_75": 17,
+        "parquet_bytes": 11711,
+        "sha256": "35f9aed1ffefe6c6cd3c8558e568c551d3a24fc78b3a36b74050c71b63f5669f"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230109T055856_20230109T074026_27153_03_020400_20230110T221625.nc",
+        "date": "2023-01-09",
+        "orbit": 27153,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 0,
+        "qa_gt_50": 0,
+        "qa_gt_75": 0,
+        "parquet_bytes": 636,
+        "sha256": ""
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230109T074026_20230109T092156_27154_03_020400_20230111T000246.nc",
+        "date": "2023-01-09",
+        "orbit": 27154,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 41,
+        "qa_gt_50": 40,
+        "qa_gt_75": 15,
+        "parquet_bytes": 11588,
+        "sha256": "ea0f5317d28f141b882a13f5c62c113c3ba657a9b79e3046860a43aec7e3f80b"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230110T072127_20230110T090258_27168_03_020400_20230111T233924.nc",
+        "date": "2023-01-10",
+        "orbit": 27168,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 86,
+        "qa_gt_50": 86,
+        "qa_gt_75": 86,
+        "parquet_bytes": 12815,
+        "sha256": "fa70dab961fd7c8e122c80ae9a964d432617ca0eb77efc5b6ef34d38c0c307ef"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230111T070229_20230111T084359_27182_03_020400_20230112T231649.nc",
+        "date": "2023-01-11",
+        "orbit": 27182,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 130,
+        "qa_gt_50": 128,
+        "qa_gt_75": 76,
+        "parquet_bytes": 14062,
+        "sha256": "2f5b4b6e71b5037f837073f38d06884ed4ef6aae2ae6e45ddf14b9f5c2396095"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230112T064331_20230112T082501_27196_03_020400_20230113T225203.nc",
+        "date": "2023-01-12",
+        "orbit": 27196,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 105,
+        "qa_gt_50": 105,
+        "qa_gt_75": 104,
+        "parquet_bytes": 13379,
+        "sha256": "413c9cd9b551ba629dd3bcab6cebc6be88e97e6f155b8e419a832159410e571e"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230113T062432_20230113T080602_27210_03_020400_20230114T223612.nc",
+        "date": "2023-01-13",
+        "orbit": 27210,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 57,
+        "qa_gt_50": 57,
+        "qa_gt_75": 0,
+        "parquet_bytes": 11986,
+        "sha256": "6859e93691830da243dfc0d61505c5234dc8e8027fca8986edb24995d9f4a8f0"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230114T060534_20230114T074704_27224_03_020400_20230115T222426.nc",
+        "date": "2023-01-14",
+        "orbit": 27224,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 59,
+        "qa_gt_50": 59,
+        "qa_gt_75": 46,
+        "parquet_bytes": 12047,
+        "sha256": "d0ad4b1e61f464e2de4545f33763258638416abfa4ba967ca6a6779e6e6dc5b2"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230114T074704_20230114T092834_27225_03_020400_20230116T000630.nc",
+        "date": "2023-01-14",
+        "orbit": 27225,
+        "status": "REUSED_EXISTING",
+        "delhi_pixels": 37,
+        "qa_gt_50": 37,
+        "qa_gt_75": 37,
+        "parquet_bytes": 11425,
+        "sha256": "0c262c9ee8b5833e8a0ce2f9b8ef2e025246eb5509934d01c95599a6b9f37ac2"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230115T072806_20230115T090936_27239_03_020400_20230116T234531.nc",
+        "date": "2023-01-15",
+        "orbit": 27239,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 72,
+        "qa_gt_50": 72,
+        "qa_gt_75": 72,
+        "parquet_bytes": 12459,
+        "sha256": "b849afdb456f2b5b8ca0d2ab42e91bcc495f3409e2e33ab19f3a357a2758aeaa"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230116T070908_20230116T085038_27253_03_020400_20230117T233236.nc",
+        "date": "2023-01-16",
+        "orbit": 27253,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 121,
+        "qa_gt_50": 121,
+        "qa_gt_75": 121,
+        "parquet_bytes": 13760,
+        "sha256": "ff119ae817f9ac3f7d25657ab209772ef288dc87265d2408931c6286374b3f45"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230117T065010_20230117T083140_27267_03_020400_20230118T230956.nc",
+        "date": "2023-01-17",
+        "orbit": 27267,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 120,
+        "qa_gt_50": 120,
+        "qa_gt_75": 120,
+        "parquet_bytes": 13715,
+        "sha256": "2d597597c0f38df5f426668175a4120b726d2de465e31785c70d2bb4ee60da92"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230118T063112_20230118T081242_27281_03_020400_20230119T224729.nc",
+        "date": "2023-01-18",
+        "orbit": 27281,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 70,
+        "qa_gt_50": 70,
+        "qa_gt_75": 70,
+        "parquet_bytes": 12427,
+        "sha256": "0c029a423e0d5d73a6ef05734bc9cc509c52502ab3f555dc2e1baee6343c828d"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230119T061214_20230119T075344_27295_03_020400_20230120T223201.nc",
+        "date": "2023-01-19",
+        "orbit": 27295,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 36,
+        "qa_gt_50": 36,
+        "qa_gt_75": 36,
+        "parquet_bytes": 11425,
+        "sha256": "b9e6126b28a0d5c8bccc172dfefdeb94ae116d76d223645d5933ba5834165bee"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230119T075344_20230119T093515_27296_03_020400_20230121T000501.nc",
+        "date": "2023-01-19",
+        "orbit": 27296,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 57,
+        "qa_gt_50": 57,
+        "qa_gt_75": 57,
+        "parquet_bytes": 11984,
+        "sha256": "137a9e5aa47275a82c11877add193cdaf73942498726fe99659e01895d362db0"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230120T073447_20230120T091617_27310_03_020400_20230121T234522.nc",
+        "date": "2023-01-20",
+        "orbit": 27310,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 56,
+        "qa_gt_50": 56,
+        "qa_gt_75": 45,
+        "parquet_bytes": 11949,
+        "sha256": "6b309c13050851e260a4d27c8c257b4032714dbe671f0bbfd6c1bb2f2f7d832a"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230121T071549_20230121T085719_27324_03_020400_20230122T232234.nc",
+        "date": "2023-01-21",
+        "orbit": 27324,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 105,
+        "qa_gt_50": 105,
+        "qa_gt_75": 105,
+        "parquet_bytes": 13351,
+        "sha256": "530538d1ee3ee605c258fcf4127a503c8f37eb9dfee68feb5948d7f3cb4c00bc"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230122T065651_20230122T083822_27338_03_020400_20230123T230442.nc",
+        "date": "2023-01-22",
+        "orbit": 27338,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 131,
+        "qa_gt_50": 131,
+        "qa_gt_75": 121,
+        "parquet_bytes": 14072,
+        "sha256": "62be1855da7932a853d8ffbf0abc33f0085cb1ceb388cc984a3cc474b69d2f73"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230123T063754_20230123T081924_27352_03_020400_20230124T225014.nc",
+        "date": "2023-01-23",
+        "orbit": 27352,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 87,
+        "qa_gt_50": 87,
+        "qa_gt_75": 87,
+        "parquet_bytes": 12880,
+        "sha256": "0ffbec8f557818a6ad613c3120f367610dc78b2fd654a0d25bde64198cd5f35c"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230124T061857_20230124T080027_27366_03_020400_20230125T223136.nc",
+        "date": "2023-01-24",
+        "orbit": 27366,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 45,
+        "qa_gt_50": 45,
+        "qa_gt_75": 0,
+        "parquet_bytes": 11652,
+        "sha256": "92e037a24d5873990897508c2cabdf5df839ea7b824630ed09f4b359abdda1cc"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230125T055959_20230125T074129_27380_03_020400_20230126T220516.nc",
+        "date": "2023-01-25",
+        "orbit": 27380,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 0,
+        "qa_gt_50": 0,
+        "qa_gt_75": 0,
+        "parquet_bytes": 636,
+        "sha256": "7b5383e5eaec5901f76de637b9657ebe8933c939657006b62645275e02ad39ad"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230125T074129_20230125T092300_27381_03_020400_20230126T234714.nc",
+        "date": "2023-01-25",
+        "orbit": 27381,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 44,
+        "qa_gt_50": 44,
+        "qa_gt_75": 0,
+        "parquet_bytes": 11628,
+        "sha256": "0d53f1a3e28140181a0854b2c7683f536c08ec8823b210e0783fc2d458a57cfb"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230126T072232_20230126T090403_27395_03_020400_20230127T232705.nc",
+        "date": "2023-01-26",
+        "orbit": 27395,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 87,
+        "qa_gt_50": 87,
+        "qa_gt_75": 15,
+        "parquet_bytes": 12864,
+        "sha256": "0ac811c2e91a6923d29722266f94a66b944a63b9f0bed725cffd03543ff7c739"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230127T070335_20230127T084505_27409_03_020400_20230128T231906.nc",
+        "date": "2023-01-27",
+        "orbit": 27409,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 129,
+        "qa_gt_50": 129,
+        "qa_gt_75": 129,
+        "parquet_bytes": 13956,
+        "sha256": "00493e973850a418f804d15b12f2ace57e420a7bf7db607adf8fac855fe03a5e"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230128T064438_20230128T082608_27423_03_020400_20230129T225221.nc",
+        "date": "2023-01-28",
+        "orbit": 27423,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 104,
+        "qa_gt_50": 104,
+        "qa_gt_75": 104,
+        "parquet_bytes": 13313,
+        "sha256": "f9a15e4d96485e5565ccfe7152d56376dc1476b53c5ff8a79cbc0374b10a261c"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230129T062541_20230129T080711_27437_03_020400_20230130T223115.nc",
+        "date": "2023-01-29",
+        "orbit": 27437,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 57,
+        "qa_gt_50": 0,
+        "qa_gt_75": 0,
+        "parquet_bytes": 11983,
+        "sha256": "7969fc5c99f37e5b7eb3d4048e75ebecda82d3eb6b9213af7c7333e2da26f015"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230130T060644_20230130T074814_27451_03_020400_20230131T222602.nc",
+        "date": "2023-01-30",
+        "orbit": 27451,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 60,
+        "qa_gt_50": 41,
+        "qa_gt_75": 0,
+        "parquet_bytes": 12076,
+        "sha256": "732a50c4c107ca9e3c20fcfd18db77fd7995180e1ed821b41ba2683a7d2cc5ee"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230130T074814_20230130T092945_27452_03_020400_20230131T235641.nc",
+        "date": "2023-01-30",
+        "orbit": 27452,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 33,
+        "qa_gt_50": 16,
+        "qa_gt_75": 0,
+        "parquet_bytes": 11348,
+        "sha256": "a47f0dabb92e779e8bb4983da03c7eae45cdfbd610bf24e384fa7349a43a5f0a"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230131T072917_20230131T091048_27466_03_020400_20230201T234001.nc",
+        "date": "2023-01-31",
+        "orbit": 27466,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 71,
+        "qa_gt_50": 71,
+        "qa_gt_75": 23,
+        "parquet_bytes": 12460,
+        "sha256": "de1624f5c3a0a9e980525723e549f84ed1aca6241d6ef52d4842c202f85a0b25"
+      }
+    ],
+    "modis_records": [
+      {
+        "date": "2023-01-01",
+        "doy": 1,
+        "granule_id": "MCD19A2.A2023001.h24v06.061.2023025164756.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 6232,
+        "valid_aod": 4440,
+        "cloud_screened": 1792,
+        "parquet_bytes": 69116,
+        "sha256": "b8662b63519180a52515e5661c68800e3592aaddf96d40c9b023bd389d8ca046"
+      },
+      {
+        "date": "2023-01-02",
+        "doy": 2,
+        "granule_id": "MCD19A2.A2023002.h24v06.061.2023025202410.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 12464,
+        "valid_aod": 0,
+        "cloud_screened": 6155,
+        "parquet_bytes": 50188,
+        "sha256": "faec4044fe136e487bf8c64bf071efb18867b3dca6fdf7d58af8198464e141e8"
+      },
+      {
+        "date": "2023-01-03",
+        "doy": 3,
+        "granule_id": "MCD19A2.A2023003.h24v06.061.2023025211326.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 9348,
+        "valid_aod": 1019,
+        "cloud_screened": 5213,
+        "parquet_bytes": 59853,
+        "sha256": "a2db4d62fac0558818db26d0a0aa7b2298b510c56a808b16ef8a57a21085957e"
+      },
+      {
+        "date": "2023-01-04",
+        "doy": 4,
+        "granule_id": "MCD19A2.A2023004.h24v06.061.2023025232202.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 9348,
+        "valid_aod": 2979,
+        "cloud_screened": 3253,
+        "parquet_bytes": 66515,
+        "sha256": "73e9b4245aaeed4648391727fc3ca07e9bc9b5c3e5c843d21fcc6d6ff77872b8"
+      },
+      {
+        "date": "2023-01-05",
+        "doy": 5,
+        "granule_id": "MCD19A2.A2023005.h24v06.061.2023026003018.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 12464,
+        "valid_aod": 864,
+        "cloud_screened": 5368,
+        "parquet_bytes": 58588,
+        "sha256": "723edb550b00b054d6c62bf5c04eadef0262b2998d46e5cd73604374827b7290"
+      },
+      {
+        "date": "2023-01-06",
+        "doy": 6,
+        "granule_id": "_tmp_MCD19A2.A2023006.h24v06.061.2023026012801.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 6232,
+        "valid_aod": 1045,
+        "cloud_screened": 5187,
+        "parquet_bytes": 59313,
+        "sha256": "6729a39b5b309e8212d6e5c914eb579741e7901096823f773a64cc571e6a4b73"
+      },
+      {
+        "date": "2023-01-07",
+        "doy": 7,
+        "granule_id": "_tmp_MCD19A2.A2023007.h24v06.061.2023026021836.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 12464,
+        "valid_aod": 2567,
+        "cloud_screened": 3665,
+        "parquet_bytes": 62717,
+        "sha256": "03e7c66117803b338ba0d99c19ddf2e02348a514c3e7e62230883020eee7f8c9"
+      },
+      {
+        "date": "2023-01-08",
+        "doy": 8,
+        "granule_id": "_tmp_MCD19A2.A2023008.h24v06.061.2023026024317.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 6232,
+        "valid_aod": 2269,
+        "cloud_screened": 3963,
+        "parquet_bytes": 61882,
+        "sha256": "bdec18741096fa15e3390b50d11d58771cb4019e7844871404206393dbe06b0e"
+      },
+      {
+        "date": "2023-01-09",
+        "doy": 9,
+        "granule_id": "_tmp_MCD19A2.A2023009.h24v06.061.2023026031143.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 12464,
+        "valid_aod": 107,
+        "cloud_screened": 6125,
+        "parquet_bytes": 53012,
+        "sha256": "393de809d9ed988d45eeaeaf2ccb3640444ff0848b44aafcb13a7a2a78fa9dec"
+      },
+      {
+        "date": "2023-01-10",
+        "doy": 10,
+        "granule_id": "_tmp_MCD19A2.A2023010.h24v06.061.2023026034416.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 12464,
+        "valid_aod": 2826,
+        "cloud_screened": 3406,
+        "parquet_bytes": 65251,
+        "sha256": "bd587b0684ee61d24cbdf61321511756f0b81ecd6418407a814297007d947263"
+      },
+      {
+        "date": "2023-01-11",
+        "doy": 11,
+        "granule_id": "_tmp_MCD19A2.A2023011.h24v06.061.2023026041224.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 9348,
+        "valid_aod": 1434,
+        "cloud_screened": 4798,
+        "parquet_bytes": 61620,
+        "sha256": "ea2f203c6a669eff8dcd32a34904b64409a071c68d28194bf8ad62f50b09db7b"
+      },
+      {
+        "date": "2023-01-12",
+        "doy": 12,
+        "granule_id": "_tmp_MCD19A2.A2023012.h24v06.061.2023026043553.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 12464,
+        "valid_aod": 4624,
+        "cloud_screened": 1608,
+        "parquet_bytes": 75003,
+        "sha256": "176887579488cf887b79bac3a5b98578b9127561ac7a159e0631c4d723cfc7f9"
+      },
+      {
+        "date": "2023-01-13",
+        "doy": 13,
+        "granule_id": "_tmp_MCD19A2.A2023013.h24v06.061.2023026045847.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 6232,
+        "valid_aod": 0,
+        "cloud_screened": 6232,
+        "parquet_bytes": 47766,
+        "sha256": "de2b5741d37e66db6471f9ed3bef99eb7d80da17ceb171f749941ede9497930f"
+      },
+      {
+        "date": "2023-01-14",
+        "doy": 14,
+        "granule_id": "_tmp_MCD19A2.A2023014.h24v06.061.2023026052053.hdf",
+        "status": "REUSED_EXISTING",
+        "total_passes": 12464,
+        "valid_aod": 3024,
+        "cloud_screened": 3208,
+        "parquet_bytes": 62117,
+        "sha256": "5b4bfd69e0cea1c4f9b72e86a0fc1a8058056bd59b6f5d3555233396a7a3c3e0"
+      },
+      {
+        "date": "2023-01-15",
+        "doy": 15,
+        "granule_id": "_tmp_MCD19A2.A2023015.h24v06.061.2023026054114.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 6232,
+        "valid_aod": 6027,
+        "cloud_screened": 205,
+        "parquet_bytes": 67603,
+        "sha256": "b806d7ba40db238119040f3b304d1bb57a6636974d0c30c6dbe894b0b3186d3b"
+      },
+      {
+        "date": "2023-01-16",
+        "doy": 16,
+        "granule_id": "_tmp_MCD19A2.A2023016.h24v06.061.2023026060250.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 6200,
+        "cloud_screened": 32,
+        "parquet_bytes": 69395,
+        "sha256": "26f0f7e646f39ccdac8925638964a38c87405febe5af2fded7a073dc3a5d1c7a"
+      },
+      {
+        "date": "2023-01-17",
+        "doy": 17,
+        "granule_id": "_tmp_MCD19A2.A2023017.h24v06.061.2023026062359.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 6117,
+        "cloud_screened": 115,
+        "parquet_bytes": 69839,
+        "sha256": "047597b118017b2b1069528ea4a7809be0d6829fbab12fb8069685b2a572c418"
+      },
+      {
+        "date": "2023-01-18",
+        "doy": 18,
+        "granule_id": "_tmp_MCD19A2.A2023018.h24v06.061.2023026064355.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6217,
+        "cloud_screened": 15,
+        "parquet_bytes": 68922,
+        "sha256": "54baccf6f9ffa7c6dc63a1b365cbf46acb60ddd102e783ad575da1f1dc79c1e1"
+      },
+      {
+        "date": "2023-01-19",
+        "doy": 19,
+        "granule_id": "_tmp_MCD19A2.A2023019.h24v06.061.2023026070023.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 4551,
+        "cloud_screened": 1681,
+        "parquet_bytes": 71773,
+        "sha256": "950c211ad03249cfd37755da02d38c76e9c8fc8937bcaad8b447da8eb6635d7b"
+      },
+      {
+        "date": "2023-01-20",
+        "doy": 20,
+        "granule_id": "_tmp_MCD19A2.A2023020.h24v06.061.2023026071451.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 6232,
+        "valid_aod": 1900,
+        "cloud_screened": 4332,
+        "parquet_bytes": 60823,
+        "sha256": "d789cf985e323c4094473a2cc70f9c6d90b734e22d4e2a045ce25143b39357f6"
+      },
+      {
+        "date": "2023-01-21",
+        "doy": 21,
+        "granule_id": "_tmp_MCD19A2.A2023021.h24v06.061.2023026073449.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 4807,
+        "cloud_screened": 541,
+        "parquet_bytes": 73766,
+        "sha256": "e4297ea175458b714278ed06850f68dcd613dfc78b8bdc27acfe7d68ab211872"
+      },
+      {
+        "date": "2023-01-22",
+        "doy": 22,
+        "granule_id": "_tmp_MCD19A2.A2023022.h24v06.061.2023026075655.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 1898,
+        "cloud_screened": 4334,
+        "parquet_bytes": 65430,
+        "sha256": "95a09797354f6d5fd022c8b0c9020e7801e1adce3642a0e51f60a2d8545585d8"
+      },
+      {
+        "date": "2023-01-23",
+        "doy": 23,
+        "granule_id": "_tmp_MCD19A2.A2023023.h24v06.061.2023026081428.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6155,
+        "cloud_screened": 77,
+        "parquet_bytes": 69431,
+        "sha256": "160ad3f160bae7f6d0e81f93f94843fa0e85136661e021400add7932a3ac43d0"
+      },
+      {
+        "date": "2023-01-24",
+        "doy": 24,
+        "granule_id": "_tmp_MCD19A2.A2023024.h24v06.061.2023026101201.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 0,
+        "cloud_screened": 6232,
+        "parquet_bytes": 50490,
+        "sha256": "6e613842deb8b8064ca85b82c43ee44aef92102e36c28cc2d6fc022a461a597c"
+      },
+      {
+        "date": "2023-01-25",
+        "doy": 25,
+        "granule_id": "_tmp_MCD19A2.A2023025.h24v06.061.2023027032744.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 0,
+        "cloud_screened": 5820,
+        "parquet_bytes": 49444,
+        "sha256": "f149e515c67ec16e24920635f553f856133168584732cab0af276ae474863324"
+      },
+      {
+        "date": "2023-01-26",
+        "doy": 26,
+        "granule_id": "_tmp_MCD19A2.A2023026.h24v06.061.2023027173154.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 332,
+        "cloud_screened": 5900,
+        "parquet_bytes": 54837,
+        "sha256": "b2e4e6cb47a40aa84e855a44ea7659491db47ac050b6d4da6e25c940c9c3dd70"
+      },
+      {
+        "date": "2023-01-27",
+        "doy": 27,
+        "granule_id": "_tmp_MCD19A2.A2023027.h24v06.061.2023028171603.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6138,
+        "cloud_screened": 94,
+        "parquet_bytes": 68200,
+        "sha256": "d0a79d9664118f7f3055c9fedb02e16fe60d30bfa5fdc914f03cc23e82b5d03f"
+      },
+      {
+        "date": "2023-01-28",
+        "doy": 28,
+        "granule_id": "_tmp_MCD19A2.A2023028.h24v06.061.2023029165245.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 6228,
+        "cloud_screened": 4,
+        "parquet_bytes": 68078,
+        "sha256": "ff0b9606697c90e76350c132e7aa42e163b4e0f22130c08c8bf0c3c2ccdbb4a6"
+      },
+      {
+        "date": "2023-01-29",
+        "doy": 29,
+        "granule_id": "_tmp_MCD19A2.A2023029.h24v06.061.2023030162157.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 0,
+        "cloud_screened": 6232,
+        "parquet_bytes": 49346,
+        "sha256": "8a5ccf8ee84c0af2f28da28bfbc34c3042f38ae11462992329b13b6e6902073a"
+      },
+      {
+        "date": "2023-01-30",
+        "doy": 30,
+        "granule_id": "_tmp_MCD19A2.A2023030.h24v06.061.2023031164427.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 0,
+        "cloud_screened": 6232,
+        "parquet_bytes": 49551,
+        "sha256": "fe04387f81df5216dbf659b91cd2077ef83205cdcb1a8ab54ed1c9c1486ca364"
+      },
+      {
+        "date": "2023-01-31",
+        "doy": 31,
+        "granule_id": "_tmp_MCD19A2.A2023031.h24v06.061.2023032205837.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 97,
+        "cloud_screened": 6135,
+        "parquet_bytes": 52656,
+        "sha256": "520ff1f27eb07c13a05e40b17616a0172a0fb5b261cd0055eb8245598597f2f2"
+      }
+    ],
+    "merra2_records": [
+      {
+        "date": "2023-01-01",
+        "filename": "MERRA2_delhi_authentic_20230101.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "0ba3e20d5ac277780f5f43b19b47b50772c67ba6428b6fb3abb0e54954e5f901"
+      },
+      {
+        "date": "2023-01-02",
+        "filename": "MERRA2_delhi_authentic_20230102.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "10311e3a4a780e1124443713abcbefce5451789db775a1ddf12859ca6aa59c90"
+      },
+      {
+        "date": "2023-01-03",
+        "filename": "MERRA2_delhi_authentic_20230103.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "c0db0f1c52af7d9246fd3f0d472803b968d1486559e6598719e3b4f5f1edc720"
+      },
+      {
+        "date": "2023-01-04",
+        "filename": "MERRA2_delhi_authentic_20230104.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "191b0feb7ee820bdda1c3adad7f3caf31edfe04b4adde02ec089dcbcb4689d6c"
+      },
+      {
+        "date": "2023-01-05",
+        "filename": "MERRA2_delhi_authentic_20230105.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "7fb84cce6757b6d367942cd6482962240ae6dda8208189ac1171c9c34e3dd4a7"
+      },
+      {
+        "date": "2023-01-06",
+        "filename": "MERRA2_delhi_authentic_20230106.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "fbfda400d15f811a101814c86c4067ae296212825df6d7bffaf121402b5af10c"
+      },
+      {
+        "date": "2023-01-07",
+        "filename": "MERRA2_delhi_authentic_20230107.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "0399f15a099dad22d0f8eaad58f987e794a1bd4c499c2656a788a872a1550631"
+      },
+      {
+        "date": "2023-01-08",
+        "filename": "MERRA2_delhi_authentic_20230108.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "8d6ce4ec57c1577d0e5a556352b0c7c2bcf484d2ac82f22f7c05336111a530d5"
+      },
+      {
+        "date": "2023-01-09",
+        "filename": "MERRA2_delhi_authentic_20230109.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "02b26e3fcdd393232ea508f8f5278cd3abc36aa8943fab495da381e2377ca433"
+      },
+      {
+        "date": "2023-01-10",
+        "filename": "MERRA2_delhi_authentic_20230110.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "354f2c818c06ffba1905cd405543d2b19e236182caad3f6d2521d410ab76c142"
+      },
+      {
+        "date": "2023-01-11",
+        "filename": "MERRA2_delhi_authentic_20230111.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "b9a98f6c982e98e837081888354959457795d54db12faa7eefd0b7a066fcc901"
+      },
+      {
+        "date": "2023-01-12",
+        "filename": "MERRA2_delhi_authentic_20230112.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "0341404c83509c5b1de74deb9d00b5b52f684360c21b6728317be24b15103e3d"
+      },
+      {
+        "date": "2023-01-13",
+        "filename": "MERRA2_delhi_authentic_20230113.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "fad34f09b0849f99eb5de491c373cdb67bfe269ae4d286e7ac9471dba68d9086"
+      },
+      {
+        "date": "2023-01-14",
+        "filename": "MERRA2_delhi_authentic_20230114.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "d7304b89b0b360c1dc971e8abc7df73f1a71e8663e48c51f42bbd376f897648e"
+      },
+      {
+        "date": "2023-01-15",
+        "filename": "MERRA2_delhi_authentic_20230115.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "0710ae24758430ff24348e1ed18ce21625cc159cddf492da5c5230b7afdf3d49"
+      },
+      {
+        "date": "2023-01-16",
+        "filename": "MERRA2_delhi_authentic_20230116.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "c3673bfab551f7670b26342fe9bf528b31cce918b6cf6f529d81c5e271df5793"
+      },
+      {
+        "date": "2023-01-17",
+        "filename": "MERRA2_delhi_authentic_20230117.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "63724e59efbe6813fd929855a1a8c28be6cdb30f95880d01715f2d0021d15a98"
+      },
+      {
+        "date": "2023-01-18",
+        "filename": "MERRA2_delhi_authentic_20230118.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "471c4afde71a761274634f2b23757edcafe4821c949080c2eacb56f71e50472b"
+      },
+      {
+        "date": "2023-01-19",
+        "filename": "MERRA2_delhi_authentic_20230119.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "ff2e31b1c7cdbefa9b98cbb021072d90935339fe513636e9d0a099b4cbf5584d"
+      },
+      {
+        "date": "2023-01-20",
+        "filename": "MERRA2_delhi_authentic_20230120.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "166347e4150a261c31f5376c88ec8f3787358a8859a189aa946b23cd3fbf6128"
+      },
+      {
+        "date": "2023-01-21",
+        "filename": "MERRA2_delhi_authentic_20230121.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "6a0c93c79b04a8b81e5d2339fec5468adfa57fbdb4404656b7cd2855e22c172d"
+      },
+      {
+        "date": "2023-01-22",
+        "filename": "MERRA2_delhi_authentic_20230122.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "fff4ac8398d0a46fb5a690f4134fee0554258cbdee948dc6549d0e84f420fb9b"
+      },
+      {
+        "date": "2023-01-23",
+        "filename": "MERRA2_delhi_authentic_20230123.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "2cdb37a09dca55539900e0e3666bbb6fb03f7cffbd641f5388bffb8f86d1e3f9"
+      },
+      {
+        "date": "2023-01-24",
+        "filename": "MERRA2_delhi_authentic_20230124.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "87653297ced6a589cf43dd1865b1ccc84cde9624aba9b573f47c030514f92a4d"
+      },
+      {
+        "date": "2023-01-25",
+        "filename": "MERRA2_delhi_authentic_20230125.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "e511c48a3c04cf3ca9e9b5a05faa70f7fc44151311cd82a2786edafcfbc68a3a"
+      },
+      {
+        "date": "2023-01-26",
+        "filename": "MERRA2_delhi_authentic_20230126.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "7ac55c5749df71b04244408ec54657b651a077dcd10a570494a188bcd1ba18b0"
+      },
+      {
+        "date": "2023-01-27",
+        "filename": "MERRA2_delhi_authentic_20230127.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "a1bc84a060e348dff28856b657a80bc6c49931423ffa609dca6c34dfca056895"
+      },
+      {
+        "date": "2023-01-28",
+        "filename": "MERRA2_delhi_authentic_20230128.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "7c6c6d4762e44c881021ccb3bf72ac86076f2519a02b8adf534ab710c802f132"
+      },
+      {
+        "date": "2023-01-29",
+        "filename": "MERRA2_delhi_authentic_20230129.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "6408bf7e8c17c56bddb6aaf2af629bb9c570a061c3e5cd498dd41ba934485a4f"
+      },
+      {
+        "date": "2023-01-30",
+        "filename": "MERRA2_delhi_authentic_20230130.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "67dabee9e961d6790f72fc2cc436f6ca3ba4407961e78b7179c7448cda9a8d5a"
+      },
+      {
+        "date": "2023-01-31",
+        "filename": "MERRA2_delhi_authentic_20230131.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "3773da1d8f512ebd0188387bf055374f34b39c8f0a4c39a424d9f4f4a1933002"
+      }
+    ]
+  },
+  {
+    "month": 2,
+    "start_date": "2023-02-01",
+    "end_date": "2023-02-28",
+    "elapsed_seconds": 433.3,
+    "s5p_granules_total": 33,
+    "s5p_granules_streamed": 33,
+    "modis_tiles_total": 28,
+    "modis_tiles_downloaded": 28,
+    "merra2_days_total": 28,
+    "merra2_days_downloaded": 24,
+    "s5p_records": [
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230201T071021_20230201T085151_27480_03_020400_20230202T232710.nc",
+        "date": "2023-02-01",
+        "orbit": 27480,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 122,
+        "qa_gt_50": 122,
+        "qa_gt_75": 122,
+        "parquet_bytes": 13766,
+        "sha256": "ded5b2dfacf98a39db86b50ad239ed86e5665cb9ec6601ba3d0fa1ab038579bc"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230202T065124_20230202T083254_27494_03_020400_20230203T230839.nc",
+        "date": "2023-02-02",
+        "orbit": 27494,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 120,
+        "qa_gt_50": 120,
+        "qa_gt_75": 120,
+        "parquet_bytes": 13710,
+        "sha256": "9330979a1ab013d145f607125a330534726cf6286ee0616a7ec3912426e89300"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230203T063227_20230203T081358_27508_03_020400_20230204T224607.nc",
+        "date": "2023-02-03",
+        "orbit": 27508,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 70,
+        "qa_gt_50": 70,
+        "qa_gt_75": 70,
+        "parquet_bytes": 12421,
+        "sha256": "aaba321b513fd1199004a148b4d5e5205b1ebe795b13fd8cf16cc18b918842dd"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230204T061331_20230204T075501_27522_03_020400_20230205T223344.nc",
+        "date": "2023-02-04",
+        "orbit": 27522,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 36,
+        "qa_gt_50": 36,
+        "qa_gt_75": 36,
+        "parquet_bytes": 11417,
+        "sha256": "75314dbcdfbccd276b8bf538ea59dbee823ed3d4904c85ddf9ca0b6b0045685d"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230204T075501_20230204T093631_27523_03_020400_20230206T000416.nc",
+        "date": "2023-02-04",
+        "orbit": 27523,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 57,
+        "qa_gt_50": 57,
+        "qa_gt_75": 57,
+        "parquet_bytes": 11979,
+        "sha256": "949f68debb36d180b81e5b3fe7cea7e02265d2b4fd24913edb69b4101670af25"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230205T073604_20230205T091735_27537_03_020400_20230206T235158.nc",
+        "date": "2023-02-05",
+        "orbit": 27537,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 58,
+        "qa_gt_50": 58,
+        "qa_gt_75": 58,
+        "parquet_bytes": 11999,
+        "sha256": "5798979fb265cedf4555416a917e2e4470463f11e2f9097df6795fae72a4d7f3"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230206T071708_20230206T085838_27551_03_020400_20230207T233109.nc",
+        "date": "2023-02-06",
+        "orbit": 27551,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 103,
+        "qa_gt_50": 103,
+        "qa_gt_75": 103,
+        "parquet_bytes": 13264,
+        "sha256": "fe776ac3a612b2f1cee82b7f81f52035d856d46ab84112771b1540533524b952"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230207T065812_20230207T083942_27565_03_020400_20230208T231506.nc",
+        "date": "2023-02-07",
+        "orbit": 27565,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 128,
+        "qa_gt_50": 128,
+        "qa_gt_75": 128,
+        "parquet_bytes": 13909,
+        "sha256": "ecd604fde46e8da56bf41e3d5d04a6f2fcff64c4427d2b27f85ba2b0f4a13df5"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230208T063915_20230208T082046_27579_03_020400_20230209T225209.nc",
+        "date": "2023-02-08",
+        "orbit": 27579,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 88,
+        "qa_gt_50": 88,
+        "qa_gt_75": 88,
+        "parquet_bytes": 12890,
+        "sha256": "2826bb6ce11754c110bf78f04282e16951be1146d409e175228f5c484ae6ee10"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230209T062019_20230209T080149_27593_03_020400_20230210T223218.nc",
+        "date": "2023-02-09",
+        "orbit": 27593,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 47,
+        "qa_gt_50": 47,
+        "qa_gt_75": 47,
+        "parquet_bytes": 11707,
+        "sha256": "00c258b037681b14f01d04801d65c1527da20375a2566ccb4f339de3ecdda84a"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230210T060123_20230210T074253_27607_03_020400_20230211T221326.nc",
+        "date": "2023-02-10",
+        "orbit": 27607,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 0,
+        "qa_gt_50": 0,
+        "qa_gt_75": 0,
+        "parquet_bytes": 636,
+        "sha256": "f406ab1dc4beaf9d001ff61436ea050879c67d14ddfce3fbff7c9d1c81248634"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230210T074253_20230210T092423_27608_03_020400_20230211T235513.nc",
+        "date": "2023-02-10",
+        "orbit": 27608,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 48,
+        "qa_gt_50": 48,
+        "qa_gt_75": 48,
+        "parquet_bytes": 11723,
+        "sha256": "dbe75ae26013f78ca89889d3eca8ed493d01f557769cd310fbe340f1b9e59b91"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230211T072357_20230211T090527_27622_03_020400_20230212T233406.nc",
+        "date": "2023-02-11",
+        "orbit": 27622,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 86,
+        "qa_gt_50": 86,
+        "qa_gt_75": 86,
+        "parquet_bytes": 12829,
+        "sha256": "39eccf2162c3eb9f59dd16cd87b1ce8ecde3d618f4259c16a74c3d0c1e96e585"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230212T070501_20230212T084631_27636_03_020400_20230213T231150.nc",
+        "date": "2023-02-12",
+        "orbit": 27636,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 130,
+        "qa_gt_50": 130,
+        "qa_gt_75": 130,
+        "parquet_bytes": 13995,
+        "sha256": "9887f8ba37fe08a2404ae6b5b031714ab3f0d29068e83c202dd555641bfe1275"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230213T064605_20230213T082735_27650_03_020400_20230214T225702.nc",
+        "date": "2023-02-13",
+        "orbit": 27650,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 103,
+        "qa_gt_50": 103,
+        "qa_gt_75": 103,
+        "parquet_bytes": 13268,
+        "sha256": "29819000724233df3fbb2d5bd8bdca6dd6af8621ff13e08d36ef09939dc25cc7"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230214T062708_20230214T080839_27664_03_020400_20230215T224137.nc",
+        "date": "2023-02-14",
+        "orbit": 27664,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 57,
+        "qa_gt_50": 57,
+        "qa_gt_75": 57,
+        "parquet_bytes": 11992,
+        "sha256": "65789deb5f286d760d145eb12bc3cf3a81bec6126d95408f08961207f81131df"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230215T060812_20230215T074943_27678_03_020400_20230216T221942.nc",
+        "date": "2023-02-15",
+        "orbit": 27678,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 58,
+        "qa_gt_50": 58,
+        "qa_gt_75": 58,
+        "parquet_bytes": 12016,
+        "sha256": "bedf7cde36d92faaab4f2d1423b875b2e831a71ba8873b44a8dbf8c8e0161e3b"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230215T074943_20230215T093113_27679_03_020400_20230217T000342.nc",
+        "date": "2023-02-15",
+        "orbit": 27679,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 37,
+        "qa_gt_50": 37,
+        "qa_gt_75": 37,
+        "parquet_bytes": 11425,
+        "sha256": "62dd3dbcdcceab3c044325c74750dc88f8c55c9b5fa1127f5b0c3259ab399a55"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230216T073047_20230216T091217_27693_03_020400_20230217T234455.nc",
+        "date": "2023-02-16",
+        "orbit": 27693,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 72,
+        "qa_gt_50": 72,
+        "qa_gt_75": 72,
+        "parquet_bytes": 12461,
+        "sha256": "2655821310db0f3c7753ecf9eed4cd4927105388fcae05fde9445063c6c2a282"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230217T071151_20230217T085321_27707_03_020400_20230218T232644.nc",
+        "date": "2023-02-17",
+        "orbit": 27707,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 119,
+        "qa_gt_50": 119,
+        "qa_gt_75": 119,
+        "parquet_bytes": 13682,
+        "sha256": "24d62422e23f89db14dfa6291db888d20b4b2f673c1f95e00764167b990fccd1"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230218T065255_20230218T083425_27721_03_020400_20230219T230412.nc",
+        "date": "2023-02-18",
+        "orbit": 27721,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 121,
+        "qa_gt_50": 121,
+        "qa_gt_75": 121,
+        "parquet_bytes": 13794,
+        "sha256": "31b311e0894659d8758d9a4df77225b549cf3e6f99231f7b6ea6166c360ead6c"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230219T063359_20230219T081529_27735_03_020400_20230220T224407.nc",
+        "date": "2023-02-19",
+        "orbit": 27735,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 66,
+        "qa_gt_50": 66,
+        "qa_gt_75": 61,
+        "parquet_bytes": 12351,
+        "sha256": "552f46f09560d0eb7304d42879dcf95acbc981706ae2829819b74688c01253d1"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230220T061503_20230220T075633_27749_03_020400_20230221T223114.nc",
+        "date": "2023-02-20",
+        "orbit": 27749,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 38,
+        "qa_gt_50": 38,
+        "qa_gt_75": 38,
+        "parquet_bytes": 11474,
+        "sha256": "f83efc45f766f402417bbf41080affcfe187f03c87a5490bcb1ee6ce6261edcc"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230220T075633_20230220T093803_27750_03_020400_20230222T000349.nc",
+        "date": "2023-02-20",
+        "orbit": 27750,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 58,
+        "qa_gt_50": 58,
+        "qa_gt_75": 58,
+        "parquet_bytes": 12006,
+        "sha256": "df0c99fe8e1a521c7f184b954f1f401f8dbcf479a57b04ae87b29f5b3b21313e"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230221T073737_20230221T091907_27764_03_020400_20230222T235106.nc",
+        "date": "2023-02-21",
+        "orbit": 27764,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 59,
+        "qa_gt_50": 59,
+        "qa_gt_75": 59,
+        "parquet_bytes": 12025,
+        "sha256": "aa072e34f8b9a7b274a134bb1fbfc4554ee3e320be39dc8af7afe1af39210f15"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230222T071841_20230222T090012_27778_03_020400_20230223T232035.nc",
+        "date": "2023-02-22",
+        "orbit": 27778,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 108,
+        "qa_gt_50": 108,
+        "qa_gt_75": 108,
+        "parquet_bytes": 13429,
+        "sha256": "00206423cd5e42b68f513ab693f4bc65722b35a8f157c723361627c6c09b14c1"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230223T065945_20230223T084116_27792_03_020400_20230224T232103.nc",
+        "date": "2023-02-23",
+        "orbit": 27792,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 129,
+        "qa_gt_50": 129,
+        "qa_gt_75": 129,
+        "parquet_bytes": 13984,
+        "sha256": "8759b3f6a5451745e429a4a523bfb8514816716c79277bf94a11e8bd17563e98"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230224T064050_20230224T082220_27806_03_020400_20230225T225950.nc",
+        "date": "2023-02-24",
+        "orbit": 27806,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 87,
+        "qa_gt_50": 87,
+        "qa_gt_75": 86,
+        "parquet_bytes": 12898,
+        "sha256": "26e3e55b682cba1c54113cc8ac0a1051659c3acc566d3929af307ac704654b7b"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230225T062154_20230225T080324_27820_03_020400_20230226T223943.nc",
+        "date": "2023-02-25",
+        "orbit": 27820,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 43,
+        "qa_gt_50": 43,
+        "qa_gt_75": 43,
+        "parquet_bytes": 11612,
+        "sha256": "5e849c650d704028cd2663ac6d9b2dc4f0ec1ad959a974e1958b4ef382794392"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230226T060258_20230226T074428_27834_03_020400_20230227T222327.nc",
+        "date": "2023-02-26",
+        "orbit": 27834,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 0,
+        "qa_gt_50": 0,
+        "qa_gt_75": 0,
+        "parquet_bytes": 636,
+        "sha256": "c2b6de79e8200ac0994fddc297451e887578b52c468e3ac3ee98dfc7291dc399"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230226T074428_20230226T092559_27835_03_020400_20230227T235208.nc",
+        "date": "2023-02-26",
+        "orbit": 27835,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 40,
+        "qa_gt_50": 40,
+        "qa_gt_75": 40,
+        "parquet_bytes": 11506,
+        "sha256": "a74fe75edf0db6603e096ccc187af4933e17eb0e9365aa63e800297541aab2c8"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230227T072533_20230227T090703_27849_03_020400_20230228T233424.nc",
+        "date": "2023-02-27",
+        "orbit": 27849,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 87,
+        "qa_gt_50": 87,
+        "qa_gt_75": 87,
+        "parquet_bytes": 12863,
+        "sha256": "ff0bf0f87ec9610a75ecac10582b7513755573f93c8afa8c4fa59a661bc83d18"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230228T070637_20230228T084807_27863_03_020400_20230301T231707.nc",
+        "date": "2023-02-28",
+        "orbit": 27863,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 132,
+        "qa_gt_50": 132,
+        "qa_gt_75": 125,
+        "parquet_bytes": 14061,
+        "sha256": "81872cb0059f39348ee81033a136e1654017776e53a2cff35bb2ad2f2527920f"
+      }
+    ],
+    "modis_records": [
+      {
+        "date": "2023-02-01",
+        "doy": 32,
+        "granule_id": "_tmp_MCD19A2.A2023032.h24v06.061.2023034204837.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 5515,
+        "cloud_screened": 27,
+        "parquet_bytes": 66422,
+        "sha256": "7b504e77180e8cc11a59e844a542d206f172d3f9086c8f6bbc3b181c41535dcc"
+      },
+      {
+        "date": "2023-02-02",
+        "doy": 33,
+        "granule_id": "_tmp_MCD19A2.A2023033.h24v06.061.2023034235101.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 4992,
+        "cloud_screened": 211,
+        "parquet_bytes": 68646,
+        "sha256": "c2ae36cd89e9c4ff464ebca43f794664792a00c2f4b17533c25ede9311a61526"
+      },
+      {
+        "date": "2023-02-03",
+        "doy": 34,
+        "granule_id": "_tmp_MCD19A2.A2023034.h24v06.061.2023035181836.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6207,
+        "cloud_screened": 25,
+        "parquet_bytes": 68690,
+        "sha256": "a13f3df579e91075c4e837df9ccc52d9a0c8c1efbb45a693e5c2d6f35445ac6e"
+      },
+      {
+        "date": "2023-02-04",
+        "doy": 35,
+        "granule_id": "_tmp_MCD19A2.A2023035.h24v06.061.2023036162928.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6229,
+        "cloud_screened": 3,
+        "parquet_bytes": 68227,
+        "sha256": "99f12cf1ba83243e5df0afda5ccffb04ccb664dc1d9c7756ad536122ba24a0f7"
+      },
+      {
+        "date": "2023-02-05",
+        "doy": 36,
+        "granule_id": "_tmp_MCD19A2.A2023036.h24v06.061.2023038225117.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6215,
+        "cloud_screened": 17,
+        "parquet_bytes": 66176,
+        "sha256": "d664afecb817c3d401cf5b46991fbf1f0a7b8cf8f5e510b659795fff8f18fe8b"
+      },
+      {
+        "date": "2023-02-06",
+        "doy": 37,
+        "granule_id": "_tmp_MCD19A2.A2023037.h24v06.061.2023039144301.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6119,
+        "cloud_screened": 113,
+        "parquet_bytes": 70460,
+        "sha256": "8d32399aeeeeea4a7e692b9f454bf785ac716f0a86f286e867ce3b269dbd34c9"
+      },
+      {
+        "date": "2023-02-07",
+        "doy": 38,
+        "granule_id": "_tmp_MCD19A2.A2023038.h24v06.061.2023039175619.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 5996,
+        "cloud_screened": 236,
+        "parquet_bytes": 73091,
+        "sha256": "05b8558e55165e84b8e4d655720acd7ac34bf27e2a03863530a420b7f1481b6b"
+      },
+      {
+        "date": "2023-02-08",
+        "doy": 39,
+        "granule_id": "_tmp_MCD19A2.A2023039.h24v06.061.2023040163044.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 5613,
+        "cloud_screened": 619,
+        "parquet_bytes": 68374,
+        "sha256": "0579198bbc06a803b88416a9929d8ebd00e372bfdd6c3d5a6b173a85a4d9eac8"
+      },
+      {
+        "date": "2023-02-09",
+        "doy": 40,
+        "granule_id": "_tmp_MCD19A2.A2023040.h24v06.061.2023041184140.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 6150,
+        "cloud_screened": 82,
+        "parquet_bytes": 69206,
+        "sha256": "2d24512cf25974485ef4d61c441d4e7f93d55b00e6b6fd9af0cb429c24c9ed8f"
+      },
+      {
+        "date": "2023-02-10",
+        "doy": 41,
+        "granule_id": "_tmp_MCD19A2.A2023041.h24v06.061.2023044201807.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 4665,
+        "cloud_screened": 1567,
+        "parquet_bytes": 68396,
+        "sha256": "200d4779cf9f0cea9a9050f12da574ba1d4993751319d1b22c88c23ed2ab8147"
+      },
+      {
+        "date": "2023-02-11",
+        "doy": 42,
+        "granule_id": "_tmp_MCD19A2.A2023042.h24v06.061.2023045001155.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 5834,
+        "cloud_screened": 398,
+        "parquet_bytes": 73146,
+        "sha256": "8eb143b963e44ca013036809d4c9d38690ac585702aee6d7f9b57ef08c47d093"
+      },
+      {
+        "date": "2023-02-12",
+        "doy": 43,
+        "granule_id": "_tmp_MCD19A2.A2023043.h24v06.061.2023045102309.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6225,
+        "cloud_screened": 7,
+        "parquet_bytes": 67039,
+        "sha256": "f979df451fdab5153c2ec05765b8c8b5aeedaa2c9d2458dc6cfa5eafafbd7e0b"
+      },
+      {
+        "date": "2023-02-13",
+        "doy": 44,
+        "granule_id": "_tmp_MCD19A2.A2023044.h24v06.061.2023045220004.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6222,
+        "cloud_screened": 10,
+        "parquet_bytes": 64658,
+        "sha256": "3bd1058d4cc2d39cd09666e8e48859c72aa54dd5890457c0541a7faa109fe97a"
+      },
+      {
+        "date": "2023-02-14",
+        "doy": 45,
+        "granule_id": "_tmp_MCD19A2.A2023045.h24v06.061.2023047075124.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6193,
+        "cloud_screened": 39,
+        "parquet_bytes": 68381,
+        "sha256": "f378551f59fa5d404405069501220959093e2d17d21f1ec7d5f7b3df65e62a9a"
+      },
+      {
+        "date": "2023-02-15",
+        "doy": 46,
+        "granule_id": "_tmp_MCD19A2.A2023046.h24v06.061.2023048155928.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6222,
+        "cloud_screened": 10,
+        "parquet_bytes": 67651,
+        "sha256": "1055204ad338eac2532df200cdd084efcf586100c2c6b8242dab4eb43b1efd12"
+      },
+      {
+        "date": "2023-02-16",
+        "doy": 47,
+        "granule_id": "_tmp_MCD19A2.A2023047.h24v06.061.2023049142120.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 4553,
+        "cloud_screened": 1679,
+        "parquet_bytes": 72525,
+        "sha256": "9e65938b6b2bb04d178a805672f496afc865b4ac6a49d013ac533c88f6f68a4d"
+      },
+      {
+        "date": "2023-02-17",
+        "doy": 48,
+        "granule_id": "_tmp_MCD19A2.A2023048.h24v06.061.2023051013638.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 0,
+        "cloud_screened": 6232,
+        "parquet_bytes": 50298,
+        "sha256": "bcbbc3febca1df9e3e21d619eef2dbb907ee4e872eee1fbfafc63a94938f976d"
+      },
+      {
+        "date": "2023-02-18",
+        "doy": 49,
+        "granule_id": "_tmp_MCD19A2.A2023049.h24v06.061.2023053024605.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6232,
+        "cloud_screened": 0,
+        "parquet_bytes": 73794,
+        "sha256": "3fdba07af68e2ac38e40c6b937bc19e34d689137ce3cc4feaa744a15859930c0"
+      },
+      {
+        "date": "2023-02-19",
+        "doy": 50,
+        "granule_id": "_tmp_MCD19A2.A2023050.h24v06.061.2023053153059.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 4449,
+        "cloud_screened": 1783,
+        "parquet_bytes": 71207,
+        "sha256": "ce61c1f75cb91a17aeddd6490e44ce3c003d7916bd15c42513664a44dbb589c7"
+      },
+      {
+        "date": "2023-02-20",
+        "doy": 51,
+        "granule_id": "_tmp_MCD19A2.A2023051.h24v06.061.2023054124604.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 2350,
+        "cloud_screened": 3882,
+        "parquet_bytes": 67355,
+        "sha256": "6f600db20aedd68b0ca412dc482422d7947818c396fde8d9d797057383f700ed"
+      },
+      {
+        "date": "2023-02-21",
+        "doy": 52,
+        "granule_id": "_tmp_MCD19A2.A2023052.h24v06.061.2023055215427.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6003,
+        "cloud_screened": 229,
+        "parquet_bytes": 71874,
+        "sha256": "c1f5dba3b4120992f25067a41da6ea383a5ced576add027ed4ff788af48d7c37"
+      },
+      {
+        "date": "2023-02-22",
+        "doy": 53,
+        "granule_id": "_tmp_MCD19A2.A2023053.h24v06.061.2023057010015.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 0,
+        "cloud_screened": 6232,
+        "parquet_bytes": 50149,
+        "sha256": "5e3349944c16d05eca9ace7f4937a30303c1ee3589f4a5b96748a14831168a3e"
+      },
+      {
+        "date": "2023-02-23",
+        "doy": 54,
+        "granule_id": "_tmp_MCD19A2.A2023054.h24v06.061.2023057054744.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6197,
+        "cloud_screened": 35,
+        "parquet_bytes": 68188,
+        "sha256": "2b96931cbdc79d9185701fabbe621d79b7ecb0a382efcfe6b41ac494db92d16d"
+      },
+      {
+        "date": "2023-02-24",
+        "doy": 55,
+        "granule_id": "_tmp_MCD19A2.A2023055.h24v06.061.2023057125955.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 708,
+        "cloud_screened": 5524,
+        "parquet_bytes": 57416,
+        "sha256": "2399235f17f991ecd75e04941cc59e3f957aaa87cd57cbfcfa117b341b01c29a"
+      },
+      {
+        "date": "2023-02-25",
+        "doy": 56,
+        "granule_id": "_tmp_MCD19A2.A2023056.h24v06.061.2023058154735.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6232,
+        "cloud_screened": 0,
+        "parquet_bytes": 68753,
+        "sha256": "22efc6d7f40c751201f8e51f61a7d1a18d38b102c46fa2143d5fbfdb0623eaef"
+      },
+      {
+        "date": "2023-02-26",
+        "doy": 57,
+        "granule_id": "_tmp_MCD19A2.A2023057.h24v06.061.2023058171128.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 5794,
+        "cloud_screened": 438,
+        "parquet_bytes": 70926,
+        "sha256": "4db5845e46ba5264e4f0c2fa11c3bf05e754ea9291d99e176bbe709a63cc7483"
+      },
+      {
+        "date": "2023-02-27",
+        "doy": 58,
+        "granule_id": "_tmp_MCD19A2.A2023058.h24v06.061.2023059165642.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6203,
+        "cloud_screened": 29,
+        "parquet_bytes": 69954,
+        "sha256": "850520f294c149b2fe797728f0102d31191e106d38cddd56cd0bbc2b66baaff0"
+      },
+      {
+        "date": "2023-02-28",
+        "doy": 59,
+        "granule_id": "_tmp_MCD19A2.A2023059.h24v06.061.2023060165750.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 2164,
+        "cloud_screened": 4068,
+        "parquet_bytes": 58371,
+        "sha256": "5f1bf898df0635b236e06ad08a92fcb68e4646bf34d78bd4502c9abdc41632d9"
+      }
+    ],
+    "merra2_records": [
+      {
+        "date": "2023-02-01",
+        "filename": "MERRA2_delhi_authentic_20230201.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "3d25508e6105b8283e2f5075d852c87d4611a779fca8ceca5619ffc78d1eec1b"
+      },
+      {
+        "date": "2023-02-02",
+        "filename": "MERRA2_delhi_authentic_20230202.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "d1c5f25b49998b035d7c131ac65fe1900d4f2de21b4eb0b46d2ec26cc630699a"
+      },
+      {
+        "date": "2023-02-03",
+        "filename": "MERRA2_delhi_authentic_20230203.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "c4a203cb6890d91d9a439b904645321fa302238988847913e468c687abaebd59"
+      },
+      {
+        "date": "2023-02-04",
+        "filename": "MERRA2_delhi_authentic_20230204.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "79d112b2211be7a96748ed90f0ec9b3a83ea19185cbbb5b6114e4a6498e1ce5d"
+      },
+      {
+        "date": "2023-02-05",
+        "filename": "MERRA2_delhi_authentic_20230205.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "25c5da837b8633f4808c9b943e4897c2fd7bbd60da0073d4a6a5bd4e738d3b10"
+      },
+      {
+        "date": "2023-02-06",
+        "filename": "MERRA2_delhi_authentic_20230206.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "76e70743fcea20161d2f05e32c58a4ce362c3e5dd3ce18826d0244e87806cde1"
+      },
+      {
+        "date": "2023-02-07",
+        "filename": "MERRA2_delhi_authentic_20230207.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "a32a395a0b4fe56a608bc7fc250560aee7fe6146b03f19c01f5fdc9cd3793dd1"
+      },
+      {
+        "date": "2023-02-08",
+        "filename": "MERRA2_delhi_authentic_20230208.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "c27b394cdaee727cad4d0076daa97a65e6445fad07e062c9058d3950900701ff"
+      },
+      {
+        "date": "2023-02-09",
+        "filename": "MERRA2_delhi_authentic_20230209.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "90f442f7bea77e81b70e64e54cae75a0c717cc77f5a39889103de9c4b8541f53"
+      },
+      {
+        "date": "2023-02-10",
+        "filename": "MERRA2_delhi_authentic_20230210.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "eabbaf94aa2a66ba4b02ee357efa22663506393ce55cb51ef36d23a3e91dacb2"
+      },
+      {
+        "date": "2023-02-11",
+        "filename": "MERRA2_delhi_authentic_20230211.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "b1d40a7a12ad367e10062f61e28299a50dddde110cb80f333d3d801c3e926ae0"
+      },
+      {
+        "date": "2023-02-12",
+        "filename": "MERRA2_delhi_authentic_20230212.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "2b427a8b6ce59b8add6fab2dcf0097f5d807807b46d0aa4fa4e9188e97371707"
+      },
+      {
+        "date": "2023-02-13",
+        "filename": "MERRA2_delhi_authentic_20230213.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "21e8671a2a2698ab85d2c90cf808dad290b37217d9443a9afa64bc1914eb4238"
+      },
+      {
+        "date": "2023-02-14",
+        "filename": "MERRA2_delhi_authentic_20230214.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "9c2ce64a4d038f21a6882bb54e6387b230e3112545943b5e990dfc2ac13a81b4"
+      },
+      {
+        "date": "2023-02-15",
+        "filename": "MERRA2_delhi_authentic_20230215.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "8ffddceef3a1956831594379b1b70be9872fe6c568e859017343647addb28b9f"
+      },
+      {
+        "date": "2023-02-16",
+        "filename": "MERRA2_delhi_authentic_20230216.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "4d872b874c494245bcba2f9f6676e029d4c9bd89d6541a808f3aa3714ec8dd15"
+      },
+      {
+        "date": "2023-02-17",
+        "filename": "MERRA2_delhi_authentic_20230217.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "10f84756c2d4fd6642be1a1fabb84381898fd5e70a67a3819b73bdbe4bfffb9d"
+      },
+      {
+        "date": "2023-02-18",
+        "filename": "MERRA2_delhi_authentic_20230218.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "439ac91b9368eec6725bdaec118e22cff7e55105484fe541bd9c00128363c589"
+      },
+      {
+        "date": "2023-02-19",
+        "filename": "MERRA2_delhi_authentic_20230219.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "6340e2a025a9616b6225c986cac62a05e87aa5188cbb7b0b878d3cc32196eeac"
+      },
+      {
+        "date": "2023-02-20",
+        "filename": "MERRA2_delhi_authentic_20230220.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "d7cd6de5abdeeb91b55103952585f8a2880e2fa09a493059d65d64ddbee6a726"
+      },
+      {
+        "date": "2023-02-21",
+        "filename": "MERRA2_delhi_authentic_20230221.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "3253e743c0c5c11b4bdbaf58a261dde1979088d70077992213513119e6252f22"
+      },
+      {
+        "date": "2023-02-22",
+        "filename": "MERRA2_delhi_authentic_20230222.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "fbade611e068dbed30c35e2f7a65d73fef36f0adab0bd4024c83c09df834749f"
+      },
+      {
+        "date": "2023-02-23",
+        "filename": "MERRA2_delhi_authentic_20230223.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "bac9f236433083732f376f7c87b95cb5fe592717b4989ad6919e649ab646f49e"
+      },
+      {
+        "date": "2023-02-24",
+        "filename": "MERRA2_delhi_authentic_20230224.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "ea44009e5293d049526662148df9f9e98e14cec250f27fb039468c797a5c5e6f"
+      },
+      {
+        "date": "2023-02-25",
+        "filename": "MERRA2_delhi_authentic_20230225.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "a095a3b89fbe627ea98a0c31bfdfd8117799e317ea643feee87b1e995eb3471d"
+      },
+      {
+        "date": "2023-02-26",
+        "filename": "MERRA2_delhi_authentic_20230226.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "ce629d0fa3795d6fc72c30726e915d447abe3d55ecb93c9927283476e323e3d0"
+      },
+      {
+        "date": "2023-02-27",
+        "filename": "MERRA2_delhi_authentic_20230227.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "3e53238b18377cc2f356f95d6ce43c2d1e2b07c6956b50701fcedbbdef3e69e1"
+      },
+      {
+        "date": "2023-02-28",
+        "filename": "MERRA2_delhi_authentic_20230228.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "09824bd85db612074c798be6b9b1cd9c60ac3abdc867f08d63b674c4c63f9701"
+      }
+    ]
+  },
+  {
+    "month": 3,
+    "start_date": "2023-03-01",
+    "end_date": "2023-03-31",
+    "elapsed_seconds": 463.36,
+    "s5p_granules_total": 37,
+    "s5p_granules_streamed": 37,
+    "modis_tiles_total": 31,
+    "modis_tiles_downloaded": 31,
+    "merra2_days_total": 31,
+    "merra2_days_downloaded": 30,
+    "s5p_records": [
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230301T064741_20230301T082911_27877_03_020400_20230302T225714.nc",
+        "date": "2023-03-01",
+        "orbit": 27877,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 104,
+        "qa_gt_50": 104,
+        "qa_gt_75": 70,
+        "parquet_bytes": 13333,
+        "sha256": "b95fc87e36f4eab1850d1dce06dbf32649dcedf34bdd26c8aeac1b41663177b8"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230302T062845_20230302T081016_27891_03_020400_20230303T224038.nc",
+        "date": "2023-03-02",
+        "orbit": 27891,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 55,
+        "qa_gt_50": 55,
+        "qa_gt_75": 55,
+        "parquet_bytes": 11918,
+        "sha256": "5dd2845986620d5e4a7180c6f5548690a6d9ed740754890de0eb240177ad8bfd"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230303T060950_20230303T075120_27905_03_020400_20230304T221848.nc",
+        "date": "2023-03-03",
+        "orbit": 27905,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 58,
+        "qa_gt_50": 58,
+        "qa_gt_75": 58,
+        "parquet_bytes": 12016,
+        "sha256": "a6b611000ac95e919d23ef3ef109111a66ba420fbcdb2dee5a47391f6c6bedb9"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230303T075120_20230303T093250_27906_03_020400_20230305T000251.nc",
+        "date": "2023-03-03",
+        "orbit": 27906,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 35,
+        "qa_gt_50": 35,
+        "qa_gt_75": 35,
+        "parquet_bytes": 11388,
+        "sha256": "94f60a7e293b6d464d85fb06296c8439def8f94305a8089b4695f7c754a4462b"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230304T073224_20230304T091355_27920_03_020400_20230305T234010.nc",
+        "date": "2023-03-04",
+        "orbit": 27920,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 71,
+        "qa_gt_50": 71,
+        "qa_gt_75": 1,
+        "parquet_bytes": 12471,
+        "sha256": "2f259fad463b4fa633193d4d9d5b00190103efda77ff2f1247cb404a4e7d600c"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230305T071329_20230305T085459_27934_03_020400_20230306T231953.nc",
+        "date": "2023-03-05",
+        "orbit": 27934,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 121,
+        "qa_gt_50": 121,
+        "qa_gt_75": 121,
+        "parquet_bytes": 13766,
+        "sha256": "de9384e82cc3866caff130c948dcfd7f4770301fc12e6495fc711a2019fec112"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230306T065433_20230306T083603_27948_03_020400_20230307T230801.nc",
+        "date": "2023-03-06",
+        "orbit": 27948,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 117,
+        "qa_gt_50": 117,
+        "qa_gt_75": 117,
+        "parquet_bytes": 13664,
+        "sha256": "108f7f630b7470b151f74ea8b1b6b2a625bc1802315b627a8cbe8116743dff53"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230307T063537_20230307T081707_27962_03_020400_20230308T225145.nc",
+        "date": "2023-03-07",
+        "orbit": 27962,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 70,
+        "qa_gt_50": 70,
+        "qa_gt_75": 70,
+        "parquet_bytes": 12430,
+        "sha256": "accc1f36c1485f32d9b093c022d06ec0472cb5e675489cb34d48f5ce80a3ac86"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230308T061641_20230308T075812_27976_03_020400_20230309T223048.nc",
+        "date": "2023-03-08",
+        "orbit": 27976,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 36,
+        "qa_gt_50": 36,
+        "qa_gt_75": 34,
+        "parquet_bytes": 11433,
+        "sha256": "9059ca683933d8739d16dc74377517757fe96afd846b4521c1e68eadb31c2086"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230308T075812_20230308T093942_27977_03_020400_20230310T000444.nc",
+        "date": "2023-03-08",
+        "orbit": 27977,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 59,
+        "qa_gt_50": 59,
+        "qa_gt_75": 49,
+        "parquet_bytes": 12032,
+        "sha256": "4697880e2154b58d1e136d93398c258e7178cc87edbd96d8504c6dcfd1da373f"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230309T073916_20230309T092046_27991_03_020400_20230310T234728.nc",
+        "date": "2023-03-09",
+        "orbit": 27991,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 58,
+        "qa_gt_50": 58,
+        "qa_gt_75": 42,
+        "parquet_bytes": 12025,
+        "sha256": "19d47bc37aeeb449c14fb20b0fc1aa81cd03d2d5bc27d02385e063124e812d47"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230310T072020_20230310T090150_28005_03_020400_20230311T232527.nc",
+        "date": "2023-03-10",
+        "orbit": 28005,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 105,
+        "qa_gt_50": 105,
+        "qa_gt_75": 105,
+        "parquet_bytes": 13330,
+        "sha256": "46abe74a2c42d6b60d8c99be407ec110bb3a972d3ec42f024ec31fca919a211e"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230311T070124_20230311T084255_28019_03_020400_20230312T225853.nc",
+        "date": "2023-03-11",
+        "orbit": 28019,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 130,
+        "qa_gt_50": 130,
+        "qa_gt_75": 130,
+        "parquet_bytes": 14060,
+        "sha256": "a00a1dd5a0fcd24bd5575d8112bb6458a6c397e20ff7e97462becb5fe3ed8af6"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230312T064228_20230312T082359_28033_03_020500_20230315T152947.nc",
+        "date": "2023-03-12",
+        "orbit": 28033,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 86,
+        "qa_gt_50": 86,
+        "qa_gt_75": 86,
+        "parquet_bytes": 12841,
+        "sha256": "3a03a402cab30512d8d3ca4473d694390ff6cfdf1f93c5269b817ca1c21dfb62"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230313T062332_20230313T080503_28047_03_020500_20230316T025541.nc",
+        "date": "2023-03-13",
+        "orbit": 28047,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 43,
+        "qa_gt_50": 43,
+        "qa_gt_75": 32,
+        "parquet_bytes": 11632,
+        "sha256": "79c9b1c97e374c55cbebd7dc4379e61e417f98dadf786eafc0db21189320ef64"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230314T060436_20230314T074607_28061_03_020500_20230317T110249.nc",
+        "date": "2023-03-14",
+        "orbit": 28061,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 0,
+        "qa_gt_50": 0,
+        "qa_gt_75": 0,
+        "parquet_bytes": 636,
+        "sha256": "ed2c763d434bbe9ab5de53c3e048024f8648c289121e2436fe987fcb93ff0c92"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230314T074607_20230314T092737_28062_03_020500_20230317T110822.nc",
+        "date": "2023-03-14",
+        "orbit": 28062,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 45,
+        "qa_gt_50": 45,
+        "qa_gt_75": 45,
+        "parquet_bytes": 11648,
+        "sha256": "66b03c195727be4448988d79c23a311e1ff97562bccb9fa40efb0011623f7509"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230315T072711_20230315T090841_28076_03_020500_20230318T002948.nc",
+        "date": "2023-03-15",
+        "orbit": 28076,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 89,
+        "qa_gt_50": 89,
+        "qa_gt_75": 89,
+        "parquet_bytes": 12924,
+        "sha256": "e11d1da6bc3628d0d6c5800c7194a63f1aefb5844fc27cb3eef24c1066470388"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230316T070817_20230316T084948_28090_03_020500_20230318T175341.nc",
+        "date": "2023-03-16",
+        "orbit": 28090,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 130,
+        "qa_gt_50": 130,
+        "qa_gt_75": 64,
+        "parquet_bytes": 14026,
+        "sha256": "b49b36ede33a145b84ee3545cc1949e1947964815142d63b492825edbca331c0"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230317T064925_20230317T083056_28104_03_020500_20230319T062400.nc",
+        "date": "2023-03-17",
+        "orbit": 28104,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 101,
+        "qa_gt_50": 54,
+        "qa_gt_75": 1,
+        "parquet_bytes": 13262,
+        "sha256": "aa3f188333de83c6b575801c7ebd899a82b70e9a56e591a5e3ebb4a2c9c30dd5"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230318T063033_20230318T081203_28118_03_020500_20230319T225036.nc",
+        "date": "2023-03-18",
+        "orbit": 28118,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 55,
+        "qa_gt_50": 35,
+        "qa_gt_75": 0,
+        "parquet_bytes": 11946,
+        "sha256": "8c7d4458afac321a734126f119bd67aa26b6ce023590b0c412ad5ddb41f58bd0"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230319T061140_20230319T075311_28132_03_020500_20230320T221902.nc",
+        "date": "2023-03-19",
+        "orbit": 28132,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 58,
+        "qa_gt_50": 41,
+        "qa_gt_75": 3,
+        "parquet_bytes": 12046,
+        "sha256": "4b5387345df01c3656d0480435d65644d1b8c215f925ece409c3e077e85449fe"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230319T075311_20230319T093442_28133_03_020500_20230321T001133.nc",
+        "date": "2023-03-19",
+        "orbit": 28133,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 40,
+        "qa_gt_50": 30,
+        "qa_gt_75": 14,
+        "parquet_bytes": 11539,
+        "sha256": "5820c3c6b2d3aee688f7ddd783bca8e44c1a22247ae098241e9bb3a068055c18"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230320T073419_20230320T091549_28147_03_020500_20230321T235105.nc",
+        "date": "2023-03-20",
+        "orbit": 28147,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 75,
+        "qa_gt_50": 75,
+        "qa_gt_75": 0,
+        "parquet_bytes": 12566,
+        "sha256": "8550d223f42d2cfe8f952833d6d9c21fb7304f213f4f7f34f40596a09e7cc8b8"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230321T071526_20230321T085657_28161_03_020500_20230322T233039.nc",
+        "date": "2023-03-21",
+        "orbit": 28161,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 122,
+        "qa_gt_50": 122,
+        "qa_gt_75": 36,
+        "parquet_bytes": 13812,
+        "sha256": "25125346cc37f77a5a904bbde30025e81d0b311dcaface6368d6329af851c3e2"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230322T065634_20230322T083805_28175_03_020500_20230323T231305.nc",
+        "date": "2023-03-22",
+        "orbit": 28175,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 119,
+        "qa_gt_50": 119,
+        "qa_gt_75": 119,
+        "parquet_bytes": 13708,
+        "sha256": "922bdcf6c27b7bcf4ec4a83c5e838964cad9ac3035644e7365e5deee048b2618"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230323T063742_20230323T081912_28189_03_020500_20230324T225751.nc",
+        "date": "2023-03-23",
+        "orbit": 28189,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 69,
+        "qa_gt_50": 69,
+        "qa_gt_75": 69,
+        "parquet_bytes": 12410,
+        "sha256": "cd8c8302f2a0807c435746a3b20c5359e961ef7390238bb4347cbd10de920745"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230324T061849_20230324T080020_28203_03_020500_20230325T223335.nc",
+        "date": "2023-03-24",
+        "orbit": 28203,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 36,
+        "qa_gt_50": 36,
+        "qa_gt_75": 0,
+        "parquet_bytes": 11428,
+        "sha256": "1b84ddf78c2c6e5cb9fc84297595357d2185a69be01376321365de5e97a8784b"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230324T080020_20230324T094150_28204_03_020500_20230326T000124.nc",
+        "date": "2023-03-24",
+        "orbit": 28204,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 59,
+        "qa_gt_50": 59,
+        "qa_gt_75": 52,
+        "parquet_bytes": 12036,
+        "sha256": "4ab75f1ef33240088e05a594acbbb00bf5589f62fe27887658fca0a5658a6aa8"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230325T074127_20230325T092258_28218_03_020500_20230326T234841.nc",
+        "date": "2023-03-25",
+        "orbit": 28218,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 57,
+        "qa_gt_50": 57,
+        "qa_gt_75": 20,
+        "parquet_bytes": 11995,
+        "sha256": "91ed7ebd7771287610ecb69da723bcc447fce18de851d17637bd061a7c2f2757"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230326T072235_20230326T090405_28232_03_020500_20230327T232308.nc",
+        "date": "2023-03-26",
+        "orbit": 28232,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 107,
+        "qa_gt_50": 107,
+        "qa_gt_75": 107,
+        "parquet_bytes": 13384,
+        "sha256": "a5c4639343e9a0d769f89a08da3b305f0df6fba9b902251cd0fed0c79325c304"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230327T070342_20230327T084513_28246_03_020500_20230328T230844.nc",
+        "date": "2023-03-27",
+        "orbit": 28246,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 130,
+        "qa_gt_50": 130,
+        "qa_gt_75": 130,
+        "parquet_bytes": 14042,
+        "sha256": "c6fae1eeb4fe9ae5686f79fc3f171637459d21d51a81ded7bfcb272111641324"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230328T064450_20230328T082620_28260_03_020500_20230329T225149.nc",
+        "date": "2023-03-28",
+        "orbit": 28260,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 84,
+        "qa_gt_50": 84,
+        "qa_gt_75": 84,
+        "parquet_bytes": 12809,
+        "sha256": "ecd74754510a5fc8249f249b213c73e6773f003d4a8d56f31bc0f84607fddf28"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230329T062557_20230329T080728_28274_03_020500_20230330T223915.nc",
+        "date": "2023-03-29",
+        "orbit": 28274,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 43,
+        "qa_gt_50": 43,
+        "qa_gt_75": 23,
+        "parquet_bytes": 11634,
+        "sha256": "ecacf100ec1f6d4f5dab9c3594d650eeba3331bf7ed009f61352797027411814"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230330T060704_20230330T074835_28288_03_020500_20230331T221814.nc",
+        "date": "2023-03-30",
+        "orbit": 28288,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 0,
+        "qa_gt_50": 0,
+        "qa_gt_75": 0,
+        "parquet_bytes": 636,
+        "sha256": "f5a0f388773a57ca909d1c53a131fa72879740f012a453cdb474f464332bba1e"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230330T074835_20230330T093006_28289_03_020500_20230331T234713.nc",
+        "date": "2023-03-30",
+        "orbit": 28289,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 49,
+        "qa_gt_50": 49,
+        "qa_gt_75": 32,
+        "parquet_bytes": 11778,
+        "sha256": "22ec51ae0147bd6a3e500f0b60738646cdcec7085418fecad1ffdca2e8156dcc"
+      },
+      {
+        "granule_id": "S5P_OFFL_L2__NO2____20230331T072942_20230331T091113_28303_03_020500_20230401T232636.nc",
+        "date": "2023-03-31",
+        "orbit": 28303,
+        "status": "STREAMED_AND_CROPPED",
+        "delhi_pixels": 88,
+        "qa_gt_50": 88,
+        "qa_gt_75": 41,
+        "parquet_bytes": 12885,
+        "sha256": "15a8246c7a8b0cd45a49605a9a15e0a8d45de0a934a9b31887db47f40acf887f"
+      }
+    ],
+    "modis_records": [
+      {
+        "date": "2023-03-01",
+        "doy": 60,
+        "granule_id": "_tmp_MCD19A2.A2023060.h24v06.061.2023061163339.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 564,
+        "cloud_screened": 5668,
+        "parquet_bytes": 56053,
+        "sha256": "f2db6e61c3aac4a364bf135fedba0096b740641664a337d2873eadafe5bc4590"
+      },
+      {
+        "date": "2023-03-02",
+        "doy": 61,
+        "granule_id": "_tmp_MCD19A2.A2023061.h24v06.061.2023069183827.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 5784,
+        "cloud_screened": 448,
+        "parquet_bytes": 69111,
+        "sha256": "95eb75cdbcd21094573ff2e2d136ce31b6d51028f5db73f689fba7996162eaf9"
+      },
+      {
+        "date": "2023-03-03",
+        "doy": 62,
+        "granule_id": "_tmp_MCD19A2.A2023062.h24v06.061.2023069195943.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 5963,
+        "cloud_screened": 269,
+        "parquet_bytes": 68925,
+        "sha256": "a82d3e7e629d0fae32464bcebe70752b7b3eb714c9e216df34099708ef5c33cd"
+      },
+      {
+        "date": "2023-03-04",
+        "doy": 63,
+        "granule_id": "_tmp_MCD19A2.A2023063.h24v06.061.2023069234513.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 0,
+        "cloud_screened": 6232,
+        "parquet_bytes": 49483,
+        "sha256": "3bc7d08122897ded9334045704023d38556ab442d0e4312110cee9b847d355fc"
+      },
+      {
+        "date": "2023-03-05",
+        "doy": 64,
+        "granule_id": "_tmp_MCD19A2.A2023064.h24v06.061.2023070065822.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 4625,
+        "cloud_screened": 6,
+        "parquet_bytes": 62872,
+        "sha256": "73ab6a631867dc4e3a24824ee5e9b6668d317e3a8475058ae75f0ce8ba406f71"
+      },
+      {
+        "date": "2023-03-06",
+        "doy": 65,
+        "granule_id": "_tmp_MCD19A2.A2023065.h24v06.061.2023070095113.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 6193,
+        "cloud_screened": 39,
+        "parquet_bytes": 68651,
+        "sha256": "90cfcf810c3a09a763e97d43ab6249db9176268e9a39dbebf088f4dad230ee2a"
+      },
+      {
+        "date": "2023-03-07",
+        "doy": 66,
+        "granule_id": "_tmp_MCD19A2.A2023066.h24v06.061.2023070115028.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 6232,
+        "valid_aod": 3135,
+        "cloud_screened": 3097,
+        "parquet_bytes": 59545,
+        "sha256": "c24eba6a5141944188e2f3e0fc539856a9cfcf7326be9db038a26203ea24a017"
+      },
+      {
+        "date": "2023-03-08",
+        "doy": 67,
+        "granule_id": "_tmp_MCD19A2.A2023067.h24v06.061.2023070132444.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 1463,
+        "cloud_screened": 4769,
+        "parquet_bytes": 60533,
+        "sha256": "8f4e83ca4e24b033a929334f10bd2e328d588b0474e1262ef3a71ddd7c739b9d"
+      },
+      {
+        "date": "2023-03-09",
+        "doy": 68,
+        "granule_id": "_tmp_MCD19A2.A2023068.h24v06.061.2023070144257.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 2898,
+        "cloud_screened": 3334,
+        "parquet_bytes": 66568,
+        "sha256": "36542d851e1127291c0d64c18e6293202ddd27548a61cf2a3d3d27994496e453"
+      },
+      {
+        "date": "2023-03-10",
+        "doy": 69,
+        "granule_id": "_tmp_MCD19A2.A2023069.h24v06.061.2023070165518.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 5875,
+        "cloud_screened": 357,
+        "parquet_bytes": 71475,
+        "sha256": "c676841b7eb64f9849d938c460f6dfaacba9a284c12b8f61b2d4c5fab382d1be"
+      },
+      {
+        "date": "2023-03-11",
+        "doy": 70,
+        "granule_id": "_tmp_MCD19A2.A2023070.h24v06.061.2023072231010.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 5960,
+        "cloud_screened": 272,
+        "parquet_bytes": 71061,
+        "sha256": "a4361e559cc775993324bf234902d73ceeef68e1b5f39155488d44955d0a953c"
+      },
+      {
+        "date": "2023-03-12",
+        "doy": 71,
+        "granule_id": "_tmp_MCD19A2.A2023071.h24v06.061.2023073001240.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 5954,
+        "cloud_screened": 278,
+        "parquet_bytes": 71406,
+        "sha256": "317d97d0f98343d0d06d47e94bffa25777a0c7b4c4840dfa098f24e93d5c1d2e"
+      },
+      {
+        "date": "2023-03-13",
+        "doy": 72,
+        "granule_id": "_tmp_MCD19A2.A2023072.h24v06.061.2023073234231.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 2607,
+        "cloud_screened": 3625,
+        "parquet_bytes": 65916,
+        "sha256": "4105b60e3d51f32248bad0f378e3c30de042141049a57b82ad81333a8ee01c72"
+      },
+      {
+        "date": "2023-03-14",
+        "doy": 73,
+        "granule_id": "_tmp_MCD19A2.A2023073.h24v06.061.2023074183004.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 6232,
+        "valid_aod": 5848,
+        "cloud_screened": 384,
+        "parquet_bytes": 71103,
+        "sha256": "447fce2111a58aa20073a856970ac3b1e8c08a98a185fb1fa2ea5e95edd62a63"
+      },
+      {
+        "date": "2023-03-15",
+        "doy": 74,
+        "granule_id": "_tmp_MCD19A2.A2023074.h24v06.061.2023075170637.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 2228,
+        "cloud_screened": 4004,
+        "parquet_bytes": 62345,
+        "sha256": "bfbfcfa94fb49f5f17732b303cdfe792c58cc2acc1127df018507d750f974109"
+      },
+      {
+        "date": "2023-03-16",
+        "doy": 75,
+        "granule_id": "_tmp_MCD19A2.A2023075.h24v06.061.2023076165618.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 0,
+        "cloud_screened": 6232,
+        "parquet_bytes": 49339,
+        "sha256": "dbb8d1fa11eff5a8ae4d1c7a73a4ec72502770d92e8499019c5c1e0a312447b0"
+      },
+      {
+        "date": "2023-03-17",
+        "doy": 76,
+        "granule_id": "_tmp_MCD19A2.A2023076.h24v06.061.2023077161116.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 0,
+        "cloud_screened": 4720,
+        "parquet_bytes": 50502,
+        "sha256": "7088ed9cd83ca091bcf7cefa50eb46a47b4949fe7b1bf7d3c7d736f7c6b69eae"
+      },
+      {
+        "date": "2023-03-18",
+        "doy": 77,
+        "granule_id": "_tmp_MCD19A2.A2023077.h24v06.061.2023079035636.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 0,
+        "cloud_screened": 6232,
+        "parquet_bytes": 49604,
+        "sha256": "d736127417b2643f68371c73f9acc6f04a5877fbcbbb4fb4ce649b9a647f823d"
+      },
+      {
+        "date": "2023-03-19",
+        "doy": 78,
+        "granule_id": "_tmp_MCD19A2.A2023078.h24v06.061.2023079161156.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 6232,
+        "valid_aod": 236,
+        "cloud_screened": 5996,
+        "parquet_bytes": 52305,
+        "sha256": "7fed0c06c406cb28a4fb82e47c37908500b0e7de382cc2e6c2ba064d2b7b9475"
+      },
+      {
+        "date": "2023-03-20",
+        "doy": 79,
+        "granule_id": "_tmp_MCD19A2.A2023079.h24v06.061.2023080163111.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 0,
+        "cloud_screened": 6232,
+        "parquet_bytes": 50015,
+        "sha256": "4c8950bfa369dddbe76420ed409611465b190a849e19a2619e388c00f400faa6"
+      },
+      {
+        "date": "2023-03-21",
+        "doy": 80,
+        "granule_id": "_tmp_MCD19A2.A2023080.h24v06.061.2023081161413.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 6232,
+        "valid_aod": 0,
+        "cloud_screened": 6232,
+        "parquet_bytes": 47379,
+        "sha256": "0594595391ac758d6a87f51a802ef17158cd8bdce7f0a44d481a504f4ee3f8eb"
+      },
+      {
+        "date": "2023-03-22",
+        "doy": 81,
+        "granule_id": "_tmp_MCD19A2.A2023081.h24v06.061.2023082163302.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 1637,
+        "cloud_screened": 4595,
+        "parquet_bytes": 65052,
+        "sha256": "6fc0ee43978ea62c780be8f75232c8db26e58c44d40d142c8012ecf6fefb8fb3"
+      },
+      {
+        "date": "2023-03-23",
+        "doy": 82,
+        "granule_id": "_tmp_MCD19A2.A2023082.h24v06.061.2023083183645.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 5857,
+        "cloud_screened": 375,
+        "parquet_bytes": 71653,
+        "sha256": "4f8df11b16a0b71add412df9871f1fb7e4080361ce6ccdb4155dd558575bcfe7"
+      },
+      {
+        "date": "2023-03-24",
+        "doy": 83,
+        "granule_id": "_tmp_MCD19A2.A2023083.h24v06.061.2023084160215.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 502,
+        "cloud_screened": 5730,
+        "parquet_bytes": 56634,
+        "sha256": "fc7a75acef31ccd47671776355039842b279a7eac77d3c176e6764b15ca2ccc1"
+      },
+      {
+        "date": "2023-03-25",
+        "doy": 84,
+        "granule_id": "_tmp_MCD19A2.A2023084.h24v06.061.2023085171808.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 409,
+        "cloud_screened": 5823,
+        "parquet_bytes": 56898,
+        "sha256": "db21e1f0ab7163c1478fff1728b1f569d655027b838fadf82baae985699a8e0c"
+      },
+      {
+        "date": "2023-03-26",
+        "doy": 85,
+        "granule_id": "_tmp_MCD19A2.A2023085.h24v06.061.2023086202607.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 5048,
+        "cloud_screened": 1184,
+        "parquet_bytes": 73108,
+        "sha256": "8fde87ea97848d70a430c649e4fdc988ef505966676e1ff9be6bf3bb1959b4ae"
+      },
+      {
+        "date": "2023-03-27",
+        "doy": 86,
+        "granule_id": "_tmp_MCD19A2.A2023086.h24v06.061.2023087165219.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 5826,
+        "cloud_screened": 406,
+        "parquet_bytes": 70791,
+        "sha256": "562cfd907dc2d77a69ee27b5bca817627e775827a0ee05ca06a2bef3bef9c8e4"
+      },
+      {
+        "date": "2023-03-28",
+        "doy": 87,
+        "granule_id": "_tmp_MCD19A2.A2023087.h24v06.061.2023088182435.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 6232,
+        "valid_aod": 5369,
+        "cloud_screened": 863,
+        "parquet_bytes": 70190,
+        "sha256": "1d979f640a6a10404e784827d7e4d46c7fce8bc221cea7c90124a65a968e7e85"
+      },
+      {
+        "date": "2023-03-29",
+        "doy": 88,
+        "granule_id": "_tmp_MCD19A2.A2023088.h24v06.061.2023089232648.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 12464,
+        "valid_aod": 441,
+        "cloud_screened": 5791,
+        "parquet_bytes": 55799,
+        "sha256": "a157f65fb0aafa49b00a79d1a544c6474aa1c1fb0e1e34fb8fe11b92dd944c67"
+      },
+      {
+        "date": "2023-03-30",
+        "doy": 89,
+        "granule_id": "_tmp_MCD19A2.A2023089.h24v06.061.2023092154810.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 3554,
+        "cloud_screened": 2678,
+        "parquet_bytes": 69810,
+        "sha256": "d18d3a25b58fbb2a14984bcb789485407b3f4d4fe219d8e06d98e26940316212"
+      },
+      {
+        "date": "2023-03-31",
+        "doy": 90,
+        "granule_id": "_tmp_MCD19A2.A2023090.h24v06.061.2023092162323.hdf",
+        "status": "DOWNLOADED_AND_CROPPED",
+        "total_passes": 9348,
+        "valid_aod": 147,
+        "cloud_screened": 5365,
+        "parquet_bytes": 52878,
+        "sha256": "c11cb2f1d48e7c0b7946ec3581b729d6de48bdaf127fb215b66ef321d317041e"
+      }
+    ],
+    "merra2_records": [
+      {
+        "date": "2023-03-01",
+        "filename": "MERRA2_delhi_authentic_20230301.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "4831ba72f1ca72868b6cc36ff8c9a4f288d4adbbde06f45c7818f69a5811ddad"
+      },
+      {
+        "date": "2023-03-02",
+        "filename": "MERRA2_delhi_authentic_20230302.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "4fc0f0b07fb6c93dafd5ab4fda3ed7d8f2f956592b6f47be733c56090fd6ccf9"
+      },
+      {
+        "date": "2023-03-03",
+        "filename": "MERRA2_delhi_authentic_20230303.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "2c1932c5f871fbfa5156ef69c06ba7a09f578642ebb268a49116833d393f6c89"
+      },
+      {
+        "date": "2023-03-04",
+        "filename": "MERRA2_delhi_authentic_20230304.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "84ff09bac67d290033bea81427ba522a18197480b55a15dd9986efd2b0ca54ba"
+      },
+      {
+        "date": "2023-03-05",
+        "filename": "MERRA2_delhi_authentic_20230305.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "ecf04a33e13c6a3bb76532561d15c2c2bab98c7a54c3605a18532710865c24a2"
+      },
+      {
+        "date": "2023-03-06",
+        "filename": "MERRA2_delhi_authentic_20230306.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "65366599e4e12b6f608a7aa301978d202517c1df4730cf272d758841e996ec55"
+      },
+      {
+        "date": "2023-03-07",
+        "filename": "MERRA2_delhi_authentic_20230307.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "10f4bceccadef92c95adaa2a167508f3493d42a373decfa900ac5c556f5e9aff"
+      },
+      {
+        "date": "2023-03-08",
+        "filename": "MERRA2_delhi_authentic_20230308.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "2621d7827846ed8e4ee5aca3266b798802d0222891c7e121c50bac99ff1613ca"
+      },
+      {
+        "date": "2023-03-09",
+        "filename": "MERRA2_delhi_authentic_20230309.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "b34bee4f7865b737c0c886d1c395eea65bf37a8f5278fe2f9a5685c64bad59db"
+      },
+      {
+        "date": "2023-03-10",
+        "filename": "MERRA2_delhi_authentic_20230310.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "90b93f6076f9820523130bfeb93330cd8673b3c2059f5949aebd7ad2ba6170c0"
+      },
+      {
+        "date": "2023-03-11",
+        "filename": "MERRA2_delhi_authentic_20230311.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "680f47b203a1454c9e330be788e764a45ea68230714ce91f27f9673e924d2eb5"
+      },
+      {
+        "date": "2023-03-12",
+        "filename": "MERRA2_delhi_authentic_20230312.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "e1f60e3a9b80947e6f4bb4c643b26a8b3040f764d20571fdbde174a4e6645f62"
+      },
+      {
+        "date": "2023-03-13",
+        "filename": "MERRA2_delhi_authentic_20230313.nc",
+        "status": "ALREADY_EXISTS",
+        "size_bytes": 23065,
+        "sha256": "c11c8fde342f3c4a657372efda3bf44cff5d2babb11b75618a144caafd555289"
+      },
+      {
+        "date": "2023-03-14",
+        "filename": "MERRA2_delhi_authentic_20230314.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "be513f16010f8e47002f15c7c86ed95f23c29173508c8ebe82e5528cdce36ae0"
+      },
+      {
+        "date": "2023-03-15",
+        "filename": "MERRA2_delhi_authentic_20230315.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "caf7c822fc1a051a8798e47706ab7340cd3c04740288b3b50fe447437c8b96be"
+      },
+      {
+        "date": "2023-03-16",
+        "filename": "MERRA2_delhi_authentic_20230316.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "0c999f00639afbfe3db0270a21cf0991fb42cac8208b0fd45467377fdcdf6859"
+      },
+      {
+        "date": "2023-03-17",
+        "filename": "MERRA2_delhi_authentic_20230317.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "d0bd4a28a0b38391b7771a0646d6b6c4977ccb091beda6934d7a7e4ed5bb4a3a"
+      },
+      {
+        "date": "2023-03-18",
+        "filename": "MERRA2_delhi_authentic_20230318.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "96afe9493af9bdf6aaee886e1686278868a219d89018dbdfacbfc666274e4100"
+      },
+      {
+        "date": "2023-03-19",
+        "filename": "MERRA2_delhi_authentic_20230319.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "b5d1a5073b7296761f45ce12f448e5ccb694cf4a2b3b6125c72c310e9533081d"
+      },
+      {
+        "date": "2023-03-20",
+        "filename": "MERRA2_delhi_authentic_20230320.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "8a2fabc7e648ddf69bf88e2dd8d7177bc89e351dd0d6eadff10f527102cfca8a"
+      },
+      {
+        "date": "2023-03-21",
+        "filename": "MERRA2_delhi_authentic_20230321.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "3b20348b3c322b0414fa9c58adf3f0742783cba6cd57c56ce9af2d0556f1f57b"
+      },
+      {
+        "date": "2023-03-22",
+        "filename": "MERRA2_delhi_authentic_20230322.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "293f1be98eb0575d1db15ecec2feabecbe11ec665ff8e2e3016490991311e440"
+      },
+      {
+        "date": "2023-03-23",
+        "filename": "MERRA2_delhi_authentic_20230323.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "ad0b0743b45067c9bffd3c8326f7c8d56c2bf9d47f190b67593571e29fe8a2c0"
+      },
+      {
+        "date": "2023-03-24",
+        "filename": "MERRA2_delhi_authentic_20230324.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "a64a2a0f1c1655c65361505b6ef55ce9e643267c679bdf4ace4c4ed71ce3bd2a"
+      },
+      {
+        "date": "2023-03-25",
+        "filename": "MERRA2_delhi_authentic_20230325.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "33652240188ad8f4dddf9bd2b537eebf79081a0873d6b81c32dc581ea2a7a2ad"
+      },
+      {
+        "date": "2023-03-26",
+        "filename": "MERRA2_delhi_authentic_20230326.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "155d199f9e706ecea87bd0fdfb44279461ae618a4440552e6485d14115b44ad4"
+      },
+      {
+        "date": "2023-03-27",
+        "filename": "MERRA2_delhi_authentic_20230327.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "1c87bce755fc5726d79130edc9f05f5fa059ed8d6eda58f7377d6dc07c7af259"
+      },
+      {
+        "date": "2023-03-28",
+        "filename": "MERRA2_delhi_authentic_20230328.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "30074599303606f7fac5e59f959931aa192f14a30995aff1a0b86d8147bb5554"
+      },
+      {
+        "date": "2023-03-29",
+        "filename": "MERRA2_delhi_authentic_20230329.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "bd7b9c7f1d01582e49df5fddf5d9572c4724d52227217c0e2b02a5c113cafd6f"
+      },
+      {
+        "date": "2023-03-30",
+        "filename": "MERRA2_delhi_authentic_20230330.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "8dada5fe8cace58535a852364eae2cbf2f1919a38dcb7b12293a2f6d5d1e5a8f"
+      },
+      {
+        "date": "2023-03-31",
+        "filename": "MERRA2_delhi_authentic_20230331.nc",
+        "status": "DOWNLOADED",
+        "size_bytes": 23065,
+        "sha256": "7a0c7789108125ed2b1b7702818b4b23d3c2e70c0cb0e298806d212745e97ef3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+candidate_id,candidate_name,overall_accuracy,balanced_accuracy,macro_f1,good_recall,satisfactory_recall,moderate_recall,poor_recall,very_poor_recall,severe_recall,severe_precision,severe_false_positives,exact_or_adjacent,changed_predictions,corrected_errors,introduced_errors,net_gain
+OptionA_Baseline,Original Option A Production Baseline,69.0076,59.3441,0.6017,21.22,61.62,83.83,40.56,65.13,83.7,64.59,397,97.34,0,0,0,0
+Cand_1_SatMod_Boundary,Sat/Mod Decision Boundary Calibration,68.983,59.6268,0.6028,21.22,64.52,82.63,40.56,65.13,83.7,64.59,397,97.34,132,60,63,-3
+Cand_2_ModPoor_Boundary,Mod/Poor Decision Boundary Calibration,68.9994,59.3774,0.6019,21.22,61.62,83.7,40.89,65.13,83.7,64.59,397,97.36,37,15,16,-1
+Cand_3_Joint_Boundary,Joint Sat/Mod + Mod/Poor Boundary Calibration,68.8929,59.6526,0.6026,21.22,65.01,82.19,40.67,65.13,83.7,64.59,397,97.34,191,81,95,-14
+Cand_4_Multiplier_Scaling,Cost-Sensitive Class Multiplier Scaling,68.77,58.9366,0.5954,18.31,63.94,82.86,39.78,65.03,83.7,64.59,397,97.44,194,73,102,-29
+Cand_5_Ordinal_Cost,Ordinal Expected-Cost Bayes Decision Rule,68.7618,58.3922,0.5886,14.53,62.45,83.31,43.28,62.39,84.39,63.26,424,97.49,304,119,149,-30
+Cand_6_Constrained_Platt,Constrained Temperature Scaling + Threshold Tuning,69.0158,59.3216,0.6017,21.22,61.62,83.83,40.56,65.35,83.35,64.72,393,97.34,11,5,4,1

@@ -1,0 +1,621 @@
+{
+  "metadata": {
+    "milestone": "Checkpoint 3-F (CP3-F: Baseline Benchmarking)",
+    "created_at": "2026-11-16T16:11:00.072013",
+    "elapsed_seconds": 27.9,
+    "total_delhi_evaluation_population": 12203,
+    "eligible_delhi_stations": 38,
+    "idw_power": 2.0,
+    "metric_crs": "MODIS Sinusoidal Tile h24v06 (Meters)"
+  },
+  "protocol_a_station_grouped_cv": {
+    "IDW_Spatial": {
+      "n_samples": 12203,
+      "mae": 33.63,
+      "rmse": 48.76,
+      "r2": 0.8188,
+      "bias": 0.11,
+      "medae": 23.03,
+      "mape_pct": 23.4,
+      "accuracy": 0.6634,
+      "balanced_accuracy": 0.5479,
+      "macro_f1": 0.5702,
+      "weighted_f1": 0.6572,
+      "confusion_matrix": [
+        [
+          48,
+          229,
+          57,
+          8,
+          2,
+          0
+        ],
+        [
+          24,
+          1188,
+          821,
+          26,
+          7,
+          3
+        ],
+        [
+          3,
+          450,
+          4157,
+          561,
+          51,
+          10
+        ],
+        [
+          0,
+          18,
+          614,
+          919,
+          236,
+          13
+        ],
+        [
+          0,
+          2,
+          81,
+          413,
+          1263,
+          134
+        ],
+        [
+          0,
+          1,
+          6,
+          16,
+          322,
+          520
+        ]
+      ]
+    },
+    "Temporal_Persistence": {
+      "n_samples": 11470,
+      "mae": 53.54,
+      "rmse": 78.15,
+      "r2": 0.5406,
+      "bias": -0.54,
+      "medae": 35.0,
+      "mape_pct": 33.99,
+      "accuracy": 0.5315,
+      "balanced_accuracy": 0.4539,
+      "macro_f1": 0.4556,
+      "weighted_f1": 0.5313,
+      "confusion_matrix": [
+        [
+          91,
+          150,
+          60,
+          5,
+          3,
+          0
+        ],
+        [
+          157,
+          965,
+          681,
+          56,
+          32,
+          9
+        ],
+        [
+          45,
+          707,
+          3216,
+          623,
+          246,
+          69
+        ],
+        [
+          3,
+          59,
+          737,
+          575,
+          285,
+          37
+        ],
+        [
+          0,
+          12,
+          191,
+          407,
+          872,
+          331
+        ],
+        [
+          0,
+          7,
+          49,
+          53,
+          360,
+          377
+        ]
+      ]
+    },
+    "Climatology_Global": {
+      "n_samples": 12203,
+      "mae": 95.46,
+      "rmse": 114.59,
+      "r2": -0.0006,
+      "bias": 0.02,
+      "medae": 86.39,
+      "mape_pct": 70.86,
+      "accuracy": 0.4287,
+      "balanced_accuracy": 0.1667,
+      "macro_f1": 0.1,
+      "weighted_f1": 0.2573,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          344,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2069,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5232,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1800,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1893,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          865,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Climatology_Monthly": {
+      "n_samples": 12203,
+      "mae": 55.88,
+      "rmse": 74.71,
+      "r2": 0.5747,
+      "bias": 0.02,
+      "medae": 42.48,
+      "mape_pct": 40.09,
+      "accuracy": 0.5145,
+      "balanced_accuracy": 0.3123,
+      "macro_f1": 0.2963,
+      "weighted_f1": 0.4654,
+      "confusion_matrix": [
+        [
+          0,
+          86,
+          247,
+          10,
+          1,
+          0
+        ],
+        [
+          0,
+          447,
+          1520,
+          57,
+          45,
+          0
+        ],
+        [
+          0,
+          240,
+          4260,
+          528,
+          204,
+          0
+        ],
+        [
+          0,
+          11,
+          930,
+          502,
+          357,
+          0
+        ],
+        [
+          0,
+          4,
+          216,
+          604,
+          1069,
+          0
+        ],
+        [
+          0,
+          0,
+          47,
+          169,
+          649,
+          0
+        ]
+      ]
+    }
+  },
+  "protocol_b_spatial_blocks": {
+    "IDW_Spatial": {
+      "n_samples": 12203,
+      "mae": 33.86,
+      "rmse": 48.0,
+      "r2": 0.8245,
+      "bias": 1.64,
+      "medae": 24.45,
+      "mape_pct": 24.32,
+      "accuracy": 0.6567,
+      "balanced_accuracy": 0.5325,
+      "macro_f1": 0.5486,
+      "weighted_f1": 0.6475,
+      "confusion_matrix": [
+        [
+          25,
+          246,
+          61,
+          10,
+          2,
+          0
+        ],
+        [
+          16,
+          1098,
+          927,
+          18,
+          8,
+          2
+        ],
+        [
+          4,
+          443,
+          4152,
+          576,
+          50,
+          7
+        ],
+        [
+          1,
+          15,
+          626,
+          904,
+          238,
+          16
+        ],
+        [
+          0,
+          1,
+          78,
+          354,
+          1315,
+          145
+        ],
+        [
+          0,
+          1,
+          4,
+          9,
+          331,
+          520
+        ]
+      ]
+    },
+    "Temporal_Persistence": {
+      "n_samples": 11470,
+      "mae": 53.54,
+      "rmse": 78.15,
+      "r2": 0.5406,
+      "bias": -0.54,
+      "medae": 35.0,
+      "mape_pct": 33.99,
+      "accuracy": 0.5315,
+      "balanced_accuracy": 0.4539,
+      "macro_f1": 0.4556,
+      "weighted_f1": 0.5313,
+      "confusion_matrix": [
+        [
+          91,
+          150,
+          60,
+          5,
+          3,
+          0
+        ],
+        [
+          157,
+          965,
+          681,
+          56,
+          32,
+          9
+        ],
+        [
+          45,
+          707,
+          3216,
+          623,
+          246,
+          69
+        ],
+        [
+          3,
+          59,
+          737,
+          575,
+          285,
+          37
+        ],
+        [
+          0,
+          12,
+          191,
+          407,
+          872,
+          331
+        ],
+        [
+          0,
+          7,
+          49,
+          53,
+          360,
+          377
+        ]
+      ]
+    },
+    "Climatology_Global": {
+      "n_samples": 12203,
+      "mae": 95.48,
+      "rmse": 114.56,
+      "r2": -0.0001,
+      "bias": 0.16,
+      "medae": 86.71,
+      "mape_pct": 70.93,
+      "accuracy": 0.4287,
+      "balanced_accuracy": 0.1667,
+      "macro_f1": 0.1,
+      "weighted_f1": 0.2573,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          344,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2069,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5232,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1800,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1893,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          865,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Climatology_Monthly": {
+      "n_samples": 12203,
+      "mae": 55.92,
+      "rmse": 74.68,
+      "r2": 0.575,
+      "bias": 0.2,
+      "medae": 42.82,
+      "mape_pct": 40.16,
+      "accuracy": 0.5122,
+      "balanced_accuracy": 0.3101,
+      "macro_f1": 0.2962,
+      "weighted_f1": 0.4652,
+      "confusion_matrix": [
+        [
+          0,
+          86,
+          247,
+          10,
+          1,
+          0
+        ],
+        [
+          0,
+          447,
+          1520,
+          69,
+          33,
+          0
+        ],
+        [
+          0,
+          240,
+          4260,
+          575,
+          157,
+          0
+        ],
+        [
+          0,
+          11,
+          930,
+          554,
+          305,
+          0
+        ],
+        [
+          0,
+          4,
+          216,
+          684,
+          989,
+          0
+        ],
+        [
+          0,
+          0,
+          47,
+          204,
+          614,
+          0
+        ]
+      ]
+    }
+  },
+  "protocol_c_buffered_5km": {
+    "IDW_Spatial": {
+      "mean_mae": 33.38,
+      "mean_rmse": 47.0,
+      "mean_r2": 0.8272,
+      "mean_bias": -0.16,
+      "mean_accuracy": 0.6548,
+      "mean_macro_f1": 0.5419
+    },
+    "Temporal_Persistence": {
+      "mean_mae": 53.49,
+      "mean_rmse": 77.98,
+      "mean_r2": 0.5394,
+      "mean_bias": -0.47,
+      "mean_accuracy": 0.5326,
+      "mean_macro_f1": 0.4506
+    },
+    "Climatology_Global": {
+      "mean_mae": 94.93,
+      "mean_rmse": 114.29,
+      "mean_r2": -0.0003,
+      "mean_bias": -1.03,
+      "mean_accuracy": 0.3704,
+      "mean_macro_f1": 0.0881
+    },
+    "Climatology_Monthly": {
+      "mean_mae": 55.52,
+      "mean_rmse": 74.24,
+      "mean_r2": 0.5767,
+      "mean_bias": -1.02,
+      "mean_accuracy": 0.5132,
+      "mean_macro_f1": 0.2963
+    }
+  },
+  "protocol_c_buffered_10km": {
+    "IDW_Spatial": {
+      "mean_mae": 34.53,
+      "mean_rmse": 48.47,
+      "mean_r2": 0.8171,
+      "mean_bias": -2.58,
+      "mean_accuracy": 0.6415,
+      "mean_macro_f1": 0.5309
+    },
+    "Temporal_Persistence": {
+      "mean_mae": 53.49,
+      "mean_rmse": 77.98,
+      "mean_r2": 0.5394,
+      "mean_bias": -0.47,
+      "mean_accuracy": 0.5326,
+      "mean_macro_f1": 0.4506
+    },
+    "Climatology_Global": {
+      "mean_mae": 94.5,
+      "mean_rmse": 114.38,
+      "mean_r2": -0.0019,
+      "mean_bias": -2.95,
+      "mean_accuracy": 0.3242,
+      "mean_macro_f1": 0.0789
+    },
+    "Climatology_Monthly": {
+      "mean_mae": 55.44,
+      "mean_rmse": 74.4,
+      "mean_r2": 0.5749,
+      "mean_bias": -2.71,
+      "mean_accuracy": 0.5139,
+      "mean_macro_f1": 0.2983
+    }
+  },
+  "protocol_d_temporal_seasons": {
+    "IDW_Spatial_Concurrent": {
+      "mean_mae": 34.79,
+      "mean_rmse": 49.73,
+      "mean_r2": 0.5958,
+      "mean_bias": -1.07,
+      "mean_accuracy": 0.6597,
+      "mean_macro_f1": 0.4501
+    },
+    "Temporal_Persistence": {
+      "mean_mae": 56.37,
+      "mean_rmse": 78.44,
+      "mean_r2": 0.0617,
+      "mean_bias": -0.49,
+      "mean_accuracy": 0.5182,
+      "mean_macro_f1": 0.3815
+    },
+    "Climatology_Global": {
+      "mean_mae": 113.79,
+      "mean_rmse": 131.81,
+      "mean_r2": -2.057,
+      "mean_bias": -9.0,
+      "mean_accuracy": 0.1743,
+      "mean_macro_f1": 0.0479
+    },
+    "Climatology_Monthly": {
+      "mean_mae": 113.79,
+      "mean_rmse": 131.81,
+      "mean_r2": -2.057,
+      "mean_bias": -9.0,
+      "mean_accuracy": 0.1743,
+      "mean_macro_f1": 0.0479
+    }
+  }
+}

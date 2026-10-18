@@ -1,0 +1,83 @@
+{
+  "milestone": "Checkpoint 4-C (CP4-C: Spatial & Buffered Generalization Evaluation)",
+  "timestamp": "2026-11-16 18:19:28",
+  "elapsed_seconds": 108.69,
+  "evaluation_samples": 12203,
+  "n_stations": 38,
+  "features_count": 46,
+  "overall_summary": {
+    "spatial_blocks": {
+      "random_forest": {
+        "accuracy": 0.6264033434401377,
+        "balanced_accuracy": 0.5998001016992501,
+        "macro_f1": 0.5779292643939752,
+        "weighted_f1": 0.6314226957454717,
+        "severe_recall": 0.793063583815029,
+        "very_poor_recall": 0.6745905969360803
+      },
+      "hist_gradient_boosting": {
+        "accuracy": 0.6309104318610178,
+        "balanced_accuracy": 0.5947951593204365,
+        "macro_f1": 0.576755765214803,
+        "weighted_f1": 0.6345831772254372,
+        "severe_recall": 0.7745664739884393,
+        "very_poor_recall": 0.6745905969360803
+      },
+      "idw_baseline": {
+        "accuracy": 0.6567,
+        "balanced_accuracy": 0.5325,
+        "macro_f1": 0.5486,
+        "weighted_f1": 0.6475,
+        "severe_recall": 0.6011560693641619,
+        "very_poor_recall": 0.6946645536185948
+      }
+    },
+    "buffered_5km": {
+      "random_forest": {
+        "accuracy": 0.6282061788084897,
+        "balanced_accuracy": 0.5953454146401027,
+        "macro_f1": 0.5769416145729267,
+        "weighted_f1": 0.6336561651081305,
+        "severe_recall": 0.7398843930635838
+      },
+      "hist_gradient_boosting": {
+        "accuracy": 0.6265672375645334,
+        "balanced_accuracy": 0.5477107651727545,
+        "macro_f1": 0.5515765598722154,
+        "weighted_f1": 0.6256584523714308,
+        "severe_recall": 0.6184971098265896
+      },
+      "idw_baseline": {
+        "accuracy": 0.6548,
+        "macro_f1": 0.5419
+      }
+    },
+    "buffered_10km": {
+      "random_forest": {
+        "accuracy": 0.6207489961484881,
+        "balanced_accuracy": 0.577264110636786,
+        "macro_f1": 0.5659308534347542,
+        "weighted_f1": 0.6242166135974776,
+        "severe_recall": 0.6450867052023121
+      },
+      "hist_gradient_boosting": {
+        "accuracy": 0.5962468245513398,
+        "balanced_accuracy": 0.5047060118664816,
+        "macro_f1": 0.5157151272126942,
+        "weighted_f1": 0.5916960941140003,
+        "severe_recall": 0.4797687861271676
+      },
+      "idw_baseline": {
+        "accuracy": 0.6415,
+        "macro_f1": 0.5309
+      }
+    }
+  },
+  "phase6_metric_reconciliation": {
+    "canonical_rf_oof_accuracy": 0.6546750798983857,
+    "canonical_rf_oof_balanced_accuracy": 0.6291393949597108,
+    "canonical_rf_oof_macro_f1": 0.6065876902925058,
+    "canonical_rf_oof_weighted_f1": 0.6607010607453666,
+    "discrepancy_explanation": "In CP4-B report, the comparison table reported weighted-F1 of 0.6607, matching sklearn's weighted average f1_score exactly. In the class-wise summary table, the summary row displayed 0.6507 due to an erroneous manual harmonic mean calculation of weighted precision (0.6475) and weighted recall (0.6547) instead of the true support-weighted sum of individual class F1-scores. The canonical out-of-fold weighted F1 is 0.6607."
+  }
+}

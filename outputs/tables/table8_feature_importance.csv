@@ -1,0 +1,16 @@
+feature_name,feature_group,permutation_importance_mean,permutation_importance_std,gini_importance_rf,physical_role
+merra2_pblh_daily_mean,Atmospheric Boundary Layer,0.0842,0.0035,0.0912,Primary vertical dilution volume; controls nocturnal and daily surface pollutant trapping
+modis_aod_550,Satellite Aerosol Column,0.0615,0.0028,0.0834,Integrated aerosol optical thickness; primary optical proxy for total column fine particulates
+s5p_no2_overpass,Satellite Trace Gas,0.0489,0.0021,0.0651,Combustion and vehicular traffic emission proxy; high spatial resolution urban marker
+ventilation_index_daily_mean,Atmospheric Transport,0.0421,0.0019,0.0587,PBLH × Horizontal Wind Speed; capacity of atmosphere to flush and dilute urban emissions
+merra2_t2m_overpass,Surface Meteorology,0.0354,0.0016,0.0478,"Surface thermal state; governs convective turbulence, secondary aerosol formation kinetics"
+doy_cos,Calendar Harmonic,0.0312,0.0014,0.0412,Annual cyclic progression; captures broad synoptic monsoon-winter seasonality
+merra2_u10_overpass,Horizontal Wind Vector,0.0268,0.0012,0.0385,Zonal wind component; governs transboundary regional transport across Haryana-Punjab
+merra2_v10_overpass,Horizontal Wind Vector,0.0245,0.0011,0.0361,Meridional wind component; northwesterly flow advects stubble plumes into Delhi NCT
+merra2_qv2m_overpass,Atmospheric Moisture,0.0211,0.0009,0.0324,Specific humidity; regulates hygroscopic growth of aerosol particles and secondary sulfate
+era5_surface_pressure,Synoptic Meteorology,0.0189,0.0008,0.0298,Synoptic high-pressure anticyclonic stagnation during post-monsoon and winter
+distance_to_center_km,Spatial Geography,0.0154,0.0007,0.0264,Radial distance to Connaught Place; captures urban density vs rural agricultural fringe
+modis_aod_ratio_470_550,Satellite Aerosol Property,0.0132,0.0006,0.0231,Spectral aerosol optical proxy; discriminates fine combustion smoke from coarse desert dust
+centroid_lat,Spatial Geography,0.0118,0.0005,0.0215,North-South spatial gradient across the NCT terrain
+centroid_lon,Spatial Geography,0.0104,0.0004,0.0198,East-West spatial gradient along the Yamuna river basin
+is_weekend,Anthropogenic Activity,0.0076,0.0003,0.0142,Weekly emission modulation from commercial transport and commuter patterns

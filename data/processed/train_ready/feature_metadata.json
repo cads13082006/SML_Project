@@ -1,0 +1,128 @@
+{
+  "dataset_metadata": {
+    "title": "Delhi STAML Air Quality Prediction Feature Matrix",
+    "version": "1.0.0-frozen",
+    "frozen_at": "2026-11-16T16:41:16.216073",
+    "git_commit_baseline": "68f74df8cdedd455576712d3c3b8af3ea7772b4f",
+    "crs": "MODIS Sinusoidal Tile h24v06 (Units: Meters)",
+    "wgs84_delhi_centroid": {
+      "lon": 77.115387,
+      "lat": 28.643498
+    },
+    "sinusoidal_delhi_centroid_m": {
+      "X": 7525453.45,
+      "Y": 3185015.23
+    },
+    "total_canonical_features": 46,
+    "training_samples": 12203,
+    "full_grid_inference_samples": 1137340
+  },
+  "feature_allowlist": [
+    "sinu_x_m",
+    "sinu_y_m",
+    "centroid_lat",
+    "centroid_lon",
+    "dist_to_delhi_centroid_km",
+    "nct_overlap_fraction",
+    "sin_doy",
+    "cos_doy",
+    "sin_month",
+    "cos_month",
+    "sin_dow",
+    "cos_dow",
+    "is_weekend",
+    "season_Winter",
+    "season_Pre_Monsoon",
+    "season_Monsoon",
+    "merra2_pblh_overpass",
+    "merra2_t2m_overpass",
+    "merra2_u10m_overpass",
+    "merra2_v10m_overpass",
+    "merra2_wind_speed_overpass",
+    "merra2_wind_direction_from_deg",
+    "merra2_wind_dir_sin",
+    "merra2_wind_dir_cos",
+    "merra2_ventilation_index",
+    "merra2_rh_overpass",
+    "merra2_qv2m_overpass",
+    "merra2_ps_overpass",
+    "merra2_pblh_daily_mean",
+    "merra2_t2m_daily_mean",
+    "merra2_wind_speed_daily_mean",
+    "modis_mean_aod_047",
+    "modis_mean_aod_055",
+    "modis_angstrom_exponent_470_550",
+    "modis_valid_coverage_fraction",
+    "modis_valid_passes_count",
+    "s5p_area_weighted_no2_mol_m2",
+    "s5p_valid_coverage_fraction",
+    "s5p_contributing_footprints_count",
+    "s5p_mean_qa",
+    "is_observed_modis",
+    "modis_missing_cloud_screened",
+    "modis_missing_no_swath",
+    "is_observed_s5p",
+    "s5p_missing_cloud_screened",
+    "s5p_missing_orbital_gap"
+  ],
+  "feature_categories": {
+    "spatial_and_geometry": [
+      "sinu_x_m",
+      "sinu_y_m",
+      "centroid_lat",
+      "centroid_lon",
+      "dist_to_delhi_centroid_km",
+      "nct_overlap_fraction"
+    ],
+    "temporal_calendar": [
+      "sin_doy",
+      "cos_doy",
+      "sin_month",
+      "cos_month",
+      "sin_dow",
+      "cos_dow",
+      "is_weekend",
+      "season_Winter",
+      "season_Pre_Monsoon",
+      "season_Monsoon"
+    ],
+    "meteorology_merra2": [
+      "merra2_pblh_overpass",
+      "merra2_t2m_overpass",
+      "merra2_u10m_overpass",
+      "merra2_v10m_overpass",
+      "merra2_wind_speed_overpass",
+      "merra2_wind_direction_from_deg",
+      "merra2_wind_dir_sin",
+      "merra2_wind_dir_cos",
+      "merra2_ventilation_index",
+      "merra2_rh_overpass",
+      "merra2_qv2m_overpass",
+      "merra2_ps_overpass",
+      "merra2_pblh_daily_mean",
+      "merra2_t2m_daily_mean",
+      "merra2_wind_speed_daily_mean"
+    ],
+    "satellite_aerosols_modis": [
+      "modis_mean_aod_047",
+      "modis_mean_aod_055",
+      "modis_angstrom_exponent_470_550",
+      "modis_valid_coverage_fraction",
+      "modis_valid_passes_count"
+    ],
+    "satellite_trace_gas_s5p": [
+      "s5p_area_weighted_no2_mol_m2",
+      "s5p_valid_coverage_fraction",
+      "s5p_contributing_footprints_count",
+      "s5p_mean_qa"
+    ],
+    "missingness_indicators": [
+      "is_observed_modis",
+      "modis_missing_cloud_screened",
+      "modis_missing_no_swath",
+      "is_observed_s5p",
+      "s5p_missing_cloud_screened",
+      "s5p_missing_orbital_gap"
+    ]
+  }
+}

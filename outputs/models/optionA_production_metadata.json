@@ -1,0 +1,129 @@
+{
+  "model_name": "OptionA_ThresholdShiftedExtraTrees",
+  "model_version": "v2.0-optionA-acc69.01",
+  "promotion_date": "2026-11-17T21:57:25",
+  "status": "PROMOTED_TO_PRODUCTION",
+  "user_authorization": "EXPLICITLY_APPROVED",
+  "base_estimator": "ExtraTreesClassifier",
+  "hyperparameters": {
+    "n_estimators": 250,
+    "max_depth": 16,
+    "min_samples_split": 8,
+    "min_samples_leaf": 4,
+    "max_features": "sqrt",
+    "class_weight": null,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "preprocessing": "SimpleImputer(strategy='median')",
+  "decision_threshold": {
+    "threshold": 0.3,
+    "target_class_index": 5,
+    "target_class_name": "Severe",
+    "decision_logic": "if P(Severe) >= 0.30: return 5 ('Severe'); else: return argmax_{k < 5} P(k)"
+  },
+  "feature_schema": {
+    "feature_count": 46,
+    "feature_list": [
+      "sinu_x_m",
+      "sinu_y_m",
+      "centroid_lat",
+      "centroid_lon",
+      "dist_to_delhi_centroid_km",
+      "nct_overlap_fraction",
+      "sin_doy",
+      "cos_doy",
+      "sin_month",
+      "cos_month",
+      "sin_dow",
+      "cos_dow",
+      "is_weekend",
+      "season_Winter",
+      "season_Pre_Monsoon",
+      "season_Monsoon",
+      "merra2_pblh_overpass",
+      "merra2_t2m_overpass",
+      "merra2_u10m_overpass",
+      "merra2_v10m_overpass",
+      "merra2_wind_speed_overpass",
+      "merra2_wind_direction_from_deg",
+      "merra2_wind_dir_sin",
+      "merra2_wind_dir_cos",
+      "merra2_ventilation_index",
+      "merra2_rh_overpass",
+      "merra2_qv2m_overpass",
+      "merra2_ps_overpass",
+      "merra2_pblh_daily_mean",
+      "merra2_t2m_daily_mean",
+      "merra2_wind_speed_daily_mean",
+      "modis_mean_aod_047",
+      "modis_mean_aod_055",
+      "modis_angstrom_exponent_470_550",
+      "modis_valid_coverage_fraction",
+      "modis_valid_passes_count",
+      "s5p_area_weighted_no2_mol_m2",
+      "s5p_valid_coverage_fraction",
+      "s5p_contributing_footprints_count",
+      "s5p_mean_qa",
+      "is_observed_modis",
+      "modis_missing_cloud_screened",
+      "modis_missing_no_swath",
+      "is_observed_s5p",
+      "s5p_missing_cloud_screened",
+      "s5p_missing_orbital_gap"
+    ]
+  },
+  "validated_cross_validation_metrics": {
+    "accuracy": 0.690076210767844,
+    "balanced_accuracy": 0.5934414378852565,
+    "macro_f1": 0.6016608140585712,
+    "severe_recall": 0.8369942196531792,
+    "severe_episodes_detected": 724,
+    "severe_episodes_total": 865,
+    "exact_or_adjacent_percent": 97.33672047857085,
+    "all_five_folds_passed_severe_threshold": true
+  },
+  "artifacts": {
+    "full_production_model": {
+      "path": "outputs\\models\\artifacts\\optionA_thresh_shift_et_full_model.joblib",
+      "sha256": "436bd7df1f516b152913137c4e0e586f0a0eff4aafb028d720af2ec10f254a38",
+      "size_bytes": 77769411
+    },
+    "fold_models": [
+      {
+        "fold": 0,
+        "path": "outputs\\models\\artifacts\\optionA_thresh_shift_et_fold_0.joblib",
+        "sha256": "6cc1c08633ace5a2eed4ef642e489cdcdcce92dfd9da5d9efe7d295d5b63ad02",
+        "size_bytes": 66003811
+      },
+      {
+        "fold": 1,
+        "path": "outputs\\models\\artifacts\\optionA_thresh_shift_et_fold_1.joblib",
+        "sha256": "25a3eaf5a9740ac2c228ddd4500fd55b4c9e21e26eff6b930f201e78ba75c63a",
+        "size_bytes": 65945123
+      },
+      {
+        "fold": 2,
+        "path": "outputs\\models\\artifacts\\optionA_thresh_shift_et_fold_2.joblib",
+        "sha256": "84484b0f1d03936c5230e1fe4ad58925ad2ae86d78edc2b9ad1733014a55eeef",
+        "size_bytes": 66005603
+      },
+      {
+        "fold": 3,
+        "path": "outputs\\models\\artifacts\\optionA_thresh_shift_et_fold_3.joblib",
+        "sha256": "6fff162f171927d0758aa01d866156e168587447b8b5c1ad489a232b3746a074",
+        "size_bytes": 65022019
+      },
+      {
+        "fold": 4,
+        "path": "outputs\\models\\artifacts\\optionA_thresh_shift_et_fold_4.joblib",
+        "sha256": "837709c52d16a97edd63cb5f1ae32f10a43b6c0305e0e85a68693757e436b968",
+        "size_bytes": 65303587
+      }
+    ]
+  },
+  "backup_models_preserved": {
+    "random_forest": "outputs/models/artifacts/rf_full_model.joblib",
+    "hist_gradient_boosting": "outputs/models/artifacts/hgb_full_model.joblib"
+  }
+}

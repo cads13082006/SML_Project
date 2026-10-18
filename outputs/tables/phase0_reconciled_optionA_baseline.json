@@ -1,0 +1,135 @@
+{
+  "total_oof_samples": 12203,
+  "unique_station_count": 38,
+  "unique_stations_list": [
+    "CPCB_DEL_001",
+    "CPCB_DEL_002",
+    "CPCB_DEL_003",
+    "CPCB_DEL_005",
+    "CPCB_DEL_006",
+    "CPCB_DEL_007",
+    "CPCB_DEL_008",
+    "CPCB_DEL_009",
+    "CPCB_DEL_010",
+    "CPCB_DEL_011",
+    "CPCB_DEL_012",
+    "CPCB_DEL_013",
+    "CPCB_DEL_014",
+    "CPCB_DEL_015",
+    "CPCB_DEL_016",
+    "CPCB_DEL_017",
+    "CPCB_DEL_018",
+    "CPCB_DEL_019",
+    "CPCB_DEL_020",
+    "CPCB_DEL_021",
+    "CPCB_DEL_022",
+    "CPCB_DEL_023",
+    "CPCB_DEL_024",
+    "CPCB_DEL_025",
+    "CPCB_DEL_026",
+    "CPCB_DEL_027",
+    "CPCB_DEL_028",
+    "CPCB_DEL_029",
+    "CPCB_DEL_030",
+    "CPCB_DEL_031",
+    "CPCB_DEL_032",
+    "CPCB_DEL_033",
+    "CPCB_DEL_034",
+    "CPCB_DEL_035",
+    "CPCB_DEL_036",
+    "CPCB_DEL_037",
+    "CPCB_DEL_038",
+    "CPCB_DEL_039"
+  ],
+  "per_fold_counts": {
+    "0": 2509,
+    "1": 2357,
+    "2": 2444,
+    "3": 2334,
+    "4": 2559
+  },
+  "per_class_support": {
+    "Good": 344,
+    "Satisfactory": 2069,
+    "Moderate": 5232,
+    "Poor": 1800,
+    "Very Poor": 1893,
+    "Severe": 865
+  },
+  "per_class_support_sum": 12203,
+  "confusion_matrix": [
+    [
+      73,
+      211,
+      51,
+      7,
+      2,
+      0
+    ],
+    [
+      44,
+      1275,
+      726,
+      12,
+      6,
+      6
+    ],
+    [
+      10,
+      470,
+      4386,
+      301,
+      55,
+      10
+    ],
+    [
+      1,
+      21,
+      729,
+      730,
+      294,
+      25
+    ],
+    [
+      0,
+      2,
+      106,
+      196,
+      1233,
+      356
+    ],
+    [
+      0,
+      1,
+      4,
+      6,
+      130,
+      724
+    ]
+  ],
+  "confusion_matrix_row_sums": [
+    344,
+    2069,
+    5232,
+    1800,
+    1893,
+    865
+  ],
+  "confusion_matrix_total_sum": 12203,
+  "confusion_matrix_diagonal": [
+    73,
+    1275,
+    4386,
+    730,
+    1233,
+    724
+  ],
+  "confusion_matrix_diagonal_sum": 8421,
+  "exact_accuracy": 0.690076210767844,
+  "balanced_accuracy": 0.5934414378852564,
+  "macro_f1": 0.6016608140585712,
+  "weighted_f1": 0.6784066262395918,
+  "severe_recall": 0.8369942196531792,
+  "severe_precision": 0.6458519179304193,
+  "reconciliation_note": "The 12,206 vs 12,203 discrepancy was a markdown transcription typo where Moderate->VeryPoor cell was written as 58 instead of 55 (5235 vs 5232). The true ground truth dataset has always been exactly N=12,203, diagonal sum=8,421, giving exactly 8421/12203 = 69.0076% (69.01%)."
+}

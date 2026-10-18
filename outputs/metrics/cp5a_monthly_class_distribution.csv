@@ -1,0 +1,73 @@
+month,month_name,category,rf_prediction_count,rf_pct_of_month,hgb_prediction_count,hgb_pct_of_month
+1,Jan,Good,1093,1.13,603,0.62
+1,Jan,Satisfactory,4595,4.76,5583,5.78
+1,Jan,Moderate,10184,10.54,6980,7.23
+1,Jan,Poor,23415,24.24,24322,25.18
+1,Jan,Very Poor,41737,43.21,43624,45.16
+1,Jan,Severe,15572,16.12,15484,16.03
+2,Feb,Good,402,0.46,32,0.04
+2,Feb,Satisfactory,7,0.01,0,0.0
+2,Feb,Moderate,30571,35.04,29690,34.03
+2,Feb,Poor,37559,43.05,39257,44.99
+2,Feb,Very Poor,18161,20.82,17874,20.49
+2,Feb,Severe,548,0.63,395,0.45
+3,Mar,Good,956,0.99,1199,1.24
+3,Mar,Satisfactory,19443,20.13,20690,21.42
+3,Mar,Moderate,58543,60.61,54473,56.39
+3,Mar,Poor,17087,17.69,19754,20.45
+3,Mar,Very Poor,444,0.46,466,0.48
+3,Mar,Severe,123,0.13,14,0.01
+4,Apr,Good,186,0.2,150,0.16
+4,Apr,Satisfactory,16159,17.29,20405,21.83
+4,Apr,Moderate,66234,70.85,59813,63.98
+4,Apr,Poor,10688,11.43,13034,13.94
+4,Apr,Very Poor,213,0.23,78,0.08
+4,Apr,Severe,0,0.0,0,0.0
+5,May,Good,2612,2.7,3183,3.3
+5,May,Satisfactory,21550,22.31,19174,19.85
+5,May,Moderate,54235,56.15,56208,58.19
+5,May,Poor,15227,15.76,15359,15.9
+5,May,Very Poor,523,0.54,70,0.07
+5,May,Severe,2449,2.54,2602,2.69
+6,Jun,Good,7153,7.65,7820,8.37
+6,Jun,Satisfactory,38973,41.69,34754,37.18
+6,Jun,Moderate,38819,41.53,41424,44.31
+6,Jun,Poor,8358,8.94,9206,9.85
+6,Jun,Very Poor,176,0.19,276,0.3
+6,Jun,Severe,1,0.0,0,0.0
+7,Jul,Good,15829,16.39,22071,22.85
+7,Jul,Satisfactory,74640,77.27,67484,69.86
+7,Jul,Moderate,6098,6.31,6954,7.2
+7,Jul,Poor,29,0.03,80,0.08
+7,Jul,Very Poor,0,0.0,7,0.01
+7,Jul,Severe,0,0.0,0,0.0
+8,Aug,Good,4994,5.17,4140,4.29
+8,Aug,Satisfactory,36714,38.01,37256,38.57
+8,Aug,Moderate,52252,54.09,53847,55.74
+8,Aug,Poor,2524,2.61,907,0.94
+8,Aug,Very Poor,90,0.09,434,0.45
+8,Aug,Severe,22,0.02,12,0.01
+9,Sep,Good,13762,14.72,16025,17.14
+9,Sep,Satisfactory,37542,40.16,36198,38.72
+9,Sep,Moderate,42044,44.98,41168,44.04
+9,Sep,Poor,121,0.13,76,0.08
+9,Sep,Very Poor,11,0.01,13,0.01
+9,Sep,Severe,0,0.0,0,0.0
+10,Oct,Good,3591,3.72,2598,2.69
+10,Oct,Satisfactory,7214,7.47,7408,7.67
+10,Oct,Moderate,47976,49.67,48414,50.12
+10,Oct,Poor,29013,30.04,30044,31.1
+10,Oct,Very Poor,8334,8.63,8048,8.33
+10,Oct,Severe,468,0.48,84,0.09
+11,Nov,Good,201,0.22,18,0.02
+11,Nov,Satisfactory,4281,4.58,3597,3.85
+11,Nov,Moderate,5888,6.3,5547,5.93
+11,Nov,Poor,3449,3.69,3145,3.36
+11,Nov,Very Poor,37810,40.45,41610,44.51
+11,Nov,Severe,41851,44.77,39563,42.32
+12,Dec,Good,0,0.0,0,0.0
+12,Dec,Satisfactory,1,0.0,0,0.0
+12,Dec,Moderate,0,0.0,7,0.01
+12,Dec,Poor,16788,17.38,16097,16.66
+12,Dec,Very Poor,61183,63.34,61412,63.58
+12,Dec,Severe,18624,19.28,19080,19.75

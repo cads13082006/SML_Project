@@ -1,0 +1,13 @@
+model_name,aqi_category,ground_support,precision,recall,f1_score,adjacent_error_pct,distant_error_pct
+Random Forest,Good,344,0.2935,0.407,0.341,94.61,5.39
+Random Forest,Satisfactory,2069,0.5534,0.6564,0.6005,93.67,6.33
+Random Forest,Moderate,5232,0.7896,0.6644,0.7216,96.13,3.87
+Random Forest,Poor,1800,0.4957,0.5728,0.5314,95.84,4.16
+Random Forest,Very Poor,1893,0.7135,0.6894,0.7012,98.81,1.19
+Random Forest,Severe,865,0.7066,0.785,0.7437,93.85,6.15
+HistGradientBoosting,Good,344,0.3479,0.3692,0.3583,94.01,5.99
+HistGradientBoosting,Satisfactory,2069,0.5617,0.6361,0.5966,93.45,6.55
+HistGradientBoosting,Moderate,5232,0.7701,0.6913,0.7286,94.74,5.26
+HistGradientBoosting,Poor,1800,0.4869,0.5372,0.5108,96.04,3.96
+HistGradientBoosting,Very Poor,1893,0.6774,0.7021,0.6895,98.23,1.77
+HistGradientBoosting,Severe,865,0.7247,0.7121,0.7184,95.18,4.82

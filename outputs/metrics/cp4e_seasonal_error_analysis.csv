@@ -1,0 +1,9 @@
+protocol,season,days_in_season,sample_count,accuracy,balanced_accuracy,macro_f1,weighted_f1,severe_support,severe_recall,severe_fn_count,severe_fp_count,balanced_acc_ci_lower,balanced_acc_ci_upper,severe_recall_ci_lower,severe_recall_ci_upper
+Protocol_A_Station_Grouped_5Fold,Winter,90,3159,0.6464,0.4825,0.4906,0.645,427,0.7424,110,179,0.4607,0.5031,0.7054,0.7823
+Protocol_A_Station_Grouped_5Fold,Pre_Monsoon,92,3267,0.6452,0.4967,0.481,0.6471,34,0.8824,4,7,0.47,0.5255,0.7794,0.9747
+Protocol_A_Station_Grouped_5Fold,Monsoon,122,3709,0.6544,0.3845,0.3759,0.6584,2,0.0,2,0,0.3692,0.4708,0.0,0.0
+Protocol_A_Station_Grouped_5Fold,Post_Monsoon,61,2068,0.6828,0.5593,0.5502,0.6866,402,0.8259,70,96,0.54,0.5787,0.7865,0.8641
+Protocol_B_Spatial_Block,Winter,90,3159,0.6227,0.464,0.4721,0.6189,427,0.7377,112,215,0.4427,0.4843,0.6993,0.7852
+Protocol_B_Spatial_Block,Pre_Monsoon,92,3267,0.5895,0.448,0.4372,0.5913,34,0.9118,3,8,0.4245,0.4718,0.8116,1.0
+Protocol_B_Spatial_Block,Monsoon,122,3709,0.65,0.3709,0.3652,0.6518,2,0.0,2,0,0.3536,0.4518,0.0,0.0
+Protocol_B_Spatial_Block,Post_Monsoon,61,2068,0.648,0.5143,0.5089,0.6543,402,0.8458,62,123,0.4874,0.5461,0.8074,0.8775

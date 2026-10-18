@@ -1,0 +1,7 @@
+comparison,geographic_block,block_samples,rf_wins,idw_wins,both_correct,both_incorrect,win_loss_ratio,mcnemar_statistic,mcnemar_p_value,severe_samples,rf_severe_caught,idw_severe_caught,severe_recall_advantage_pts,very_poor_samples,rf_very_poor_caught,idw_very_poor_caught
+Random_Forest_vs_IDW,Block_Central,3800,319,429,2037,1015,0.744,15.884,7e-05,258,232,174,22.48,599,368,420
+Random_Forest_vs_IDW,Block_East,1950,161,223,1055,511,0.722,9.69,0.00185,131,104,81,17.56,286,194,190
+Random_Forest_vs_IDW,Block_North,2692,242,352,1455,643,0.688,20.002,1e-05,205,156,119,18.05,405,276,296
+Random_Forest_vs_IDW,Block_South,1717,142,180,995,400,0.789,4.252,0.03921,127,84,68,12.6,272,218,193
+Random_Forest_vs_IDW,Block_West,2044,176,226,1062,580,0.779,5.973,0.01453,144,110,78,22.22,331,221,216
+Random_Forest_vs_IDW,OVERALL_DELHI_SPATIAL_OOF,12203,1040,1410,6604,3149,0.738,55.576,0.0,865,686,520,19.19,1893,1277,1315

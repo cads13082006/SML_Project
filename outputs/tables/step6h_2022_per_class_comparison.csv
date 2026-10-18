@@ -1,0 +1,19 @@
+model_name,category,ground_truth_support,predicted_count,recall_pct,precision_pct,f1_score
+Persistence_Baseline,Good,217,228,53.46,50.88,0.5213
+Persistence_Baseline,Satisfactory,1682,1694,67.72,67.24,0.6748
+Persistence_Baseline,Moderate,3013,2973,62.26,63.1,0.6268
+Persistence_Baseline,Poor,3489,3477,60.91,61.12,0.6101
+Persistence_Baseline,Very Poor,2397,2415,60.53,60.08,0.6031
+Persistence_Baseline,Severe,421,432,50.59,49.31,0.4994
+MultiYear_Standard_Tau400,Good,217,21,6.45,66.67,0.1176
+MultiYear_Standard_Tau400,Satisfactory,1682,1527,62.37,68.7,0.6538
+MultiYear_Standard_Tau400,Moderate,3013,3125,64.62,62.3,0.6344
+MultiYear_Standard_Tau400,Poor,3489,3934,68.47,60.73,0.6437
+MultiYear_Standard_Tau400,Very Poor,2397,2391,64.54,64.7,0.6462
+MultiYear_Standard_Tau400,Severe,421,221,32.07,61.09,0.4206
+MultiYear_Calibrated_Tau375,Good,217,21,6.45,66.67,0.1176
+MultiYear_Calibrated_Tau375,Satisfactory,1682,1527,62.37,68.7,0.6538
+MultiYear_Calibrated_Tau375,Moderate,3013,3125,64.62,62.3,0.6344
+MultiYear_Calibrated_Tau375,Poor,3489,3934,68.47,60.73,0.6437
+MultiYear_Calibrated_Tau375,Very Poor,2397,1994,54.69,65.75,0.5971
+MultiYear_Calibrated_Tau375,Severe,421,618,65.32,44.5,0.5294

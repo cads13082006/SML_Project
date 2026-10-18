@@ -1,0 +1,4 @@
+model_name,evaluation_protocol,total_samples,station_clusters,accuracy_pct,balanced_accuracy_pct,macro_f1,weighted_f1,severe_recall_pct,very_poor_recall_pct
+Random Forest,Protocol A: 5-Fold Station-Grouped CV,12203,38,65.47,62.91,0.6066,0.6607,78.5,68.94
+HistGradientBoosting,Protocol A: 5-Fold Station-Grouped CV,12203,38,65.33,60.8,0.6003,0.6568,71.21,70.21
+IDW Spatial Baseline,Protocol A: 5-Fold Station-Grouped CV,12203,38,66.34,54.79,0.5702,0.6572,60.12,66.72

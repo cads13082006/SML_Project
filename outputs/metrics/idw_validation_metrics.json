@@ -1,0 +1,24 @@
+{
+  "model": "Inverse Distance Weighting (IDW)",
+  "distance_metric": "Projected Euclidean Distance in Meters (Sinusoidal Tile h24v06)",
+  "distance_power": 2.0,
+  "evaluation_strategy": "Leave-One-Station-Out (LOSO) & Leave-One-Location-Out (LOLO)",
+  "total_evaluated_predictions": 12203,
+  "total_evaluated_stations": 38,
+  "total_evaluated_dates": 365,
+  "standard_loso_metrics": {
+    "mae": 33.84,
+    "rmse": 48.97,
+    "bias": -0.93,
+    "r2": 0.8172,
+    "mape_pct": 23.44
+  },
+  "strict_lolo_metrics": {
+    "mae": 33.64,
+    "rmse": 48.67,
+    "bias": 0.67,
+    "r2": 0.8195,
+    "mape_pct": 23.64
+  },
+  "interpretation": "Spatial baseline benchmark showing spatial autocorrelation and interpolation accuracy of ground network"
+}

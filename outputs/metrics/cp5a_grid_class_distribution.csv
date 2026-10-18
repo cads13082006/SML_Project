@@ -1,0 +1,7 @@
+category,rf_prediction_count,rf_percentage,hgb_prediction_count,hgb_percentage,rf_hgb_difference
+Good,50779,4.46,57839,5.09,-7060
+Satisfactory,261119,22.96,252549,22.21,8570
+Moderate,412844,36.3,404525,35.57,8319
+Poor,164258,14.44,171281,15.06,-7023
+Very Poor,168682,14.83,173912,15.29,-5230
+Severe,79658,7.0,77234,6.79,2424

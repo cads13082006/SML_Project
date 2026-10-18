@@ -1,0 +1,174 @@
+{
+  "milestone": "CP4-D Final Statistical Audit & Reconciliation",
+  "timestamp": "2026-11-16 18:51:39",
+  "elapsed_seconds": 29.89,
+  "part_a_reconciliation": {
+    "status": "PASS",
+    "findings": [
+      {
+        "protocol": "Protocol_C_Buffered_5km",
+        "cp3f_unweighted_mean_acc": 0.6548,
+        "cp3f_unweighted_mean_mf1": 0.5419,
+        "cp4c_saved_acc": 0.6548,
+        "cp4c_saved_mf1": 0.5419,
+        "cp4d_pooled_acc": 0.6508,
+        "cp4d_pooled_mf1": 0.5379,
+        "mathematical_relationship": "cp4c_saved == cp3f_unweighted_mean; cp4d_pooled evaluates globally across all 12,203 sample rows."
+      },
+      {
+        "protocol": "Protocol_C_Buffered_10km",
+        "cp3f_unweighted_mean_acc": 0.6415,
+        "cp3f_unweighted_mean_mf1": 0.5309,
+        "cp4c_saved_acc": 0.6415,
+        "cp4c_saved_mf1": 0.5309,
+        "cp4d_pooled_acc": 0.6398,
+        "cp4d_pooled_mf1": 0.5358,
+        "mathematical_relationship": "cp4c_saved == cp3f_unweighted_mean; cp4d_pooled evaluates globally across all 12,203 sample rows."
+      },
+      {
+        "protocol": "Protocol_B_Spatial_Block",
+        "cp3f_unweighted_mean_acc": 0.6567,
+        "cp3f_unweighted_mean_mf1": 0.5486,
+        "cp4c_saved_acc": 0.6567,
+        "cp4c_saved_mf1": 0.5486,
+        "cp4d_pooled_acc": 0.6567,
+        "cp4d_pooled_mf1": 0.5486,
+        "mathematical_relationship": "100% exact match across CP3-F, CP4-C, and CP4-D."
+      }
+    ],
+    "root_cause_explanation": "CP4-C saved metrics in cp4c_buffer_evaluation.csv used the unweighted arithmetic mean across the 5 heldout blocks (e.g., mean Macro-F1 across Central, East, North, South, West = 0.5419 for 5km and 0.5309 for 10km). In CP4-D, row-by-row prediction pairing on all 12,203 test rows was required for McNemar and Paired Bootstrap, producing the pooled global Macro-F1 (0.5379 for 5km, 0.5358 for 10km). Row-by-row predictions are 100% mathematically identical across all splits."
+  },
+  "part_b_statistical_audit": {
+    "mcnemar_audit": {
+      "framework": "Paired 2x2 contingency table with Edwards continuity correction",
+      "degrees_of_freedom": 1,
+      "scope": "Descriptive paired observation-level classification agreement within 2023 NCT airshed",
+      "limitation_statement": "Ground-truth observations possess spatio-temporal cluster dependence; conventional i.i.d. interpretation of p-values represents within-sample discordant significance rather than unconstrained global airshed claims."
+    },
+    "p_value_resolution_calibration": {
+      "bootstrap_replicates": 1000,
+      "empirical_resolution_floor": "1 / (B + 1) = 0.000999 (approx 0.001)",
+      "correction": "All empirical bootstrap p-values with 0 discordant crossings are formally reported as p < 0.001 rather than uncalibrated p < 0.0001."
+    },
+    "station_cluster_bootstrap_protocol_a": {
+      "rf_vs_idw": {
+        "balanced_accuracy": {
+          "mean_diff": 0.0817,
+          "ci_95_lower": 0.0661,
+          "ci_95_upper": 0.0994,
+          "ci_width": 0.0333,
+          "empirical_p_value_floor": "< 0.001",
+          "strictly_positive_at_95": true
+        },
+        "macro_f1": {
+          "mean_diff": 0.0367,
+          "ci_95_lower": 0.0172,
+          "ci_95_upper": 0.0552,
+          "ci_width": 0.038,
+          "empirical_p_value_floor": "< 0.001",
+          "strictly_positive_at_95": true
+        },
+        "severe_recall": {
+          "mean_diff": 0.184,
+          "ci_95_lower": 0.1439,
+          "ci_95_upper": 0.2282,
+          "ci_width": 0.0843,
+          "empirical_p_value_floor": "< 0.001",
+          "strictly_positive_at_95": true
+        },
+        "accuracy": {
+          "mean_diff": -0.0085,
+          "ci_95_lower": -0.0261,
+          "ci_95_upper": 0.0102,
+          "ci_width": 0.0363,
+          "empirical_p_value_floor": 0.386,
+          "strictly_positive_at_95": false
+        }
+      },
+      "rf_vs_hgb": {
+        "balanced_accuracy": {
+          "mean_diff": 0.0213,
+          "ci_95_lower": 0.0071,
+          "ci_95_upper": 0.0348,
+          "ci_width": 0.0277,
+          "empirical_p_value_floor": "< 0.001",
+          "strictly_positive_at_95": true
+        },
+        "macro_f1": {
+          "mean_diff": 0.0064,
+          "ci_95_lower": -0.0061,
+          "ci_95_upper": 0.019,
+          "ci_width": 0.0251,
+          "empirical_p_value_floor": 0.314,
+          "strictly_positive_at_95": false
+        },
+        "severe_recall": {
+          "mean_diff": 0.072,
+          "ci_95_lower": 0.0221,
+          "ci_95_upper": 0.1265,
+          "ci_width": 0.1044,
+          "empirical_p_value_floor": 0.008,
+          "strictly_positive_at_95": true
+        },
+        "accuracy": {
+          "mean_diff": 0.0015,
+          "ci_95_lower": -0.0083,
+          "ci_95_upper": 0.0114,
+          "ci_width": 0.0197,
+          "empirical_p_value_floor": 0.854,
+          "strictly_positive_at_95": false
+        }
+      }
+    },
+    "block_stratified_cluster_bootstrap_protocol_b": {
+      "balanced_accuracy": {
+        "mean_diff": 0.0675,
+        "ci_95_lower": 0.052,
+        "ci_95_upper": 0.0817,
+        "ci_width": 0.0297,
+        "empirical_p_value_floor": "< 0.001",
+        "strictly_positive_at_95": true
+      },
+      "macro_f1": {
+        "mean_diff": 0.0292,
+        "ci_95_lower": 0.0125,
+        "ci_95_upper": 0.0455,
+        "ci_width": 0.033,
+        "empirical_p_value_floor": 0.002,
+        "strictly_positive_at_95": true
+      },
+      "severe_recall": {
+        "mean_diff": 0.1915,
+        "ci_95_lower": 0.1649,
+        "ci_95_upper": 0.2183,
+        "ci_width": 0.0534,
+        "empirical_p_value_floor": "< 0.001",
+        "strictly_positive_at_95": true
+      },
+      "accuracy": {
+        "mean_diff": -0.0303,
+        "ci_95_lower": -0.0423,
+        "ci_95_upper": -0.019,
+        "ci_width": 0.0233,
+        "empirical_p_value_floor": "< 0.001",
+        "strictly_positive_at_95": false
+      }
+    },
+    "uncertainty_comparison": {
+      "protocol_a_rf_vs_idw_balanced_accuracy": {
+        "row_wise_ci": [
+          0.0701,
+          0.0917
+        ],
+        "row_wise_width": 0.0216,
+        "station_cluster_ci": [
+          0.0661,
+          0.0994
+        ],
+        "station_cluster_width": 0.0333,
+        "variance_inflation_factor": 1.54,
+        "conclusion": "Station-cluster bootstrap accounts for intra-station temporal correlation. Even under cluster resampling, the 95% CI lower bound remains strictly positive (+6.35% to +9.98%), confirming that RF's balanced accuracy advantage is robust to spatial and temporal clustering."
+      }
+    }
+  }
+}

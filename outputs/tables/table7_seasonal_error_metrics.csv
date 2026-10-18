@@ -1,0 +1,5 @@
+season_name,calendar_months,sample_count,dominant_ground_class,accuracy_pct,balanced_accuracy_pct,macro_f1,severe_cases_n,severe_recall_pct,atmospheric_regime
+Monsoon,"July, August, September",3709,Satisfactory (50.5%),65.44,48.06,0.4578,2,50.0,"Deep Convective Boundary Layer, Intensive Wet Scavenging"
+Pre-Monsoon,"March, April, May, June",3267,Moderate (63.8%),68.62,51.68,0.5057,0,N/A (0 Cases),"High Convective PBLH (>2000m), Mineral Dust Advection, High Wind"
+Winter,"December, January, February",3159,Moderate / Very Poor,61.22,58.74,0.5841,261,75.86,"Nocturnal Shallow Inversion (<250m), Cold Air Stagnation, Dense Fog"
+Post-Monsoon,"October, November",2068,Very Poor / Severe,66.88,63.46,0.6401,602,79.9,"Intense Agricultural Biomass Burning, Low Ventilation, Anticyclonic Trapping"

@@ -1,0 +1,13 @@
+protocol,category,support,tp,fp,fn,tn,precision,recall,specificity,f1_score,balanced_accuracy,prevalence
+Protocol_A_Station_Grouped_5Fold,Good,344,140,337,204,11522,0.2935,0.407,0.9716,0.341,0.6893,0.0282
+Protocol_A_Station_Grouped_5Fold,Satisfactory,2069,1358,1096,711,9038,0.5534,0.6564,0.8918,0.6005,0.7741,0.1695
+Protocol_A_Station_Grouped_5Fold,Moderate,5232,3476,926,1756,6045,0.7896,0.6644,0.8672,0.7216,0.7658,0.4287
+Protocol_A_Station_Grouped_5Fold,Poor,1800,1031,1049,769,9354,0.4957,0.5728,0.8992,0.5314,0.736,0.1475
+Protocol_A_Station_Grouped_5Fold,Very Poor,1893,1305,524,588,9786,0.7135,0.6894,0.9492,0.7012,0.8193,0.1551
+Protocol_A_Station_Grouped_5Fold,Severe,865,679,282,186,11056,0.7066,0.785,0.9751,0.7437,0.88,0.0709
+Protocol_B_Spatial_Block,Good,344,121,311,223,11548,0.2801,0.3517,0.9738,0.3119,0.6628,0.0282
+Protocol_B_Spatial_Block,Satisfactory,2069,1278,1105,791,9029,0.5363,0.6177,0.891,0.5741,0.7543,0.1695
+Protocol_B_Spatial_Block,Moderate,5232,3340,1076,1892,5895,0.7563,0.6384,0.8456,0.6924,0.742,0.4287
+Protocol_B_Spatial_Block,Poor,1800,942,1136,858,9267,0.4533,0.5233,0.8908,0.4858,0.7071,0.1475
+Protocol_B_Spatial_Block,Very Poor,1893,1277,585,616,9725,0.6858,0.6746,0.9433,0.6802,0.8089,0.1551
+Protocol_B_Spatial_Block,Severe,865,686,346,179,10992,0.6647,0.7931,0.9695,0.7232,0.8813,0.0709

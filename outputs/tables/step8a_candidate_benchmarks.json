@@ -1,0 +1,665 @@
+[
+  {
+    "candidate_id": "OptionA_Baseline",
+    "candidate_name": "Option A ExtraTrees Baseline",
+    "features_used": "base",
+    "model_type": "extratrees",
+    "severe_threshold": 0.3,
+    "total_samples": 12203,
+    "overall_accuracy": 68.88,
+    "balanced_accuracy": 59.02,
+    "macro_f1": 0.5981,
+    "weighted_f1": 0.6768,
+    "severe_recall": 83.47,
+    "severe_precision": 64.58,
+    "severe_f1": 0.7282,
+    "per_class": {
+      "Good": {
+        "recall": 19.77,
+        "precision": 56.67,
+        "f1": 0.2931,
+        "support": 344.0
+      },
+      "Satisfactory": {
+        "recall": 61.38,
+        "precision": 63.82,
+        "f1": 0.6258,
+        "support": 2069.0
+      },
+      "Moderate": {
+        "recall": 83.75,
+        "precision": 72.91,
+        "f1": 0.7796,
+        "support": 5232.0
+      },
+      "Poor": {
+        "recall": 40.28,
+        "precision": 58.66,
+        "f1": 0.4776,
+        "support": 1800.0
+      },
+      "Very Poor": {
+        "recall": 65.45,
+        "precision": 71.66,
+        "f1": 0.6842,
+        "support": 1893.0
+      },
+      "Severe": {
+        "recall": 83.47,
+        "precision": 64.58,
+        "f1": 0.7282,
+        "support": 865.0
+      }
+    },
+    "fold_metrics": [
+      {
+        "fold": 0,
+        "acc": 70.35,
+        "bal_acc": 62.18,
+        "macro_f1": 0.6245,
+        "sev_rec": 89.17
+      },
+      {
+        "fold": 1,
+        "acc": 70.85,
+        "bal_acc": 61.78,
+        "macro_f1": 0.6225,
+        "sev_rec": 89.41
+      },
+      {
+        "fold": 2,
+        "acc": 66.28,
+        "bal_acc": 56.22,
+        "macro_f1": 0.558,
+        "sev_rec": 80.36
+      },
+      {
+        "fold": 3,
+        "acc": 67.22,
+        "bal_acc": 57.79,
+        "macro_f1": 0.5869,
+        "sev_rec": 80.12
+      },
+      {
+        "fold": 4,
+        "acc": 69.64,
+        "bal_acc": 58.19,
+        "macro_f1": 0.5989,
+        "sev_rec": 79.43
+      }
+    ],
+    "confusion_matrix": [
+      [
+        68,
+        215,
+        53,
+        5,
+        3,
+        0
+      ],
+      [
+        42,
+        1270,
+        733,
+        12,
+        6,
+        6
+      ],
+      [
+        9,
+        480,
+        4382,
+        296,
+        55,
+        10
+      ],
+      [
+        1,
+        21,
+        734,
+        725,
+        294,
+        25
+      ],
+      [
+        0,
+        3,
+        104,
+        192,
+        1239,
+        355
+      ],
+      [
+        0,
+        1,
+        4,
+        6,
+        132,
+        722
+      ]
+    ]
+  },
+  {
+    "candidate_id": "Cand_B_ET_Physics",
+    "candidate_name": "ExtraTrees + Physical Interaction Features",
+    "features_used": "phys",
+    "model_type": "extratrees",
+    "severe_threshold": 0.3,
+    "total_samples": 12203,
+    "overall_accuracy": 68.88,
+    "balanced_accuracy": 59.14,
+    "macro_f1": 0.5999,
+    "weighted_f1": 0.6768,
+    "severe_recall": 83.7,
+    "severe_precision": 64.87,
+    "severe_f1": 0.7309,
+    "per_class": {
+      "Good": {
+        "recall": 20.64,
+        "precision": 57.26,
+        "f1": 0.3034,
+        "support": 344.0
+      },
+      "Satisfactory": {
+        "recall": 61.24,
+        "precision": 63.93,
+        "f1": 0.6255,
+        "support": 2069.0
+      },
+      "Moderate": {
+        "recall": 83.77,
+        "precision": 72.78,
+        "f1": 0.7789,
+        "support": 5232.0
+      },
+      "Poor": {
+        "recall": 40.17,
+        "precision": 58.12,
+        "f1": 0.475,
+        "support": 1800.0
+      },
+      "Very Poor": {
+        "recall": 65.35,
+        "precision": 72.13,
+        "f1": 0.6857,
+        "support": 1893.0
+      },
+      "Severe": {
+        "recall": 83.7,
+        "precision": 64.87,
+        "f1": 0.7309,
+        "support": 865.0
+      }
+    },
+    "fold_metrics": [
+      {
+        "fold": 0,
+        "acc": 70.35,
+        "bal_acc": 61.79,
+        "macro_f1": 0.6202,
+        "sev_rec": 89.17
+      },
+      {
+        "fold": 1,
+        "acc": 70.81,
+        "bal_acc": 62.1,
+        "macro_f1": 0.6253,
+        "sev_rec": 90.0
+      },
+      {
+        "fold": 2,
+        "acc": 66.61,
+        "bal_acc": 56.61,
+        "macro_f1": 0.5633,
+        "sev_rec": 80.95
+      },
+      {
+        "fold": 3,
+        "acc": 67.05,
+        "bal_acc": 58.36,
+        "macro_f1": 0.5946,
+        "sev_rec": 80.12
+      },
+      {
+        "fold": 4,
+        "acc": 69.48,
+        "bal_acc": 58.18,
+        "macro_f1": 0.5993,
+        "sev_rec": 79.43
+      }
+    ],
+    "confusion_matrix": [
+      [
+        71,
+        211,
+        54,
+        5,
+        3,
+        0
+      ],
+      [
+        44,
+        1267,
+        733,
+        13,
+        6,
+        6
+      ],
+      [
+        8,
+        480,
+        4383,
+        299,
+        52,
+        10
+      ],
+      [
+        1,
+        20,
+        742,
+        723,
+        288,
+        26
+      ],
+      [
+        0,
+        3,
+        105,
+        198,
+        1237,
+        350
+      ],
+      [
+        0,
+        1,
+        5,
+        6,
+        129,
+        724
+      ]
+    ]
+  },
+  {
+    "candidate_id": "Cand_C_ET_Phys_IDW",
+    "candidate_name": "ExtraTrees + Physics + Fold-Isolated IDW Prior",
+    "features_used": "phys_idw",
+    "model_type": "extratrees",
+    "severe_threshold": 0.3,
+    "total_samples": 12203,
+    "overall_accuracy": 68.91,
+    "balanced_accuracy": 59.21,
+    "macro_f1": 0.6009,
+    "weighted_f1": 0.6773,
+    "severe_recall": 83.24,
+    "severe_precision": 64.63,
+    "severe_f1": 0.7276,
+    "per_class": {
+      "Good": {
+        "recall": 20.93,
+        "precision": 59.02,
+        "f1": 0.309,
+        "support": 344.0
+      },
+      "Satisfactory": {
+        "recall": 61.33,
+        "precision": 63.96,
+        "f1": 0.6262,
+        "support": 2069.0
+      },
+      "Moderate": {
+        "recall": 83.68,
+        "precision": 72.89,
+        "f1": 0.7791,
+        "support": 5232.0
+      },
+      "Poor": {
+        "recall": 40.39,
+        "precision": 58.3,
+        "f1": 0.4772,
+        "support": 1800.0
+      },
+      "Very Poor": {
+        "recall": 65.66,
+        "precision": 71.85,
+        "f1": 0.6862,
+        "support": 1893.0
+      },
+      "Severe": {
+        "recall": 83.24,
+        "precision": 64.63,
+        "f1": 0.7276,
+        "support": 865.0
+      }
+    },
+    "fold_metrics": [
+      {
+        "fold": 0,
+        "acc": 70.55,
+        "bal_acc": 62.69,
+        "macro_f1": 0.6313,
+        "sev_rec": 89.81
+      },
+      {
+        "fold": 1,
+        "acc": 71.02,
+        "bal_acc": 62.33,
+        "macro_f1": 0.6287,
+        "sev_rec": 89.41
+      },
+      {
+        "fold": 2,
+        "acc": 66.12,
+        "bal_acc": 56.01,
+        "macro_f1": 0.5558,
+        "sev_rec": 80.36
+      },
+      {
+        "fold": 3,
+        "acc": 67.4,
+        "bal_acc": 57.95,
+        "macro_f1": 0.5896,
+        "sev_rec": 79.5
+      },
+      {
+        "fold": 4,
+        "acc": 69.4,
+        "bal_acc": 58.27,
+        "macro_f1": 0.6016,
+        "sev_rec": 78.47
+      }
+    ],
+    "confusion_matrix": [
+      [
+        72,
+        211,
+        52,
+        7,
+        2,
+        0
+      ],
+      [
+        42,
+        1269,
+        733,
+        13,
+        6,
+        6
+      ],
+      [
+        7,
+        481,
+        4378,
+        302,
+        54,
+        10
+      ],
+      [
+        1,
+        20,
+        735,
+        727,
+        291,
+        26
+      ],
+      [
+        0,
+        2,
+        104,
+        192,
+        1243,
+        352
+      ],
+      [
+        0,
+        1,
+        4,
+        6,
+        134,
+        720
+      ]
+    ]
+  },
+  {
+    "candidate_id": "Cand_D_HistGB_Phys_IDW",
+    "candidate_name": "HistGradientBoosting + Physics + IDW Prior",
+    "features_used": "phys_idw",
+    "model_type": "histgb",
+    "severe_threshold": 0.3,
+    "total_samples": 12203,
+    "overall_accuracy": 65.83,
+    "balanced_accuracy": 57.72,
+    "macro_f1": 0.5881,
+    "weighted_f1": 0.653,
+    "severe_recall": 71.33,
+    "severe_precision": 69.02,
+    "severe_f1": 0.7015,
+    "per_class": {
+      "Good": {
+        "recall": 29.65,
+        "precision": 44.74,
+        "f1": 0.3566,
+        "support": 344.0
+      },
+      "Satisfactory": {
+        "recall": 56.07,
+        "precision": 58.73,
+        "f1": 0.5737,
+        "support": 2069.0
+      },
+      "Moderate": {
+        "recall": 78.21,
+        "precision": 72.14,
+        "f1": 0.7506,
+        "support": 5232.0
+      },
+      "Poor": {
+        "recall": 44.06,
+        "precision": 50.74,
+        "f1": 0.4716,
+        "support": 1800.0
+      },
+      "Very Poor": {
+        "recall": 67.04,
+        "precision": 67.82,
+        "f1": 0.6743,
+        "support": 1893.0
+      },
+      "Severe": {
+        "recall": 71.33,
+        "precision": 69.02,
+        "f1": 0.7015,
+        "support": 865.0
+      }
+    },
+    "fold_metrics": [
+      {
+        "fold": 0,
+        "acc": 67.92,
+        "bal_acc": 60.86,
+        "macro_f1": 0.6118,
+        "sev_rec": 81.53
+      },
+      {
+        "fold": 1,
+        "acc": 69.88,
+        "bal_acc": 62.82,
+        "macro_f1": 0.6334,
+        "sev_rec": 86.47
+      },
+      {
+        "fold": 2,
+        "acc": 65.92,
+        "bal_acc": 57.27,
+        "macro_f1": 0.5834,
+        "sev_rec": 68.45
+      },
+      {
+        "fold": 3,
+        "acc": 61.35,
+        "bal_acc": 55.19,
+        "macro_f1": 0.5462,
+        "sev_rec": 67.7
+      },
+      {
+        "fold": 4,
+        "acc": 64.05,
+        "bal_acc": 53.99,
+        "macro_f1": 0.5617,
+        "sev_rec": 56.46
+      }
+    ],
+    "confusion_matrix": [
+      [
+        102,
+        176,
+        55,
+        8,
+        2,
+        1
+      ],
+      [
+        101,
+        1160,
+        771,
+        25,
+        7,
+        5
+      ],
+      [
+        20,
+        600,
+        4092,
+        438,
+        69,
+        13
+      ],
+      [
+        4,
+        32,
+        647,
+        793,
+        301,
+        23
+      ],
+      [
+        1,
+        5,
+        101,
+        282,
+        1269,
+        235
+      ],
+      [
+        0,
+        2,
+        6,
+        17,
+        223,
+        617
+      ]
+    ]
+  },
+  {
+    "candidate_id": "Cand_E_Stacking_Ensemble",
+    "candidate_name": "Stacking Blend: ExtraTrees + HistGB (Physics + IDW)",
+    "features_used": "phys_idw",
+    "model_type": "ensemble",
+    "severe_threshold": 0.3,
+    "total_samples": 12203,
+    "overall_accuracy": 67.88,
+    "balanced_accuracy": 59.38,
+    "macro_f1": 0.6059,
+    "weighted_f1": 0.6714,
+    "severe_recall": 76.88,
+    "severe_precision": 69.34,
+    "severe_f1": 0.7292,
+    "per_class": {
+      "Good": {
+        "recall": 28.2,
+        "precision": 50.0,
+        "f1": 0.3606,
+        "support": 344.0
+      },
+      "Satisfactory": {
+        "recall": 58.0,
+        "precision": 61.44,
+        "f1": 0.5967,
+        "support": 2069.0
+      },
+      "Moderate": {
+        "recall": 81.04,
+        "precision": 72.75,
+        "f1": 0.7667,
+        "support": 5232.0
+      },
+      "Poor": {
+        "recall": 43.94,
+        "precision": 54.63,
+        "f1": 0.4871,
+        "support": 1800.0
+      },
+      "Very Poor": {
+        "recall": 68.2,
+        "precision": 70.9,
+        "f1": 0.6952,
+        "support": 1893.0
+      },
+      "Severe": {
+        "recall": 76.88,
+        "precision": 69.34,
+        "f1": 0.7292,
+        "support": 865.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        97,
+        184,
+        54,
+        7,
+        2,
+        0
+      ],
+      [
+        78,
+        1200,
+        759,
+        21,
+        6,
+        5
+      ],
+      [
+        15,
+        539,
+        4240,
+        366,
+        61,
+        11
+      ],
+      [
+        3,
+        25,
+        671,
+        791,
+        282,
+        28
+      ],
+      [
+        1,
+        4,
+        97,
+        250,
+        1291,
+        250
+      ],
+      [
+        0,
+        1,
+        7,
+        13,
+        179,
+        665
+      ]
+    ]
+  }
+]

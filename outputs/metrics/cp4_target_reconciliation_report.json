@@ -1,0 +1,45 @@
+{
+  "audit_name": "CP4-B vs CP4-C Target Label Reconciliation",
+  "status": "RECONCILED_AND_CONFIRMED_IDENTICAL",
+  "evaluation_population_rows": 12203,
+  "authoritative_target_column": "target_aqi_overpass_category",
+  "canonical_class_distribution": {
+    "Moderate": 5232,
+    "Satisfactory": 2069,
+    "Very Poor": 1893,
+    "Poor": 1800,
+    "Severe": 865,
+    "Good": 344
+  },
+  "row_level_comparison": {
+    "total_evaluated_rows": 12203,
+    "cp4b_matched_rows": 12203,
+    "cp4c_matched_rows": 12203,
+    "cp4b_vs_cp4c_matched_rows": 12203,
+    "category_disagreements_frozen_vs_cp4b": 0,
+    "category_disagreements_frozen_vs_cp4c": 0,
+    "category_disagreements_cp4b_vs_cp4c": 0,
+    "max_continuous_aqi_disagreement": 0.0
+  },
+  "root_cause_analysis": {
+    "findings": "The reported discrepancy between CP4-B supports (Good=56, Satisfactory=1846, Moderate=5231, Poor=2059, Very Poor=2104, Severe=907) and CP4-C supports (Good=344, Satisfactory=2069, Moderate=5232, Poor=1800, Very Poor=1893, Severe=865) was strictly a text documentation typo in Section 3 of the CP4-B chat markdown response. In that chat response, an unverified table was printed in the prose. However, all actual underlying artifacts on disk\u2014including delhi_staml_training_dataset.parquet, rf_oof_predictions.parquet, hgb_oof_predictions.parquet, rf_station_grouped_metrics.json, and docs/CP4B_MODEL_TRAINING_AND_APP_REPORT.md\u2014have ALWAYS used and recorded the exact canonical distribution: Good=344, Satisfactory=2069, Moderate=5232, Poor=1800, Very Poor=1893, Severe=865. Row-by-row join confirms exactly 0 mismatches across all 12,203 rows.",
+    "underlying_data_tampering": false,
+    "underlying_label_modification": false,
+    "metric_comparability": "FULLY_VALID_AND_COMPARABLE"
+  },
+  "verified_artifacts": [
+    "data/processed/train_ready/delhi_staml_training_dataset.parquet",
+    "data/processed/evaluation/spatial_block_splits.parquet",
+    "data/processed/evaluation/station_grouped_splits.parquet",
+    "data/processed/evaluation/buffered_holdout_splits.parquet",
+    "outputs/models/rf_oof_predictions.parquet",
+    "outputs/models/hgb_oof_predictions.parquet",
+    "outputs/models/rf_station_grouped_metrics.json",
+    "outputs/models/hgb_station_grouped_metrics.json",
+    "outputs/predictions/cp4c_spatial_oof_predictions.parquet",
+    "outputs/predictions/cp4c_buffer_oof_predictions.parquet",
+    "outputs/metrics/cp4c_spatial_evaluation.csv",
+    "outputs/metrics/cp4c_buffer_evaluation.csv",
+    "outputs/metrics/cp4c_classwise_metrics.csv"
+  ]
+}

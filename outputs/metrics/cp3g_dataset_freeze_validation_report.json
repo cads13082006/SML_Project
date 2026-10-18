@@ -1,0 +1,150 @@
+{
+  "milestone": "Checkpoint 3-G (CP3-G: Pre-ML Dataset Freeze Validation)",
+  "timestamp": "2026-11-16T16:58:24.412932",
+  "checks": {
+    "check_01_cardinality_and_completeness": {
+      "training_rows": 12203,
+      "expected_training_rows": 12203,
+      "inference_rows": 1137340,
+      "expected_inference_rows": 1137340,
+      "unique_stations": 38,
+      "unique_cells": 3116,
+      "calendar_dates": 365,
+      "status": "PASS"
+    },
+    "check_02_primary_key_uniqueness": {
+      "train_station_date_duplicates": 0,
+      "inference_cell_date_duplicates": 0,
+      "status": "PASS"
+    },
+    "check_03_target_preservation_bit_for_bit": {
+      "max_target_diff_vs_cp3f": 0.0,
+      "category_exact_match": true,
+      "zero_missing_targets": true,
+      "status": "PASS"
+    },
+    "check_04_fold_and_collocation_lock": {
+      "fold_assignments_identical_to_cp3f": true,
+      "block_assignments_identical_to_cp3f": true,
+      "pusa_collocated_pair_same_fold": true,
+      "lodhi_road_collocated_pair_same_fold": true,
+      "status": "PASS"
+    },
+    "check_05_strict_X_y_isolation": {
+      "canonical_features_count": 46,
+      "expected_features_count": 46,
+      "leaked_target_metadata_columns": [],
+      "status": "PASS"
+    },
+    "check_06_feature_schema_parity": {
+      "column_order_identical": true,
+      "dtypes_identical": true,
+      "status": "PASS"
+    },
+    "check_07_meteorological_wind_convention": {
+      "west_from_270deg": true,
+      "south_from_180deg": true,
+      "east_from_90deg": true,
+      "north_from_0deg": true,
+      "calm_produces_nan": true,
+      "dataset_wind_dir_bounds_0_360": true,
+      "status": "PASS"
+    },
+    "check_08_ventilation_index_physical_bounds": {
+      "min_ventilation_index": 19.39,
+      "max_ventilation_index": 23385.35,
+      "median_ventilation_index": 5618.95,
+      "physically_admissible": true,
+      "status": "PASS"
+    },
+    "check_09_angstrom_exponent_verification": {
+      "hand_calculation_matches_exact_formula": true,
+      "zero_aod_produces_nan": true,
+      "negative_aod_produces_nan": true,
+      "dataset_min_alpha": 1.3079,
+      "dataset_max_alpha": 2.2768,
+      "dataset_median_alpha": 1.642,
+      "status": "PASS"
+    },
+    "check_10_missingness_indicators_vs_qa": {
+      "observed_modis_has_valid_aod": true,
+      "observed_s5p_has_valid_no2": true,
+      "observed_s5p_meets_qa_threshold": true,
+      "status": "PASS"
+    },
+    "check_11_fold_isolated_imputation": {
+      "folds_encoded": 5,
+      "features_per_fold": 35,
+      "fold_isolation_verified": true,
+      "status": "PASS"
+    },
+    "check_12_adversarial_leakage_rejection": {
+      "adversarially_tested_columns": [
+        "target_aqi_overpass",
+        "target_aqi_overpass_category",
+        "station_id",
+        "hosting_stations_count"
+      ],
+      "leaked_into_canonical_features": [],
+      "status": "PASS"
+    },
+    "check_13_sha256_hash_reproducibility": {
+      "files_hashed": 11,
+      "all_hashes_matched": true,
+      "details": {
+        "data/processed/train_ready/delhi_staml_training_dataset.parquet": {
+          "match": true,
+          "sha256": "fef9acdaea2fb34071f4c701f5f388784f14d5ffdb46fbd6a5aa7a85c9ba8b81"
+        },
+        "data/processed/train_ready/delhi_staml_full_grid_inference_2023.parquet": {
+          "match": true,
+          "sha256": "651c08c849d6661fbce2206c6cbec8ab04c2889b8d11474e2ed6e367c169a712"
+        },
+        "data/processed/train_ready/feature_metadata.json": {
+          "match": true,
+          "sha256": "22ab97277f781020ca87013d70599a293dc212fb9403f469e1271f3c91f22429"
+        },
+        "data/processed/train_ready/schema_manifest.json": {
+          "match": true,
+          "sha256": "76d4439c20c9d0cfcb3e2797f133d2f86fd768d460120c7e685e509615148195"
+        },
+        "data/processed/train_ready/fold_imputation_scalers.json": {
+          "match": true,
+          "sha256": "8b0ac6f904ca6fa17a85e6b8388283ad6d74bd699cf5889c4c6cb9eba2da5ffd"
+        },
+        "data/processed/evaluation/spatial_cv_splits.parquet": {
+          "match": true,
+          "sha256": "bbb22c6dd587430e8f280e3c9c9a0788d900cb0439fb630aa27c439584648902"
+        },
+        "data/processed/evaluation/station_grouped_splits.parquet": {
+          "match": true,
+          "sha256": "792ae273da9371703df7d9c33e1b609aaf8e5fb8d154d04f08e716da1f14bf95"
+        },
+        "data/processed/evaluation/spatial_block_splits.parquet": {
+          "match": true,
+          "sha256": "66ec468648e5162eb040e81b743fe60124919cf867f26e1a8b7da28e00124482"
+        },
+        "data/processed/evaluation/buffered_holdout_splits.parquet": {
+          "match": true,
+          "sha256": "b74da7fff19dc4fe5088b84b4d65f048b7ca6ea246069de478113afe6b2be16c"
+        },
+        "data/processed/evaluation/temporal_holdout_splits.parquet": {
+          "match": true,
+          "sha256": "b6419b0afe0a4ff83110bd7fda7b6bb13d1cbde81911e27c9db0e05c70b8c059"
+        },
+        "data/processed/master_panel/master_analytical_panel_2023.parquet": {
+          "match": true,
+          "sha256": "835aae3fe9229e102f33d12230c9f05996c02a6ffcae81170fc0bbfe278b1902"
+        }
+      },
+      "status": "PASS"
+    }
+  },
+  "summary": {
+    "total_checks": 13,
+    "passed_checks": 13,
+    "failed_checks": 0,
+    "overall_status": "ALL_CHECKS_PASS",
+    "elapsed_seconds": 0.62
+  }
+}

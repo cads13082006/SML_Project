@@ -1,0 +1,58 @@
+{
+  "milestone": "Checkpoint 4-C Validation",
+  "all_passed": true,
+  "total_checks": 8,
+  "passed_checks": 8,
+  "failed_checks": 0,
+  "elapsed_seconds": 0.702,
+  "checks": [
+    {
+      "check_id": 1,
+      "name": "File Existence & Integrity",
+      "passed": true,
+      "details": "Checked 13 files. Missing/empty: []"
+    },
+    {
+      "check_id": 2,
+      "name": "Cardinality and Row Count Parity",
+      "passed": true,
+      "details": "Spatial OOF: 12203 (expected 12,203), Buffer OOF: 24406 (expected 24,406)"
+    },
+    {
+      "check_id": 3,
+      "name": "Geographic Station Isolation",
+      "passed": true,
+      "details": "Tested 5 geographic blocks for station train/test overlap. Leakage: False"
+    },
+    {
+      "check_id": 4,
+      "name": "Buffer Distance & Exclusion Integrity",
+      "passed": true,
+      "details": "Tested 10 buffer configurations for station role disjointness. Overlap: False"
+    },
+    {
+      "check_id": 5,
+      "name": "Probability Calibration & Zero Nulls",
+      "passed": true,
+      "details": "RF Probs Sum=1.0: True, HGB Probs Sum=1.0: True, Nulls: 0"
+    },
+    {
+      "check_id": 6,
+      "name": "Confusion Matrix Conservation of Mass",
+      "passed": true,
+      "details": "All 7 confusion matrices sum to 12,203: {'rf_spatial_block': 12203, 'hgb_spatial_block': 12203, 'idw_spatial_block': 12203, 'rf_buffer_5km': 12203, 'hgb_buffer_5km': 12203, 'rf_buffer_10km': 12203, 'hgb_buffer_10km': 12203}"
+    },
+    {
+      "check_id": 7,
+      "name": "Independent Metric Recomputation & Parity",
+      "passed": true,
+      "details": "Recomputed Acc: 0.6264 vs Rep: 0.6264, BalAcc: 0.5998 vs Rep: 0.5998"
+    },
+    {
+      "check_id": 8,
+      "name": "Metric Reconciliation Verification",
+      "passed": true,
+      "details": "Verified CP4-B weighted-F1 reconciliation documentation and canonical values."
+    }
+  ]
+}

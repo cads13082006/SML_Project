@@ -1,0 +1,24 @@
+{
+  "dataset_name": "Delhi NCT 1km Spatio-Temporal Grid Model Predictions 2023",
+  "total_predictions": 1137340,
+  "unique_cells": 3116,
+  "calendar_days": 365,
+  "rf_class_distribution": {
+    "Moderate": 412844,
+    "Satisfactory": 261119,
+    "Very Poor": 168682,
+    "Poor": 164258,
+    "Severe": 79658,
+    "Good": 50779
+  },
+  "hgb_class_distribution": {
+    "Moderate": 404525,
+    "Satisfactory": 252549,
+    "Very Poor": 173912,
+    "Poor": 171281,
+    "Severe": 77234,
+    "Good": 57839
+  },
+  "elapsed_seconds": 15.66,
+  "output_file": "D:\\DBMS PROJECT air pollution\\UrbanAirQualityPatternClassifier\\outputs\\predictions\\delhi_grid_predictions_2023.parquet"
+}

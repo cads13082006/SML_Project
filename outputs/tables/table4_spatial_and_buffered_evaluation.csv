@@ -1,0 +1,19 @@
+protocol,aggregation,model_name,eval_units,samples_or_support,accuracy_pct,balanced_accuracy_pct,macro_f1,weighted_f1,severe_recall_pct,very_poor_recall_pct
+Protocol B: 5 Spatial Blocks,Block Macro-Average (Equal Block Weight),Random Forest,5 Geographic Blocks,12203,62.84,60.54,0.5792,0.6358,77.59,68.87
+Protocol B: 5 Spatial Blocks,Block Macro-Average (Equal Block Weight),HistGradientBoosting,5 Geographic Blocks,12203,63.22,60.33,0.5794,0.6375,76.53,68.22
+Protocol B: 5 Spatial Blocks,Block Macro-Average (Equal Block Weight),IDW Spatial Baseline,5 Geographic Blocks,12203,65.8,53.76,0.5523,0.6582,59.01,69.17
+Protocol B: 5 Spatial Blocks,Global Micro-Pooled (Sample Weighted),Random Forest,"12,203 Station-Days",12203,62.64,59.98,0.5779,0.6314,79.31,67.46
+Protocol B: 5 Spatial Blocks,Global Micro-Pooled (Sample Weighted),HistGradientBoosting,"12,203 Station-Days",12203,63.09,59.48,0.5768,0.6346,77.46,67.46
+Protocol B: 5 Spatial Blocks,Global Micro-Pooled (Sample Weighted),IDW Spatial Baseline,"12,203 Station-Days",12203,65.67,53.25,0.5486,0.6475,60.12,69.47
+Protocol C: 5 km Buffer Holdout,Block Macro-Average (Equal Block Weight),Random Forest,5 Geographic Blocks,12203,63.03,60.12,0.579,0.631,73.44,68.88
+Protocol C: 5 km Buffer Holdout,Block Macro-Average (Equal Block Weight),HistGradientBoosting,5 Geographic Blocks,12203,62.69,55.09,0.5484,0.619,62.61,69.72
+Protocol C: 5 km Buffer Holdout,Block Macro-Average (Equal Block Weight),IDW Spatial Baseline,5 Geographic Blocks,12203,65.2,52.88,0.5419,0.653,55.43,69.5
+Protocol C: 5 km Buffer Holdout,Global Micro-Pooled (Sample Weighted),Random Forest,"12,203 Station-Days",12203,62.82,59.53,0.5769,0.6337,73.99,68.09
+Protocol C: 5 km Buffer Holdout,Global Micro-Pooled (Sample Weighted),HistGradientBoosting,"12,203 Station-Days",12203,62.66,54.77,0.5516,0.6257,61.85,70.26
+Protocol C: 5 km Buffer Holdout,Global Micro-Pooled (Sample Weighted),IDW Spatial Baseline,"12,203 Station-Days",12203,65.08,51.95,0.5379,0.6414,51.79,70.15
+Protocol C: 10 km Buffer Holdout,Block Macro-Average (Equal Block Weight),Random Forest,5 Geographic Blocks,12203,62.36,58.73,0.5703,0.618,64.89,67.26
+Protocol C: 10 km Buffer Holdout,Block Macro-Average (Equal Block Weight),HistGradientBoosting,5 Geographic Blocks,12203,60.04,51.4,0.5192,0.59,47.55,65.46
+Protocol C: 10 km Buffer Holdout,Block Macro-Average (Equal Block Weight),IDW Spatial Baseline,5 Geographic Blocks,12203,64.4,51.95,0.5309,0.645,52.1,66.5
+Protocol C: 10 km Buffer Holdout,Global Micro-Pooled (Sample Weighted),Random Forest,"12,203 Station-Days",12203,62.07,57.73,0.5659,0.6242,64.51,66.72
+Protocol C: 10 km Buffer Holdout,Global Micro-Pooled (Sample Weighted),HistGradientBoosting,"12,203 Station-Days",12203,59.62,50.47,0.5157,0.5917,47.98,64.24
+Protocol C: 10 km Buffer Holdout,Global Micro-Pooled (Sample Weighted),IDW Spatial Baseline,"12,203 Station-Days",12203,63.98,51.47,0.5358,0.6318,49.83,66.88

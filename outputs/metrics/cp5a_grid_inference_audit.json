@@ -1,0 +1,128 @@
+{
+  "milestone": "Checkpoint 5-A (CP5-A: Final Full Delhi Grid Inference Audit)",
+  "timestamp": "2026-11-16 19:15:47",
+  "elapsed_seconds": 7.96,
+  "audit_checklist": {
+    "official_grid_cells_count": {
+      "expected": 3116,
+      "observed": 3116,
+      "status": "PASS"
+    },
+    "calendar_days_count": {
+      "expected": 365,
+      "observed": 365,
+      "status": "PASS"
+    },
+    "total_grid_day_rows": {
+      "expected": 1137340,
+      "observed": 1137340,
+      "status": "PASS"
+    },
+    "canonical_features_count": {
+      "expected": 46,
+      "observed": 46,
+      "status": "PASS"
+    },
+    "feature_schema_parity": {
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    "target_leakage_in_inference": {
+      "expected": false,
+      "observed": false,
+      "status": "PASS"
+    },
+    "model_artifacts_provenance": {
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    "missing_values_count": {
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS"
+    },
+    "duplicate_cell_date_pairs": {
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS"
+    },
+    "valid_classes_only": {
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    "prediction_type_tagging": {
+      "expected": "UNMONITORED_MODEL_PREDICTION",
+      "observed": "UNMONITORED_MODEL_PREDICTION",
+      "status": "PASS"
+    },
+    "probability_normalization_sum": {
+      "expected_error_less_than": 1e-05,
+      "observed_max_error": 5.551115123125783e-16,
+      "status": "PASS"
+    },
+    "suspiciously_constant_cells": {
+      "expected": 0,
+      "observed": 0,
+      "status": "PASS"
+    },
+    "spatial_boundary_alignment": {
+      "expected": 0,
+      "observed_difference": 0,
+      "status": "PASS"
+    },
+    "diagnostic_station_collocation": {
+      "expected_samples": 12203,
+      "observed_samples": 12203,
+      "status": "PASS"
+    }
+  },
+  "provenance_summary": {
+    "official_delhi_cells": 3116,
+    "calendar_days_2023": 365,
+    "expected_grid_days": 1137340,
+    "canonical_feature_count": 46,
+    "feature_order_parity": true,
+    "target_leakage_in_inference": false,
+    "model_artifacts_verified": true,
+    "verdict": "PASS"
+  },
+  "prediction_statistics": {
+    "total_grid_days": 1137340,
+    "rf_class_distribution": {
+      "Moderate": 412844,
+      "Satisfactory": 261119,
+      "Very Poor": 168682,
+      "Poor": 164258,
+      "Severe": 79658,
+      "Good": 50779
+    },
+    "hgb_class_distribution": {
+      "Moderate": 404525,
+      "Satisfactory": 252549,
+      "Very Poor": 173912,
+      "Poor": 171281,
+      "Severe": 77234,
+      "Good": 57839
+    },
+    "model_agreement_percentage": 84.58,
+    "model_disagreement_percentage": 15.42,
+    "adjacent_boundary_disagreement_pct": 14.58,
+    "distant_disagreement_pct": 0.84
+  },
+  "diagnostic_monitored_station_check": {
+    "collocated_station_day_samples": 12203,
+    "rf_diagnostic_accuracy": 0.8669,
+    "rf_diagnostic_balanced_accuracy": 0.9192,
+    "rf_diagnostic_macro_f1": 0.8673,
+    "hgb_diagnostic_accuracy": 0.7873,
+    "diagnostic_context": "Evaluated strictly as a sanity diagnostic of full deployment model convergence at monitored cells; unmonitored grid cells are model predictions and cannot be claimed as ground truth without independent observations."
+  },
+  "scientific_limitations": {
+    "prediction_nature": "All grid-cell outputs outside monitored stations represent model predictions, not direct ground measurements. The phrase 'Delhi grid-level AQI category predictions for 2023' must be used strictly in all reporting.",
+    "spatial_resolution": "The 1 km sinusoidal grid resolves urban-scale variations, but meteorological reanalysis predictors (MERRA-2) operate at coarser native resolution (~50 km) downscaled bilinearly. Local micro-scale street canyon effects cannot be independently resolved without hyper-local sensing.",
+    "absence_of_unmonitored_ground_truth": "Unmonitored grid cells cannot be assigned empirical test accuracy without independent physical monitoring stations. Diagnostic agreement is reported exclusively on the 38 monitored locations."
+  }
+}

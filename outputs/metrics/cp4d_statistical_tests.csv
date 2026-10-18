@@ -1,0 +1,13 @@
+protocol,model_1,model_2,n_samples,delta_accuracy,delta_balanced_accuracy,delta_macro_f1,delta_weighted_f1,delta_severe_recall,delta_very_poor_recall,mcnemar_both_correct_n11,mcnemar_m1_win_n10,mcnemar_m2_win_n01,mcnemar_both_incorrect_n00,mcnemar_statistic,mcnemar_p_value_raw,mcnemar_p_value_adj,significant_at_05
+Protocol_A_Station_Grouped_5Fold,Random_Forest,HistGradientBoosting,12203,0.0014,0.0211,0.0062,0.0039,0.0728,-0.0127,7277,712,695,3519,0.1819,0.6697049847812766,1.0,False
+Protocol_A_Station_Grouped_5Fold,Random_Forest,IDW_Spatial_Baseline,12203,-0.0087,0.0813,0.0364,0.0035,0.1838,0.0222,6778,1211,1317,2897,4.3612,0.03676736756695331,0.147069,False
+Protocol_A_Station_Grouped_5Fold,HistGradientBoosting,IDW_Spatial_Baseline,12203,-0.0101,0.0601,0.0302,-0.0004,0.111,0.0349,6794,1178,1301,2930,6.004,0.014273207346058081,0.071366,False
+Protocol_B_Spatial_Block,Random_Forest,HistGradientBoosting,12203,-0.0045,0.005,0.0012,-0.0032,0.0185,0.0,6870,774,829,3730,1.8191,0.17742172910161813,0.532265,False
+Protocol_B_Spatial_Block,Random_Forest,IDW_Spatial_Baseline,12203,-0.0303,0.0673,0.0294,-0.016,0.1919,-0.0201,6604,1040,1410,3149,55.5759,8.992806499463768e-14,0.0,True
+Protocol_B_Spatial_Block,HistGradientBoosting,IDW_Spatial_Baseline,12203,-0.0258,0.0623,0.0282,-0.0129,0.1734,-0.0201,6543,1156,1471,3033,37.5318,8.993537026213971e-10,0.0,True
+Protocol_C_Buffered_5km,Random_Forest,HistGradientBoosting,12203,0.0016,0.0476,0.0254,0.008,0.1214,-0.0217,6713,953,933,3604,0.1914,0.661745343552784,1.0,False
+Protocol_C_Buffered_5km,Random_Forest,IDW_Spatial_Baseline,12203,-0.0226,0.0758,0.039,-0.0077,0.222,-0.0206,6493,1173,1449,3088,28.8425,7.85098611677526e-08,1e-06,True
+Protocol_C_Buffered_5km,HistGradientBoosting,IDW_Spatial_Baseline,12203,-0.0243,0.0282,0.0137,-0.0157,0.1006,0.0011,6539,1107,1403,3154,34.6713,3.903411482930608e-09,0.0,True
+Protocol_C_Buffered_10km,Random_Forest,HistGradientBoosting,12203,0.0245,0.0726,0.0502,0.0325,0.1653,0.0248,6349,1226,927,3701,41.2466,1.341827760015235e-10,0.0,True
+Protocol_C_Buffered_10km,Random_Forest,IDW_Spatial_Baseline,12203,-0.019,0.0625,0.0301,-0.0076,0.1468,-0.0016,6385,1190,1422,3206,20.4292,6.1879289683375305e-06,3.7e-05,True
+Protocol_C_Buffered_10km,HistGradientBoosting,IDW_Spatial_Baseline,12203,-0.0435,-0.01,-0.0201,-0.0401,-0.0185,-0.0264,6131,1145,1676,3251,99.5746,0.0,0.0,True

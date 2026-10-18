@@ -1,0 +1,70 @@
+{
+  "model_name": "CPCB_NextDay_Operational_Forecaster",
+  "version": "v2.0-strictly-causal-histgb",
+  "model_regime": "STRICTLY_OPERATIONAL",
+  "leakage_audit": {
+    "future_reanalysis_features_removed": [
+      "fcst_pblh_tp1",
+      "fcst_wind_tp1",
+      "fcst_vent_tp1",
+      "fcst_t2m_tp1",
+      "delta_pblh",
+      "delta_wind",
+      "delta_vent",
+      "vent_ratio"
+    ],
+    "past_meteorological_trends_added": [
+      "delta_pblh_past",
+      "delta_wind_past",
+      "delta_vent_past",
+      "vent_ratio_past"
+    ],
+    "causal_integrity_status": "VERIFIED_100%_CAUSAL_ZERO_FUTURE_LEAKAGE"
+  },
+  "test_metrics_vs_persistence": {
+    "persistence_mae": 39.94,
+    "operational_mae": 38.91,
+    "persistence_rmse": 56.39,
+    "operational_rmse": 53.23,
+    "persistence_r2": 0.2962,
+    "operational_r2": 0.3727,
+    "operational_accuracy": 63.44,
+    "operational_severe_recall": 55.57
+  },
+  "calibrated_prediction_intervals": {
+    "error_margin_80": 58.9,
+    "empirical_coverage_80": 80.0,
+    "error_margin_90": 76.0,
+    "empirical_coverage_90": 89.97
+  },
+  "prediction_interval_calibration": {
+    "calibration_dataset": "October 2023 Validation Set (N=950)",
+    "evaluation_dataset": "Nov 1 - Dec 30, 2023 Locked Holdout Test Set (N=1,975)",
+    "80_percent_envelope": {
+      "margin_aqi": 52.9,
+      "october_calibration_coverage": 80.0,
+      "test_empirical_coverage": 74.78,
+      "november_coverage": 65.45,
+      "december_coverage": 84.11
+    },
+    "90_percent_envelope": {
+      "margin_aqi": 71.8,
+      "october_calibration_coverage": 90.0,
+      "test_empirical_coverage": 88.1,
+      "november_coverage": 80.55,
+      "december_coverage": 95.65
+    }
+  },
+  "classification_metrics": {
+    "accuracy": 63.44,
+    "balanced_accuracy": 54.36,
+    "macro_f1": 0.5467,
+    "weighted_f1": 0.6339,
+    "severe_recall": 55.57,
+    "severe_recall_persistence": 65.94,
+    "delta_severe_recall_vs_persistence": -10.37,
+    "delta_severe_recall_vs_oracle": 10.83,
+    "very_poor_recall": 72.58,
+    "poor_recall": 53.9
+  }
+}

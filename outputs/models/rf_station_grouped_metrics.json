@@ -1,0 +1,445 @@
+{
+  "model_name": "rf",
+  "n_samples": 12203,
+  "n_features": 46,
+  "random_seed": 42,
+  "cv_elapsed_seconds": 7.08,
+  "full_fit_elapsed_seconds": 1.12,
+  "total_elapsed_seconds": 8.21,
+  "overall_oof_metrics": {
+    "accuracy": 0.6546750798983857,
+    "balanced_accuracy": 0.6291393949597108,
+    "macro_f1": 0.6065876902925058,
+    "weighted_f1": 0.6607010607453666,
+    "per_class": {
+      "Good": {
+        "precision": 0.29350104821802936,
+        "recall": 0.4069767441860465,
+        "f1_score": 0.341047503045067,
+        "support": 344
+      },
+      "Satisfactory": {
+        "precision": 0.5533822330888346,
+        "recall": 0.6563557274045433,
+        "f1_score": 0.6004864028299801,
+        "support": 2069
+      },
+      "Moderate": {
+        "precision": 0.789641072239891,
+        "recall": 0.6643730886850153,
+        "f1_score": 0.7216109611791571,
+        "support": 5232
+      },
+      "Poor": {
+        "precision": 0.49567307692307694,
+        "recall": 0.5727777777777778,
+        "f1_score": 0.5314432989690722,
+        "support": 1800
+      },
+      "Very Poor": {
+        "precision": 0.7135046473482778,
+        "recall": 0.6893819334389857,
+        "f1_score": 0.7012358946802795,
+        "support": 1893
+      },
+      "Severe": {
+        "precision": 0.7065556711758585,
+        "recall": 0.784971098265896,
+        "f1_score": 0.7437020810514786,
+        "support": 865
+      }
+    },
+    "confusion_matrix": [
+      [
+        140,
+        159,
+        29,
+        13,
+        3,
+        0
+      ],
+      [
+        240,
+        1358,
+        423,
+        37,
+        7,
+        4
+      ],
+      [
+        82,
+        893,
+        3476,
+        714,
+        56,
+        11
+      ],
+      [
+        12,
+        38,
+        416,
+        1031,
+        283,
+        20
+      ],
+      [
+        2,
+        5,
+        57,
+        277,
+        1305,
+        247
+      ],
+      [
+        1,
+        1,
+        1,
+        8,
+        175,
+        679
+      ]
+    ],
+    "class_labels": [
+      "Good",
+      "Satisfactory",
+      "Moderate",
+      "Poor",
+      "Very Poor",
+      "Severe"
+    ]
+  },
+  "fold_metrics": {
+    "fold_0": {
+      "test_stations": [
+        "CPCB_DEL_010",
+        "CPCB_DEL_013",
+        "CPCB_DEL_023",
+        "CPCB_DEL_028",
+        "CPCB_DEL_029",
+        "CPCB_DEL_032",
+        "CPCB_DEL_035",
+        "CPCB_DEL_008"
+      ],
+      "test_samples": 2509,
+      "accuracy": 0.6743722598644878,
+      "balanced_accuracy": 0.6524252888654472,
+      "macro_f1": 0.6296633795658443,
+      "weighted_f1": 0.6769493571880166,
+      "per_class": {
+        "Good": {
+          "precision": 0.3684210526315789,
+          "recall": 0.3684210526315789,
+          "f1_score": 0.3684210526315789,
+          "support": 76
+        },
+        "Satisfactory": {
+          "precision": 0.56353591160221,
+          "recall": 0.6815144766146993,
+          "f1_score": 0.6169354838709677,
+          "support": 449
+        },
+        "Moderate": {
+          "precision": 0.8,
+          "recall": 0.6758494031221304,
+          "f1_score": 0.732702837232454,
+          "support": 1089
+        },
+        "Poor": {
+          "precision": 0.5443349753694581,
+          "recall": 0.5710594315245479,
+          "f1_score": 0.5573770491803278,
+          "support": 387
+        },
+        "Very Poor": {
+          "precision": 0.726775956284153,
+          "recall": 0.7578347578347578,
+          "f1_score": 0.7419804741980475,
+          "support": 351
+        },
+        "Severe": {
+          "precision": 0.6818181818181818,
+          "recall": 0.8598726114649682,
+          "f1_score": 0.7605633802816901,
+          "support": 157
+        }
+      },
+      "model_path": "D:\\DBMS PROJECT air pollution\\UrbanAirQualityPatternClassifier\\outputs\\models\\artifacts\\rf_fold_0.joblib",
+      "elapsed_seconds": 1.43
+    },
+    "fold_1": {
+      "test_stations": [
+        "CPCB_DEL_002",
+        "CPCB_DEL_003",
+        "CPCB_DEL_012",
+        "CPCB_DEL_024",
+        "CPCB_DEL_033",
+        "CPCB_DEL_039",
+        "CPCB_DEL_027"
+      ],
+      "test_samples": 2357,
+      "accuracy": 0.6898599915146373,
+      "balanced_accuracy": 0.662071829762465,
+      "macro_f1": 0.63618066407706,
+      "weighted_f1": 0.6963881592256135,
+      "per_class": {
+        "Good": {
+          "precision": 0.28,
+          "recall": 0.40384615384615385,
+          "f1_score": 0.33070866141732286,
+          "support": 52
+        },
+        "Satisfactory": {
+          "precision": 0.530751708428246,
+          "recall": 0.6418732782369146,
+          "f1_score": 0.5810473815461347,
+          "support": 363
+        },
+        "Moderate": {
+          "precision": 0.8146453089244852,
+          "recall": 0.6932814021421616,
+          "f1_score": 0.749079431877959,
+          "support": 1027
+        },
+        "Poor": {
+          "precision": 0.5602836879432624,
+          "recall": 0.6694915254237288,
+          "f1_score": 0.61003861003861,
+          "support": 354
+        },
+        "Very Poor": {
+          "precision": 0.7875354107648725,
+          "recall": 0.710997442455243,
+          "f1_score": 0.7473118279569892,
+          "support": 391
+        },
+        "Severe": {
+          "precision": 0.7512953367875648,
+          "recall": 0.8529411764705882,
+          "f1_score": 0.7988980716253443,
+          "support": 170
+        }
+      },
+      "model_path": "D:\\DBMS PROJECT air pollution\\UrbanAirQualityPatternClassifier\\outputs\\models\\artifacts\\rf_fold_1.joblib",
+      "elapsed_seconds": 1.48
+    },
+    "fold_2": {
+      "test_stations": [
+        "CPCB_DEL_001",
+        "CPCB_DEL_005",
+        "CPCB_DEL_015",
+        "CPCB_DEL_018",
+        "CPCB_DEL_020",
+        "CPCB_DEL_026",
+        "CPCB_DEL_034",
+        "CPCB_DEL_017"
+      ],
+      "test_samples": 2444,
+      "accuracy": 0.63379705400982,
+      "balanced_accuracy": 0.6082934219990704,
+      "macro_f1": 0.585474216129957,
+      "weighted_f1": 0.6395458996858644,
+      "per_class": {
+        "Good": {
+          "precision": 0.30833333333333335,
+          "recall": 0.38144329896907214,
+          "f1_score": 0.34101382488479265,
+          "support": 97
+        },
+        "Satisfactory": {
+          "precision": 0.5517241379310345,
+          "recall": 0.7028423772609819,
+          "f1_score": 0.6181818181818182,
+          "support": 387
+        },
+        "Moderate": {
+          "precision": 0.7986030267753201,
+          "recall": 0.6583493282149712,
+          "f1_score": 0.7217254076801684,
+          "support": 1042
+        },
+        "Poor": {
+          "precision": 0.4563106796116505,
+          "recall": 0.5040214477211796,
+          "f1_score": 0.4789808917197452,
+          "support": 373
+        },
+        "Very Poor": {
+          "precision": 0.6473829201101928,
+          "recall": 0.623342175066313,
+          "f1_score": 0.6351351351351351,
+          "support": 377
+        },
+        "Severe": {
+          "precision": 0.6649746192893401,
+          "recall": 0.7797619047619048,
+          "f1_score": 0.7178082191780822,
+          "support": 168
+        }
+      },
+      "model_path": "D:\\DBMS PROJECT air pollution\\UrbanAirQualityPatternClassifier\\outputs\\models\\artifacts\\rf_fold_2.joblib",
+      "elapsed_seconds": 1.4
+    },
+    "fold_3": {
+      "test_stations": [
+        "CPCB_DEL_007",
+        "CPCB_DEL_009",
+        "CPCB_DEL_011",
+        "CPCB_DEL_019",
+        "CPCB_DEL_021",
+        "CPCB_DEL_022",
+        "CPCB_DEL_037"
+      ],
+      "test_samples": 2334,
+      "accuracy": 0.615681233933162,
+      "balanced_accuracy": 0.6072483021117429,
+      "macro_f1": 0.5676991788314535,
+      "weighted_f1": 0.6236322157614892,
+      "per_class": {
+        "Good": {
+          "precision": 0.25663716814159293,
+          "recall": 0.5576923076923077,
+          "f1_score": 0.3515151515151515,
+          "support": 52
+        },
+        "Satisfactory": {
+          "precision": 0.5049701789264414,
+          "recall": 0.6287128712871287,
+          "f1_score": 0.5600882028665931,
+          "support": 404
+        },
+        "Moderate": {
+          "precision": 0.7606132075471698,
+          "recall": 0.6342182890855457,
+          "f1_score": 0.6916890080428955,
+          "support": 1017
+        },
+        "Poor": {
+          "precision": 0.42857142857142855,
+          "recall": 0.4472049689440994,
+          "f1_score": 0.4376899696048632,
+          "support": 322
+        },
+        "Very Poor": {
+          "precision": 0.6925207756232687,
+          "recall": 0.6613756613756614,
+          "f1_score": 0.6765899864682002,
+          "support": 378
+        },
+        "Severe": {
+          "precision": 0.6647398843930635,
+          "recall": 0.7142857142857143,
+          "f1_score": 0.688622754491018,
+          "support": 161
+        }
+      },
+      "model_path": "D:\\DBMS PROJECT air pollution\\UrbanAirQualityPatternClassifier\\outputs\\models\\artifacts\\rf_fold_3.joblib",
+      "elapsed_seconds": 1.45
+    },
+    "fold_4": {
+      "test_stations": [
+        "CPCB_DEL_006",
+        "CPCB_DEL_014",
+        "CPCB_DEL_016",
+        "CPCB_DEL_025",
+        "CPCB_DEL_030",
+        "CPCB_DEL_031",
+        "CPCB_DEL_036",
+        "CPCB_DEL_038"
+      ],
+      "test_samples": 2559,
+      "accuracy": 0.6584603360687769,
+      "balanced_accuracy": 0.6254030254564166,
+      "macro_f1": 0.6094200474935647,
+      "weighted_f1": 0.6649541229465366,
+      "per_class": {
+        "Good": {
+          "precision": 0.26881720430107525,
+          "recall": 0.373134328358209,
+          "f1_score": 0.3125,
+          "support": 67
+        },
+        "Satisfactory": {
+          "precision": 0.615546218487395,
+          "recall": 0.628755364806867,
+          "f1_score": 0.6220806794055201,
+          "support": 466
+        },
+        "Moderate": {
+          "precision": 0.7735849056603774,
+          "recall": 0.6594134342478714,
+          "f1_score": 0.7119509703779366,
+          "support": 1057
+        },
+        "Poor": {
+          "precision": 0.47912524850894633,
+          "recall": 0.6620879120879121,
+          "f1_score": 0.5559400230680508,
+          "support": 364
+        },
+        "Very Poor": {
+          "precision": 0.7150259067357513,
+          "recall": 0.696969696969697,
+          "f1_score": 0.7058823529411765,
+          "support": 396
+        },
+        "Severe": {
+          "precision": 0.765,
+          "recall": 0.7320574162679426,
+          "f1_score": 0.7481662591687042,
+          "support": 209
+        }
+      },
+      "model_path": "D:\\DBMS PROJECT air pollution\\UrbanAirQualityPatternClassifier\\outputs\\models\\artifacts\\rf_fold_4.joblib",
+      "elapsed_seconds": 1.33
+    }
+  },
+  "full_model_artifact": "D:\\DBMS PROJECT air pollution\\UrbanAirQualityPatternClassifier\\outputs\\models\\artifacts\\rf_full_model.joblib",
+  "feature_importance": {
+    "cos_doy": 0.05935723060490105,
+    "merra2_qv2m_overpass": 0.05425646287955077,
+    "merra2_rh_overpass": 0.05134238762344051,
+    "merra2_ps_overpass": 0.0502966077733766,
+    "merra2_t2m_daily_mean": 0.044881309138999154,
+    "merra2_u10m_overpass": 0.043355174901698976,
+    "merra2_t2m_overpass": 0.04058585708302797,
+    "merra2_ventilation_index": 0.03779280607006914,
+    "merra2_pblh_overpass": 0.03593619167612307,
+    "merra2_pblh_daily_mean": 0.0351431561295703,
+    "merra2_wind_dir_sin": 0.034284176468530644,
+    "merra2_wind_direction_from_deg": 0.03426641351233349,
+    "merra2_wind_speed_daily_mean": 0.0326320856430061,
+    "cos_month": 0.031262030747286736,
+    "merra2_v10m_overpass": 0.030232422464330493,
+    "merra2_wind_speed_overpass": 0.02998560106799573,
+    "merra2_wind_dir_cos": 0.029661926252299617,
+    "modis_mean_aod_047": 0.029116905071400512,
+    "sin_doy": 0.029054266302423918,
+    "modis_mean_aod_055": 0.02731895877514712,
+    "dist_to_delhi_centroid_km": 0.026425885494861894,
+    "modis_angstrom_exponent_470_550": 0.025106597804925482,
+    "centroid_lon": 0.02205930563833085,
+    "centroid_lat": 0.020965926401848398,
+    "sinu_y_m": 0.020564708390545795,
+    "s5p_area_weighted_no2_mol_m2": 0.02016923947080121,
+    "sinu_x_m": 0.020134842137279483,
+    "season_Monsoon": 0.010185379185634679,
+    "sin_dow": 0.010003114485273532,
+    "sin_month": 0.008956925024315493,
+    "modis_valid_coverage_fraction": 0.008556770075127259,
+    "cos_dow": 0.007122943906464931,
+    "modis_valid_passes_count": 0.006543062554748656,
+    "season_Winter": 0.005487502460865501,
+    "s5p_contributing_footprints_count": 0.005312392309128983,
+    "is_observed_modis": 0.004755436478905821,
+    "modis_missing_cloud_screened": 0.003324522341520427,
+    "s5p_valid_coverage_fraction": 0.0029949062477536985,
+    "is_weekend": 0.002804153124810164,
+    "season_Pre_Monsoon": 0.002148608965580834,
+    "nct_overlap_fraction": 0.00180298423526528,
+    "s5p_missing_cloud_screened": 0.0015524457678871043,
+    "is_observed_s5p": 0.001535732383748854,
+    "s5p_mean_qa": 0.0004632621888480832,
+    "s5p_missing_orbital_gap": 0.00026138274001556846,
+    "modis_missing_no_swath": 0.0
+  }
+}

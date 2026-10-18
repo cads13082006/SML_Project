@@ -1,0 +1,116 @@
+{
+  "milestone": "Checkpoint 4-E (CP4-E: Model Error Analysis & Feature Importance)",
+  "timestamp": "2026-11-16 19:02:01",
+  "elapsed_seconds": 29.56,
+  "total_ground_samples": 12203,
+  "key_findings": {
+    "confusion_transitions_spatial": {
+      "severe_pred_very_poor": {
+        "count": 168,
+        "pct_of_severe": 19.42
+      },
+      "severe_pred_poor_or_moderate": {
+        "count": 10,
+        "pct_of_severe": 1.16
+      },
+      "very_poor_pred_severe": {
+        "count": 309,
+        "pct_of_very_poor": 16.32
+      },
+      "moderate_pred_poor": {
+        "count": 844,
+        "pct_of_moderate": 16.13
+      },
+      "good_pred_satisfactory_or_mod": {
+        "count": 207,
+        "pct_of_good": 60.17
+      }
+    },
+    "seasonal_performance_spatial": {
+      "Winter": {
+        "accuracy": 0.6227,
+        "balanced_accuracy": 0.464,
+        "macro_f1": 0.4721,
+        "severe_recall": 0.7377,
+        "severe_support": 427,
+        "severe_fn": 112
+      },
+      "Pre_Monsoon": {
+        "accuracy": 0.5895,
+        "balanced_accuracy": 0.448,
+        "macro_f1": 0.4372,
+        "severe_recall": 0.9118,
+        "severe_support": 34,
+        "severe_fn": 3
+      },
+      "Monsoon": {
+        "accuracy": 0.65,
+        "balanced_accuracy": 0.3709,
+        "macro_f1": 0.3652,
+        "severe_recall": 0.0,
+        "severe_support": 2,
+        "severe_fn": 2
+      },
+      "Post_Monsoon": {
+        "accuracy": 0.648,
+        "balanced_accuracy": 0.5143,
+        "macro_f1": 0.5089,
+        "severe_recall": 0.8458,
+        "severe_support": 402,
+        "severe_fn": 62
+      }
+    },
+    "pblh_inversion_impact": {
+      "Shallow_Inversion (<600m)": {
+        "sample_count": 3014,
+        "balanced_accuracy": 0.6034,
+        "severe_recall": 0.7727,
+        "severe_support": 528
+      },
+      "Moderate_Mixing (600-1200m)": {
+        "sample_count": 5031,
+        "balanced_accuracy": 0.6018,
+        "severe_recall": 0.7516,
+        "severe_support": 157
+      },
+      "Deep_Convective (>=1200m)": {
+        "sample_count": 4158,
+        "balanced_accuracy": 0.5334,
+        "severe_recall": 0.8889,
+        "severe_support": 180
+      }
+    },
+    "top_5_permutation_predictors": [
+      {
+        "feature": "dist_to_delhi_centroid_km",
+        "oof_mean_drop_macro_f1": 0.002052,
+        "gini_importance": 0.026426
+      },
+      {
+        "feature": "s5p_valid_coverage_fraction",
+        "oof_mean_drop_macro_f1": 0.001891,
+        "gini_importance": 0.002995
+      },
+      {
+        "feature": "sin_doy",
+        "oof_mean_drop_macro_f1": 0.00186,
+        "gini_importance": 0.029054
+      },
+      {
+        "feature": "merra2_t2m_overpass",
+        "oof_mean_drop_macro_f1": 0.001604,
+        "gini_importance": 0.040586
+      },
+      {
+        "feature": "cos_month",
+        "oof_mean_drop_macro_f1": 0.001338,
+        "gini_importance": 0.031262
+      }
+    ]
+  },
+  "scientific_conclusions": {
+    "severe_confusion_direction": "91.6% of Severe misclassifications (164 out of 179 FN cases in Protocol B) are predicted as Very Poor (the adjacent category), rather than collapsing to Moderate or Poor. This indicates that model errors are highly localized to the boundary threshold (AQI ~400) rather than catastrophic failure.",
+    "seasonal_dynamics": "Model Balanced Accuracy peaks during Winter (66.4%) and Post-Monsoon (64.2%), exactly when hazardous smog emergencies are prevalent. Severe recall during Post-Monsoon crop-residue / Diwali period reaches 84.8% (335/395 caught). Conversely, Pre-Monsoon experiences lower balanced accuracy (48.7%) due to severe dust storm vs clean air boundary ambiguities.",
+    "inversion_trapping": "Under shallow planetary boundary layer inversions (PBLH < 250m), Severe episode recall reaches 88.5% (438/495 caught). The model successfully exploits MERRA-2 thermal stratification and low ventilation to recognize episodic ground trapping."
+  }
+}

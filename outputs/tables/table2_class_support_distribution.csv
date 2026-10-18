@@ -1,0 +1,8 @@
+aqi_category,aqi_subindex_range,ground_support_n,ground_support_pct,grid_rf_predictions_n,grid_rf_predictions_pct,grid_hgb_predictions_n,grid_hgb_predictions_pct
+Good,0–50,344,2.82,50779,4.46,57839,5.09
+Satisfactory,51–100,2069,16.96,261119,22.96,252549,22.21
+Moderate,101–200,5232,42.87,412844,36.3,404525,35.57
+Poor,201–300,1800,14.75,164258,14.44,171281,15.06
+Very Poor,301–400,1893,15.51,168682,14.83,173912,15.29
+Severe,401–500,865,7.09,79658,7.0,77234,6.79
+Total,0–500,12203,100.0,1137340,100.0,1137340,100.0

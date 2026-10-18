@@ -1,0 +1,200 @@
+{
+  "milestone": "Checkpoint 4-A (CP4-A: ML Readiness & Protocol Audit)",
+  "timestamp": "2026-11-16T17:09:00",
+  "git_head": "0e66e00dfcd616424531b7d54e8dfb914dfc60eb",
+  "elapsed_seconds": 1.15,
+  "all_checks_passed": true,
+  "passed_checks_count": 10,
+  "total_checks_count": 10,
+  "checks": {
+    "check_01_git_baseline": {
+      "head": "0e66e00dfcd616424531b7d54e8dfb914dfc60eb",
+      "expected_baseline": "0e66e00dfcd616424531b7d54e8dfb914dfc60eb",
+      "head_matches_baseline": true,
+      "tracked_tree_clean": true,
+      "status": "PASS"
+    },
+    "check_02_sha256_hashes": {
+      "files_checked": 11,
+      "all_match": true,
+      "details": {
+        "data/processed/train_ready/delhi_staml_training_dataset.parquet": {
+          "match": true,
+          "hash": "fef9acdaea2f"
+        },
+        "data/processed/train_ready/delhi_staml_full_grid_inference_2023.parquet": {
+          "match": true,
+          "hash": "651c08c849d6"
+        },
+        "data/processed/train_ready/feature_metadata.json": {
+          "match": true,
+          "hash": "22ab97277f78"
+        },
+        "data/processed/train_ready/schema_manifest.json": {
+          "match": true,
+          "hash": "76d4439c20c9"
+        },
+        "data/processed/train_ready/fold_imputation_scalers.json": {
+          "match": true,
+          "hash": "8b0ac6f904ca"
+        },
+        "data/processed/evaluation/spatial_cv_splits.parquet": {
+          "match": true,
+          "hash": "bbb22c6dd587"
+        },
+        "data/processed/evaluation/station_grouped_splits.parquet": {
+          "match": true,
+          "hash": "792ae273da93"
+        },
+        "data/processed/evaluation/spatial_block_splits.parquet": {
+          "match": true,
+          "hash": "66ec468648e5"
+        },
+        "data/processed/evaluation/buffered_holdout_splits.parquet": {
+          "match": true,
+          "hash": "b74da7fff19d"
+        },
+        "data/processed/evaluation/temporal_holdout_splits.parquet": {
+          "match": true,
+          "hash": "b6419b0afe0a"
+        },
+        "data/processed/master_panel/master_analytical_panel_2023.parquet": {
+          "match": true,
+          "hash": "835aae3fe922"
+        }
+      },
+      "status": "PASS"
+    },
+    "check_03_cardinality": {
+      "train_rows": 12203,
+      "inf_rows": 1137340,
+      "train_stations": 38,
+      "inf_cells": 3116,
+      "train_dates": 365,
+      "inf_dates": 365,
+      "train_key_duplicates": 0,
+      "inf_key_duplicates": 0,
+      "status": "PASS"
+    },
+    "check_04_target_integrity": {
+      "target_nulls": 0,
+      "class_counts": {
+        "Moderate": 5232,
+        "Satisfactory": 2069,
+        "Very Poor": 1893,
+        "Poor": 1800,
+        "Severe": 865,
+        "Good": 344
+      },
+      "breakpoint_checks": {
+        "Good": {
+          "count": 344,
+          "min": 5.0,
+          "max": 50.0,
+          "valid": true
+        },
+        "Satisfactory": {
+          "count": 2069,
+          "min": 50.33333206176758,
+          "max": 100.0,
+          "valid": true
+        },
+        "Moderate": {
+          "count": 5232,
+          "min": 100.33333587646484,
+          "max": 200.0,
+          "valid": true
+        },
+        "Poor": {
+          "count": 1800,
+          "min": 200.3333282470703,
+          "max": 300.0,
+          "valid": true
+        },
+        "Very Poor": {
+          "count": 1893,
+          "min": 300.3333435058594,
+          "max": 400.0,
+          "valid": true
+        },
+        "Severe": {
+          "count": 865,
+          "min": 400.3333435058594,
+          "max": 500.0,
+          "valid": true
+        }
+      },
+      "status": "PASS"
+    },
+    "check_05_feature_isolation_and_parity": {
+      "feature_count": 46,
+      "target_isolated": true,
+      "leaked_columns": [],
+      "train_has_all": true,
+      "inf_has_all": true,
+      "order_identical": true,
+      "dtypes_match": true,
+      "status": "PASS"
+    },
+    "check_06_station_folds_and_collocation": {
+      "stations_strictly_one_fold": true,
+      "pusa_folds": [
+        4
+      ],
+      "lodhi_folds": [
+        2
+      ],
+      "total_folds": 5,
+      "status": "PASS"
+    },
+    "check_07_physical_missingness": {
+      "features_with_nulls_count": 8,
+      "features_with_nulls": {
+        "merra2_wind_direction_from_deg": 0.09,
+        "merra2_wind_dir_sin": 0.09,
+        "merra2_wind_dir_cos": 0.09,
+        "modis_mean_aod_047": 41.38,
+        "modis_mean_aod_055": 41.38,
+        "modis_angstrom_exponent_470_550": 41.38,
+        "s5p_area_weighted_no2_mol_m2": 26.81,
+        "s5p_mean_qa": 26.81
+      },
+      "unexpected_null_features": [],
+      "status": "PASS"
+    },
+    "check_08_pipeline_factory": {
+      "rf_pipeline_instantiated": true,
+      "hgb_pipeline_instantiated": true,
+      "rf_test_passed": true,
+      "hgb_test_passed": true,
+      "status": "PASS"
+    },
+    "check_09_model_configuration": {
+      "config_exists": true,
+      "random_seed": 42,
+      "status": "PASS"
+    },
+    "check_10_evaluation_splits_reusability": {
+      "all_evaluation_files_present": true,
+      "details": {
+        "baseline_predictions.parquet": {
+          "exists": true,
+          "rows": 36609
+        },
+        "station_grouped_splits.parquet": {
+          "exists": true,
+          "rows": 12203
+        },
+        "spatial_block_splits.parquet": {
+          "exists": true,
+          "rows": 12203
+        },
+        "buffered_holdout_splits.parquet": {
+          "exists": true,
+          "rows": 122030
+        }
+      },
+      "status": "PASS"
+    }
+  }
+}

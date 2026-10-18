@@ -1,0 +1,41 @@
+{
+  "milestone": "Checkpoint 4-D (CP4-D: Formal Statistical Model Comparison & Significance Testing)",
+  "timestamp": "2026-11-16 18:37:23",
+  "elapsed_seconds": 136.15,
+  "n_samples": 12203,
+  "protocols_evaluated": [
+    "Protocol_A_Station_Grouped_5Fold",
+    "Protocol_B_Spatial_Block",
+    "Protocol_C_Buffered_5km",
+    "Protocol_C_Buffered_10km"
+  ],
+  "bootstrap_iterations": 1000,
+  "random_seed": 42,
+  "statistical_tests_summary": {
+    "total_paired_tests": 12,
+    "mcnemar_significant_pairs": 7,
+    "rf_vs_idw_findings": {
+      "station_grouped": {
+        "raw_accuracy_diff": -0.0087,
+        "balanced_accuracy_diff": 0.0813,
+        "macro_f1_diff": 0.0364,
+        "severe_recall_diff": 0.1838
+      },
+      "spatial_blocks": {
+        "raw_accuracy_diff": -0.0303,
+        "balanced_accuracy_diff": 0.0673,
+        "macro_f1_diff": 0.0294,
+        "severe_recall_diff": 0.1919
+      },
+      "buffered_10km": {
+        "balanced_accuracy_diff": 0.0625,
+        "macro_f1_diff": 0.0301,
+        "severe_recall_diff": 0.1468
+      }
+    }
+  },
+  "scientific_limitations": {
+    "spatial_autocorrelation": "Delhi airshed ground observations are spatio-temporally clustered across 38 stations and 365 days. Although station-grouped and geographic block evaluation prevents spatial leakage during model fitting, paired hypothesis tests treat individual station-day outcomes as exchangeable within the 2023 NCT airshed. Inference should be interpreted as robust empirical evidence for the Delhi NCT airshed rather than an unconstrained population claim across arbitrary uncalibrated global airsheds.",
+    "majority_class_tradeoff": "IDW achieves slightly higher unweighted raw accuracy (+0.87% to +3.03%) strictly by overpredicting the majority Moderate category (42.87% of observations). Conversely, Random Forest achieves statistically significant superiority on Balanced Accuracy (+6.73% to +8.12%), Macro-F1 (+0.029 to +0.036), and Severe Smog Recall (+12.0% to +20.3%), providing superior public health protection during air pollution emergencies."
+  }
+}

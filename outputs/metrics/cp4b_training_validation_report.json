@@ -1,0 +1,198 @@
+{
+  "milestone": "Checkpoint 4-B (CP4-B: Model Training & Artifact Audit)",
+  "timestamp": "2026-11-16T18:05:28",
+  "elapsed_seconds": 0.47,
+  "all_checks_passed": true,
+  "passed_checks_count": 8,
+  "total_checks_count": 8,
+  "checks": {
+    "check_01_artifacts_exist": {
+      "total_files_checked": 17,
+      "all_files_present_and_sized": true,
+      "details": {
+        "rf_full_model.joblib": {
+          "exists": true,
+          "size_bytes": 70136802,
+          "meets_min_size": true
+        },
+        "hgb_full_model.joblib": {
+          "exists": true,
+          "size_bytes": 1310513,
+          "meets_min_size": true
+        },
+        "rf_oof_predictions.parquet": {
+          "exists": true,
+          "size_bytes": 572506,
+          "meets_min_size": true
+        },
+        "hgb_oof_predictions.parquet": {
+          "exists": true,
+          "size_bytes": 754635,
+          "meets_min_size": true
+        },
+        "rf_feature_importance.csv": {
+          "exists": true,
+          "size_bytes": 1908,
+          "meets_min_size": true
+        },
+        "rf_station_grouped_metrics.json": {
+          "exists": true,
+          "size_bytes": 13488,
+          "meets_min_size": true
+        },
+        "hgb_station_grouped_metrics.json": {
+          "exists": true,
+          "size_bytes": 11280,
+          "meets_min_size": true
+        },
+        "rf_fold_0.joblib": {
+          "exists": true,
+          "size_bytes": 57224194,
+          "meets_min_size": true
+        },
+        "hgb_fold_0.joblib": {
+          "exists": true,
+          "size_bytes": 3305385,
+          "meets_min_size": true
+        },
+        "rf_fold_1.joblib": {
+          "exists": true,
+          "size_bytes": 58251554,
+          "meets_min_size": true
+        },
+        "hgb_fold_1.joblib": {
+          "exists": true,
+          "size_bytes": 3305369,
+          "meets_min_size": true
+        },
+        "rf_fold_2.joblib": {
+          "exists": true,
+          "size_bytes": 55381186,
+          "meets_min_size": true
+        },
+        "hgb_fold_2.joblib": {
+          "exists": true,
+          "size_bytes": 3305369,
+          "meets_min_size": true
+        },
+        "rf_fold_3.joblib": {
+          "exists": true,
+          "size_bytes": 57260978,
+          "meets_min_size": true
+        },
+        "hgb_fold_3.joblib": {
+          "exists": true,
+          "size_bytes": 3305433,
+          "meets_min_size": true
+        },
+        "rf_fold_4.joblib": {
+          "exists": true,
+          "size_bytes": 55970290,
+          "meets_min_size": true
+        },
+        "hgb_fold_4.joblib": {
+          "exists": true,
+          "size_bytes": 3305385,
+          "meets_min_size": true
+        }
+      },
+      "status": "PASS"
+    },
+    "check_02_models_fitted": {
+      "load_and_inspect_ok": true,
+      "models": {
+        "rf": {
+          "is_fitted": true,
+          "classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "n_features_in": 46,
+          "n_estimators": 200
+        },
+        "hgb": {
+          "is_fitted": true,
+          "classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "n_features_in": 46,
+          "n_trees_per_iteration": 6
+        }
+      },
+      "status": "PASS"
+    },
+    "check_03_oof_predictions": {
+      "rf_rows": 12203,
+      "hgb_rows": 12203,
+      "expected_rows": 12203,
+      "rf_null_predictions": 0,
+      "hgb_null_predictions": 0,
+      "rf_probabilities_sum_to_1": true,
+      "hgb_probabilities_sum_to_1": true,
+      "status": "PASS"
+    },
+    "check_04_metrics_reproduction": {
+      "rf_reproduced_accuracy": 0.6547,
+      "rf_reproduced_balanced_acc": 0.6291,
+      "rf_reproduced_macro_f1": 0.6066,
+      "hgb_reproduced_accuracy": 0.6533,
+      "hgb_reproduced_balanced_acc": 0.608,
+      "hgb_reproduced_macro_f1": 0.6003,
+      "matches_json_reports": true,
+      "status": "PASS"
+    },
+    "check_05_confusion_matrix_support": {
+      "confusion_matrix_row_sums": [
+        344,
+        2069,
+        5232,
+        1800,
+        1893,
+        865
+      ],
+      "expected_class_support": [
+        344,
+        2069,
+        5232,
+        1800,
+        1893,
+        865
+      ],
+      "support_exact_match": true,
+      "status": "PASS"
+    },
+    "check_06_smog_sensitivity": {
+      "rf_severe_recall": 0.785,
+      "rf_very_poor_recall": 0.6894,
+      "hgb_severe_recall": 0.7121,
+      "hgb_very_poor_recall": 0.7021,
+      "meets_minimum_sensitivity": true,
+      "status": "PASS"
+    },
+    "check_07_feature_importance": {
+      "features_count": 46,
+      "importance_sum": 1.0,
+      "top_3_features": [
+        "cos_doy",
+        "merra2_qv2m_overpass",
+        "merra2_rh_overpass"
+      ],
+      "status": "PASS"
+    },
+    "check_08_frozen_immutability": {
+      "current_hash": "fef9acdaea2fb34071f4c701f5f388784f14d5ffdb46fbd6a5aa7a85c9ba8b81",
+      "expected_hash": "fef9acdaea2fb34071f4c701f5f388784f14d5ffdb46fbd6a5aa7a85c9ba8b81",
+      "is_immutable": true,
+      "status": "PASS"
+    }
+  }
+}

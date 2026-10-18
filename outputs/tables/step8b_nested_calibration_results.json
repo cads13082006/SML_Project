@@ -1,0 +1,4237 @@
+[
+  {
+    "candidate_id": "OptionA_Baseline",
+    "candidate_name": "Original Option A Production Baseline",
+    "is_calibrated": false,
+    "frozen_params_per_fold": [
+      "threshold=0.30",
+      "threshold=0.30",
+      "threshold=0.30",
+      "threshold=0.30",
+      "threshold=0.30"
+    ],
+    "metrics": {
+      "overall_accuracy": 69.0076,
+      "balanced_accuracy": 59.3441,
+      "macro_f1": 0.6017,
+      "weighted_f1": 0.6784,
+      "severe_recall": 83.7,
+      "severe_precision": 64.59,
+      "severe_false_positives": 397,
+      "exact_or_adjacent": 97.34,
+      "per_class": {
+        "Good": {
+          "precision": 57.03,
+          "recall": 21.22,
+          "f1": 0.3093,
+          "support": 344
+        },
+        "Satisfactory": {
+          "precision": 64.39,
+          "recall": 61.62,
+          "f1": 0.6298,
+          "support": 2069
+        },
+        "Moderate": {
+          "precision": 73.08,
+          "recall": 83.83,
+          "f1": 0.7808,
+          "support": 5232
+        },
+        "Poor": {
+          "precision": 58.31,
+          "recall": 40.56,
+          "f1": 0.4784,
+          "support": 1800
+        },
+        "Very Poor": {
+          "precision": 71.69,
+          "recall": 65.13,
+          "f1": 0.6825,
+          "support": 1893
+        },
+        "Severe": {
+          "precision": 64.59,
+          "recall": 83.7,
+          "f1": 0.7291,
+          "support": 865
+        }
+      },
+      "confusion_matrix": [
+        [
+          73,
+          211,
+          51,
+          7,
+          2,
+          0
+        ],
+        [
+          44,
+          1275,
+          726,
+          12,
+          6,
+          6
+        ],
+        [
+          10,
+          470,
+          4386,
+          301,
+          55,
+          10
+        ],
+        [
+          1,
+          21,
+          729,
+          730,
+          294,
+          25
+        ],
+        [
+          0,
+          2,
+          106,
+          196,
+          1233,
+          356
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          130,
+          724
+        ]
+      ]
+    },
+    "fold_metrics": [
+      {
+        "overall_accuracy": 70.3468,
+        "balanced_accuracy": 62.1802,
+        "macro_f1": 0.6245,
+        "weighted_f1": 0.6914,
+        "severe_recall": 89.17,
+        "severe_precision": 61.4,
+        "severe_false_positives": 88,
+        "exact_or_adjacent": 97.81,
+        "per_class": {
+          "Good": {
+            "precision": 66.67,
+            "recall": 26.32,
+            "f1": 0.3774,
+            "support": 76
+          },
+          "Satisfactory": {
+            "precision": 66.75,
+            "recall": 61.69,
+            "f1": 0.6412,
+            "support": 449
+          },
+          "Moderate": {
+            "precision": 74.02,
+            "recall": 84.76,
+            "f1": 0.7902,
+            "support": 1089
+          },
+          "Poor": {
+            "precision": 65.84,
+            "recall": 41.34,
+            "f1": 0.5079,
+            "support": 387
+          },
+          "Very Poor": {
+            "precision": 70.81,
+            "recall": 69.8,
+            "f1": 0.703,
+            "support": 351
+          },
+          "Severe": {
+            "precision": 61.4,
+            "recall": 89.17,
+            "f1": 0.7273,
+            "support": 157
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            48,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            277,
+            161,
+            2,
+            0,
+            2
+          ],
+          [
+            3,
+            87,
+            923,
+            57,
+            15,
+            4
+          ],
+          [
+            0,
+            3,
+            146,
+            160,
+            69,
+            9
+          ],
+          [
+            0,
+            0,
+            9,
+            24,
+            245,
+            73
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            17,
+            140
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 71.0649,
+        "balanced_accuracy": 62.3444,
+        "macro_f1": 0.6276,
+        "weighted_f1": 0.7019,
+        "severe_recall": 90.59,
+        "severe_precision": 66.09,
+        "severe_false_positives": 79,
+        "exact_or_adjacent": 97.5,
+        "per_class": {
+          "Good": {
+            "precision": 48.28,
+            "recall": 26.92,
+            "f1": 0.3457,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 58.93,
+            "recall": 60.88,
+            "f1": 0.5989,
+            "support": 363
+          },
+          "Moderate": {
+            "precision": 74.83,
+            "recall": 84.52,
+            "f1": 0.7938,
+            "support": 1027
+          },
+          "Poor": {
+            "precision": 68.53,
+            "recall": 44.92,
+            "f1": 0.5427,
+            "support": 354
+          },
+          "Very Poor": {
+            "precision": 78.96,
+            "recall": 66.24,
+            "f1": 0.7204,
+            "support": 391
+          },
+          "Severe": {
+            "precision": 66.09,
+            "recall": 90.59,
+            "f1": 0.7643,
+            "support": 170
+          }
+        },
+        "confusion_matrix": [
+          [
+            14,
+            29,
+            5,
+            3,
+            1,
+            0
+          ],
+          [
+            11,
+            221,
+            130,
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            113,
+            868,
+            37,
+            6,
+            0
+          ],
+          [
+            1,
+            10,
+            133,
+            159,
+            48,
+            3
+          ],
+          [
+            0,
+            1,
+            23,
+            32,
+            259,
+            76
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            14,
+            154
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 66.4484,
+        "balanced_accuracy": 56.5646,
+        "macro_f1": 0.5628,
+        "weighted_f1": 0.6494,
+        "severe_recall": 80.36,
+        "severe_precision": 59.73,
+        "severe_false_positives": 91,
+        "exact_or_adjacent": 95.74,
+        "per_class": {
+          "Good": {
+            "precision": 58.33,
+            "recall": 14.43,
+            "f1": 0.2314,
+            "support": 97
+          },
+          "Satisfactory": {
+            "precision": 63.2,
+            "recall": 67.44,
+            "f1": 0.6525,
+            "support": 387
+          },
+          "Moderate": {
+            "precision": 73.71,
+            "recall": 82.34,
+            "f1": 0.7779,
+            "support": 1042
+          },
+          "Poor": {
+            "precision": 50.56,
+            "recall": 36.19,
+            "f1": 0.4219,
+            "support": 373
+          },
+          "Very Poor": {
+            "precision": 63.14,
+            "recall": 58.62,
+            "f1": 0.608,
+            "support": 377
+          },
+          "Severe": {
+            "precision": 59.73,
+            "recall": 80.36,
+            "f1": 0.6853,
+            "support": 168
+          }
+        },
+        "confusion_matrix": [
+          [
+            14,
+            52,
+            27,
+            3,
+            1,
+            0
+          ],
+          [
+            8,
+            261,
+            104,
+            6,
+            5,
+            3
+          ],
+          [
+            2,
+            96,
+            858,
+            73,
+            12,
+            1
+          ],
+          [
+            0,
+            4,
+            145,
+            135,
+            81,
+            8
+          ],
+          [
+            0,
+            0,
+            29,
+            48,
+            221,
+            79
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            30,
+            135
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 67.5664,
+        "balanced_accuracy": 58.6145,
+        "macro_f1": 0.5973,
+        "weighted_f1": 0.6653,
+        "severe_recall": 79.5,
+        "severe_precision": 63.05,
+        "severe_false_positives": 75,
+        "exact_or_adjacent": 97.34,
+        "per_class": {
+          "Good": {
+            "precision": 61.54,
+            "recall": 30.77,
+            "f1": 0.4103,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 64.65,
+            "recall": 63.37,
+            "f1": 0.64,
+            "support": 404
+          },
+          "Moderate": {
+            "precision": 72.16,
+            "recall": 81.81,
+            "f1": 0.7668,
+            "support": 1017
+          },
+          "Poor": {
+            "precision": 48.0,
+            "recall": 33.54,
+            "f1": 0.3949,
+            "support": 322
+          },
+          "Very Poor": {
+            "precision": 71.6,
+            "recall": 62.7,
+            "f1": 0.6685,
+            "support": 378
+          },
+          "Severe": {
+            "precision": 63.05,
+            "recall": 79.5,
+            "f1": 0.7033,
+            "support": 161
+          }
+        },
+        "confusion_matrix": [
+          [
+            16,
+            32,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            10,
+            256,
+            135,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            106,
+            832,
+            64,
+            12,
+            3
+          ],
+          [
+            0,
+            2,
+            153,
+            108,
+            54,
+            5
+          ],
+          [
+            0,
+            0,
+            28,
+            47,
+            237,
+            66
+          ],
+          [
+            0,
+            0,
+            2,
+            3,
+            28,
+            128
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 69.5584,
+        "balanced_accuracy": 58.2232,
+        "macro_f1": 0.5979,
+        "weighted_f1": 0.6833,
+        "severe_recall": 79.9,
+        "severe_precision": 72.29,
+        "severe_false_positives": 64,
+        "exact_or_adjacent": 98.24,
+        "per_class": {
+          "Good": {
+            "precision": 47.37,
+            "recall": 13.43,
+            "f1": 0.2093,
+            "support": 67
+          },
+          "Satisfactory": {
+            "precision": 68.24,
+            "recall": 55.79,
+            "f1": 0.6139,
+            "support": 466
+          },
+          "Moderate": {
+            "precision": 70.81,
+            "recall": 85.62,
+            "f1": 0.7752,
+            "support": 1057
+          },
+          "Poor": {
+            "precision": 58.95,
+            "recall": 46.15,
+            "f1": 0.5177,
+            "support": 364
+          },
+          "Very Poor": {
+            "precision": 74.25,
+            "recall": 68.43,
+            "f1": 0.7122,
+            "support": 396
+          },
+          "Severe": {
+            "precision": 72.29,
+            "recall": 79.9,
+            "f1": 0.7591,
+            "support": 209
+          }
+        },
+        "confusion_matrix": [
+          [
+            9,
+            50,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            260,
+            196,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            68,
+            905,
+            70,
+            10,
+            2
+          ],
+          [
+            0,
+            2,
+            152,
+            168,
+            42,
+            0
+          ],
+          [
+            0,
+            1,
+            17,
+            45,
+            271,
+            62
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            41,
+            167
+          ]
+        ]
+      }
+    ],
+    "changed_predictions_vs_base": 0,
+    "corrected_errors": 0,
+    "introduced_errors": 0
+  },
+  {
+    "candidate_id": "Cand_1_SatMod_Boundary",
+    "candidate_name": "Sat/Mod Decision Boundary Calibration",
+    "is_calibrated": true,
+    "frozen_params_per_fold": [
+      "0.53",
+      "0.55",
+      "0.54",
+      "0.5",
+      "0.55"
+    ],
+    "metrics": {
+      "overall_accuracy": 68.983,
+      "balanced_accuracy": 59.6268,
+      "macro_f1": 0.6028,
+      "weighted_f1": 0.679,
+      "severe_recall": 83.7,
+      "severe_precision": 64.59,
+      "severe_false_positives": 397,
+      "exact_or_adjacent": 97.34,
+      "per_class": {
+        "Good": {
+          "precision": 57.03,
+          "recall": 21.22,
+          "f1": 0.3093,
+          "support": 344
+        },
+        "Satisfactory": {
+          "precision": 63.21,
+          "recall": 64.52,
+          "f1": 0.6386,
+          "support": 2069
+        },
+        "Moderate": {
+          "precision": 73.65,
+          "recall": 82.63,
+          "f1": 0.7788,
+          "support": 5232
+        },
+        "Poor": {
+          "precision": 58.31,
+          "recall": 40.56,
+          "f1": 0.4784,
+          "support": 1800
+        },
+        "Very Poor": {
+          "precision": 71.69,
+          "recall": 65.13,
+          "f1": 0.6825,
+          "support": 1893
+        },
+        "Severe": {
+          "precision": 64.59,
+          "recall": 83.7,
+          "f1": 0.7291,
+          "support": 865
+        }
+      },
+      "confusion_matrix": [
+        [
+          73,
+          215,
+          47,
+          7,
+          2,
+          0
+        ],
+        [
+          44,
+          1335,
+          666,
+          12,
+          6,
+          6
+        ],
+        [
+          10,
+          533,
+          4323,
+          301,
+          55,
+          10
+        ],
+        [
+          1,
+          25,
+          725,
+          730,
+          294,
+          25
+        ],
+        [
+          0,
+          3,
+          105,
+          196,
+          1233,
+          356
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          130,
+          724
+        ]
+      ]
+    },
+    "fold_metrics": [
+      {
+        "overall_accuracy": 70.546,
+        "balanced_accuracy": 62.5622,
+        "macro_f1": 0.6268,
+        "weighted_f1": 0.6941,
+        "severe_recall": 89.17,
+        "severe_precision": 61.4,
+        "severe_false_positives": 88,
+        "exact_or_adjacent": 97.93,
+        "per_class": {
+          "Good": {
+            "precision": 66.67,
+            "recall": 26.32,
+            "f1": 0.3774,
+            "support": 76
+          },
+          "Satisfactory": {
+            "precision": 65.99,
+            "recall": 64.81,
+            "f1": 0.6539,
+            "support": 449
+          },
+          "Moderate": {
+            "precision": 74.86,
+            "recall": 83.93,
+            "f1": 0.7913,
+            "support": 1089
+          },
+          "Poor": {
+            "precision": 65.84,
+            "recall": 41.34,
+            "f1": 0.5079,
+            "support": 387
+          },
+          "Very Poor": {
+            "precision": 70.81,
+            "recall": 69.8,
+            "f1": 0.703,
+            "support": 351
+          },
+          "Severe": {
+            "precision": 61.4,
+            "recall": 89.17,
+            "f1": 0.7273,
+            "support": 157
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            51,
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            291,
+            147,
+            2,
+            0,
+            2
+          ],
+          [
+            3,
+            96,
+            914,
+            57,
+            15,
+            4
+          ],
+          [
+            0,
+            3,
+            146,
+            160,
+            69,
+            9
+          ],
+          [
+            0,
+            0,
+            9,
+            24,
+            245,
+            73
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            17,
+            140
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 70.7679,
+        "balanced_accuracy": 62.498,
+        "macro_f1": 0.6271,
+        "weighted_f1": 0.7001,
+        "severe_recall": 90.59,
+        "severe_precision": 66.09,
+        "severe_false_positives": 79,
+        "exact_or_adjacent": 97.41,
+        "per_class": {
+          "Good": {
+            "precision": 48.28,
+            "recall": 26.92,
+            "f1": 0.3457,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 57.07,
+            "recall": 63.36,
+            "f1": 0.6005,
+            "support": 363
+          },
+          "Moderate": {
+            "precision": 75.27,
+            "recall": 82.96,
+            "f1": 0.7893,
+            "support": 1027
+          },
+          "Poor": {
+            "precision": 68.53,
+            "recall": 44.92,
+            "f1": 0.5427,
+            "support": 354
+          },
+          "Very Poor": {
+            "precision": 78.96,
+            "recall": 66.24,
+            "f1": 0.7204,
+            "support": 391
+          },
+          "Severe": {
+            "precision": 66.09,
+            "recall": 90.59,
+            "f1": 0.7643,
+            "support": 170
+          }
+        },
+        "confusion_matrix": [
+          [
+            14,
+            29,
+            5,
+            3,
+            1,
+            0
+          ],
+          [
+            11,
+            230,
+            121,
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            129,
+            852,
+            37,
+            6,
+            0
+          ],
+          [
+            1,
+            12,
+            131,
+            159,
+            48,
+            3
+          ],
+          [
+            0,
+            2,
+            22,
+            32,
+            259,
+            76
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            14,
+            154
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 65.9574,
+        "balanced_accuracy": 56.6163,
+        "macro_f1": 0.561,
+        "weighted_f1": 0.6455,
+        "severe_recall": 80.36,
+        "severe_precision": 59.73,
+        "severe_false_positives": 91,
+        "exact_or_adjacent": 95.79,
+        "per_class": {
+          "Good": {
+            "precision": 58.33,
+            "recall": 14.43,
+            "f1": 0.2314,
+            "support": 97
+          },
+          "Satisfactory": {
+            "precision": 60.81,
+            "recall": 69.77,
+            "f1": 0.6498,
+            "support": 387
+          },
+          "Moderate": {
+            "precision": 73.87,
+            "recall": 80.33,
+            "f1": 0.7697,
+            "support": 1042
+          },
+          "Poor": {
+            "precision": 50.56,
+            "recall": 36.19,
+            "f1": 0.4219,
+            "support": 373
+          },
+          "Very Poor": {
+            "precision": 63.14,
+            "recall": 58.62,
+            "f1": 0.608,
+            "support": 377
+          },
+          "Severe": {
+            "precision": 59.73,
+            "recall": 80.36,
+            "f1": 0.6853,
+            "support": 168
+          }
+        },
+        "confusion_matrix": [
+          [
+            14,
+            53,
+            26,
+            3,
+            1,
+            0
+          ],
+          [
+            8,
+            270,
+            95,
+            6,
+            5,
+            3
+          ],
+          [
+            2,
+            117,
+            837,
+            73,
+            12,
+            1
+          ],
+          [
+            0,
+            4,
+            145,
+            135,
+            81,
+            8
+          ],
+          [
+            0,
+            0,
+            29,
+            48,
+            221,
+            79
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            30,
+            135
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 67.5664,
+        "balanced_accuracy": 58.6145,
+        "macro_f1": 0.5973,
+        "weighted_f1": 0.6653,
+        "severe_recall": 79.5,
+        "severe_precision": 63.05,
+        "severe_false_positives": 75,
+        "exact_or_adjacent": 97.34,
+        "per_class": {
+          "Good": {
+            "precision": 61.54,
+            "recall": 30.77,
+            "f1": 0.4103,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 64.65,
+            "recall": 63.37,
+            "f1": 0.64,
+            "support": 404
+          },
+          "Moderate": {
+            "precision": 72.16,
+            "recall": 81.81,
+            "f1": 0.7668,
+            "support": 1017
+          },
+          "Poor": {
+            "precision": 48.0,
+            "recall": 33.54,
+            "f1": 0.3949,
+            "support": 322
+          },
+          "Very Poor": {
+            "precision": 71.6,
+            "recall": 62.7,
+            "f1": 0.6685,
+            "support": 378
+          },
+          "Severe": {
+            "precision": 63.05,
+            "recall": 79.5,
+            "f1": 0.7033,
+            "support": 161
+          }
+        },
+        "confusion_matrix": [
+          [
+            16,
+            32,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            10,
+            256,
+            135,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            106,
+            832,
+            64,
+            12,
+            3
+          ],
+          [
+            0,
+            2,
+            153,
+            108,
+            54,
+            5
+          ],
+          [
+            0,
+            0,
+            28,
+            47,
+            237,
+            66
+          ],
+          [
+            0,
+            0,
+            2,
+            3,
+            28,
+            128
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 69.9883,
+        "balanced_accuracy": 58.9565,
+        "macro_f1": 0.6031,
+        "weighted_f1": 0.6893,
+        "severe_recall": 79.9,
+        "severe_precision": 72.29,
+        "severe_false_positives": 64,
+        "exact_or_adjacent": 98.16,
+        "per_class": {
+          "Good": {
+            "precision": 47.37,
+            "recall": 13.43,
+            "f1": 0.2093,
+            "support": 67
+          },
+          "Satisfactory": {
+            "precision": 67.29,
+            "recall": 61.8,
+            "f1": 0.6443,
+            "support": 466
+          },
+          "Moderate": {
+            "precision": 72.14,
+            "recall": 84.01,
+            "f1": 0.7762,
+            "support": 1057
+          },
+          "Poor": {
+            "precision": 58.95,
+            "recall": 46.15,
+            "f1": 0.5177,
+            "support": 364
+          },
+          "Very Poor": {
+            "precision": 74.25,
+            "recall": 68.43,
+            "f1": 0.7122,
+            "support": 396
+          },
+          "Severe": {
+            "precision": 72.29,
+            "recall": 79.9,
+            "f1": 0.7591,
+            "support": 209
+          }
+        },
+        "confusion_matrix": [
+          [
+            9,
+            50,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            288,
+            168,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            85,
+            888,
+            70,
+            10,
+            2
+          ],
+          [
+            0,
+            4,
+            150,
+            168,
+            42,
+            0
+          ],
+          [
+            0,
+            1,
+            17,
+            45,
+            271,
+            62
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            41,
+            167
+          ]
+        ]
+      }
+    ],
+    "changed_predictions_vs_base": 132,
+    "corrected_errors": 60,
+    "introduced_errors": 63
+  },
+  {
+    "candidate_id": "Cand_2_ModPoor_Boundary",
+    "candidate_name": "Mod/Poor Decision Boundary Calibration",
+    "is_calibrated": true,
+    "frozen_params_per_fold": [
+      "0.5",
+      "0.5",
+      "0.47",
+      "0.52",
+      "0.47"
+    ],
+    "metrics": {
+      "overall_accuracy": 68.9994,
+      "balanced_accuracy": 59.3774,
+      "macro_f1": 0.6019,
+      "weighted_f1": 0.6786,
+      "severe_recall": 83.7,
+      "severe_precision": 64.59,
+      "severe_false_positives": 397,
+      "exact_or_adjacent": 97.36,
+      "per_class": {
+        "Good": {
+          "precision": 57.03,
+          "recall": 21.22,
+          "f1": 0.3093,
+          "support": 344
+        },
+        "Satisfactory": {
+          "precision": 64.39,
+          "recall": 61.62,
+          "f1": 0.6298,
+          "support": 2069
+        },
+        "Moderate": {
+          "precision": 73.17,
+          "recall": 83.7,
+          "f1": 0.7808,
+          "support": 5232
+        },
+        "Poor": {
+          "precision": 58.0,
+          "recall": 40.89,
+          "f1": 0.4796,
+          "support": 1800
+        },
+        "Very Poor": {
+          "precision": 71.69,
+          "recall": 65.13,
+          "f1": 0.6825,
+          "support": 1893
+        },
+        "Severe": {
+          "precision": 64.59,
+          "recall": 83.7,
+          "f1": 0.7291,
+          "support": 865
+        }
+      },
+      "confusion_matrix": [
+        [
+          73,
+          211,
+          50,
+          8,
+          2,
+          0
+        ],
+        [
+          44,
+          1275,
+          726,
+          12,
+          6,
+          6
+        ],
+        [
+          10,
+          470,
+          4379,
+          308,
+          55,
+          10
+        ],
+        [
+          1,
+          21,
+          723,
+          736,
+          294,
+          25
+        ],
+        [
+          0,
+          2,
+          103,
+          199,
+          1233,
+          356
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          130,
+          724
+        ]
+      ]
+    },
+    "fold_metrics": [
+      {
+        "overall_accuracy": 70.3468,
+        "balanced_accuracy": 62.1802,
+        "macro_f1": 0.6245,
+        "weighted_f1": 0.6914,
+        "severe_recall": 89.17,
+        "severe_precision": 61.4,
+        "severe_false_positives": 88,
+        "exact_or_adjacent": 97.81,
+        "per_class": {
+          "Good": {
+            "precision": 66.67,
+            "recall": 26.32,
+            "f1": 0.3774,
+            "support": 76
+          },
+          "Satisfactory": {
+            "precision": 66.75,
+            "recall": 61.69,
+            "f1": 0.6412,
+            "support": 449
+          },
+          "Moderate": {
+            "precision": 74.02,
+            "recall": 84.76,
+            "f1": 0.7902,
+            "support": 1089
+          },
+          "Poor": {
+            "precision": 65.84,
+            "recall": 41.34,
+            "f1": 0.5079,
+            "support": 387
+          },
+          "Very Poor": {
+            "precision": 70.81,
+            "recall": 69.8,
+            "f1": 0.703,
+            "support": 351
+          },
+          "Severe": {
+            "precision": 61.4,
+            "recall": 89.17,
+            "f1": 0.7273,
+            "support": 157
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            48,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            277,
+            161,
+            2,
+            0,
+            2
+          ],
+          [
+            3,
+            87,
+            923,
+            57,
+            15,
+            4
+          ],
+          [
+            0,
+            3,
+            146,
+            160,
+            69,
+            9
+          ],
+          [
+            0,
+            0,
+            9,
+            24,
+            245,
+            73
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            17,
+            140
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 71.0649,
+        "balanced_accuracy": 62.3444,
+        "macro_f1": 0.6276,
+        "weighted_f1": 0.7019,
+        "severe_recall": 90.59,
+        "severe_precision": 66.09,
+        "severe_false_positives": 79,
+        "exact_or_adjacent": 97.5,
+        "per_class": {
+          "Good": {
+            "precision": 48.28,
+            "recall": 26.92,
+            "f1": 0.3457,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 58.93,
+            "recall": 60.88,
+            "f1": 0.5989,
+            "support": 363
+          },
+          "Moderate": {
+            "precision": 74.83,
+            "recall": 84.52,
+            "f1": 0.7938,
+            "support": 1027
+          },
+          "Poor": {
+            "precision": 68.53,
+            "recall": 44.92,
+            "f1": 0.5427,
+            "support": 354
+          },
+          "Very Poor": {
+            "precision": 78.96,
+            "recall": 66.24,
+            "f1": 0.7204,
+            "support": 391
+          },
+          "Severe": {
+            "precision": 66.09,
+            "recall": 90.59,
+            "f1": 0.7643,
+            "support": 170
+          }
+        },
+        "confusion_matrix": [
+          [
+            14,
+            29,
+            5,
+            3,
+            1,
+            0
+          ],
+          [
+            11,
+            221,
+            130,
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            113,
+            868,
+            37,
+            6,
+            0
+          ],
+          [
+            1,
+            10,
+            133,
+            159,
+            48,
+            3
+          ],
+          [
+            0,
+            1,
+            23,
+            32,
+            259,
+            76
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            14,
+            154
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 66.4075,
+        "balanced_accuracy": 56.7207,
+        "macro_f1": 0.5641,
+        "weighted_f1": 0.6503,
+        "severe_recall": 80.36,
+        "severe_precision": 59.73,
+        "severe_false_positives": 91,
+        "exact_or_adjacent": 95.79,
+        "per_class": {
+          "Good": {
+            "precision": 58.33,
+            "recall": 14.43,
+            "f1": 0.2314,
+            "support": 97
+          },
+          "Satisfactory": {
+            "precision": 63.2,
+            "recall": 67.44,
+            "f1": 0.6525,
+            "support": 387
+          },
+          "Moderate": {
+            "precision": 74.06,
+            "recall": 81.67,
+            "f1": 0.7768,
+            "support": 1042
+          },
+          "Poor": {
+            "precision": 50.0,
+            "recall": 37.8,
+            "f1": 0.4305,
+            "support": 373
+          },
+          "Very Poor": {
+            "precision": 63.14,
+            "recall": 58.62,
+            "f1": 0.608,
+            "support": 377
+          },
+          "Severe": {
+            "precision": 59.73,
+            "recall": 80.36,
+            "f1": 0.6853,
+            "support": 168
+          }
+        },
+        "confusion_matrix": [
+          [
+            14,
+            52,
+            26,
+            4,
+            1,
+            0
+          ],
+          [
+            8,
+            261,
+            104,
+            6,
+            5,
+            3
+          ],
+          [
+            2,
+            96,
+            851,
+            80,
+            12,
+            1
+          ],
+          [
+            0,
+            4,
+            139,
+            141,
+            81,
+            8
+          ],
+          [
+            0,
+            0,
+            28,
+            49,
+            221,
+            79
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            30,
+            135
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 67.6093,
+        "balanced_accuracy": 58.4894,
+        "macro_f1": 0.5962,
+        "weighted_f1": 0.6647,
+        "severe_recall": 79.5,
+        "severe_precision": 63.05,
+        "severe_false_positives": 75,
+        "exact_or_adjacent": 97.3,
+        "per_class": {
+          "Good": {
+            "precision": 61.54,
+            "recall": 30.77,
+            "f1": 0.4103,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 64.65,
+            "recall": 63.37,
+            "f1": 0.64,
+            "support": 404
+          },
+          "Moderate": {
+            "precision": 71.97,
+            "recall": 82.3,
+            "f1": 0.7679,
+            "support": 1017
+          },
+          "Poor": {
+            "precision": 48.37,
+            "recall": 32.3,
+            "f1": 0.3873,
+            "support": 322
+          },
+          "Very Poor": {
+            "precision": 71.6,
+            "recall": 62.7,
+            "f1": 0.6685,
+            "support": 378
+          },
+          "Severe": {
+            "precision": 63.05,
+            "recall": 79.5,
+            "f1": 0.7033,
+            "support": 161
+          }
+        },
+        "confusion_matrix": [
+          [
+            16,
+            32,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            10,
+            256,
+            135,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            106,
+            837,
+            59,
+            12,
+            3
+          ],
+          [
+            0,
+            2,
+            157,
+            104,
+            54,
+            5
+          ],
+          [
+            0,
+            0,
+            29,
+            46,
+            237,
+            66
+          ],
+          [
+            0,
+            0,
+            2,
+            3,
+            28,
+            128
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 69.5193,
+        "balanced_accuracy": 58.3275,
+        "macro_f1": 0.5983,
+        "weighted_f1": 0.6836,
+        "severe_recall": 79.9,
+        "severe_precision": 72.29,
+        "severe_false_positives": 64,
+        "exact_or_adjacent": 98.36,
+        "per_class": {
+          "Good": {
+            "precision": 47.37,
+            "recall": 13.43,
+            "f1": 0.2093,
+            "support": 67
+          },
+          "Satisfactory": {
+            "precision": 68.24,
+            "recall": 55.79,
+            "f1": 0.6139,
+            "support": 466
+          },
+          "Moderate": {
+            "precision": 71.09,
+            "recall": 85.15,
+            "f1": 0.7749,
+            "support": 1057
+          },
+          "Poor": {
+            "precision": 57.91,
+            "recall": 47.25,
+            "f1": 0.5204,
+            "support": 364
+          },
+          "Very Poor": {
+            "precision": 74.25,
+            "recall": 68.43,
+            "f1": 0.7122,
+            "support": 396
+          },
+          "Severe": {
+            "precision": 72.29,
+            "recall": 79.9,
+            "f1": 0.7591,
+            "support": 209
+          }
+        },
+        "confusion_matrix": [
+          [
+            9,
+            50,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            260,
+            196,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            68,
+            900,
+            75,
+            10,
+            2
+          ],
+          [
+            0,
+            2,
+            148,
+            172,
+            42,
+            0
+          ],
+          [
+            0,
+            1,
+            14,
+            48,
+            271,
+            62
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            41,
+            167
+          ]
+        ]
+      }
+    ],
+    "changed_predictions_vs_base": 37,
+    "corrected_errors": 15,
+    "introduced_errors": 16
+  },
+  {
+    "candidate_id": "Cand_3_Joint_Boundary",
+    "candidate_name": "Joint Sat/Mod + Mod/Poor Boundary Calibration",
+    "is_calibrated": true,
+    "frozen_params_per_fold": [
+      "(0.54, 0.5)",
+      "(0.54, 0.5)",
+      "(0.54, 0.48)",
+      "(0.5, 0.52)",
+      "(0.58, 0.48)"
+    ],
+    "metrics": {
+      "overall_accuracy": 68.8929,
+      "balanced_accuracy": 59.6526,
+      "macro_f1": 0.6026,
+      "weighted_f1": 0.6784,
+      "severe_recall": 83.7,
+      "severe_precision": 64.59,
+      "severe_false_positives": 397,
+      "exact_or_adjacent": 97.34,
+      "per_class": {
+        "Good": {
+          "precision": 57.03,
+          "recall": 21.22,
+          "f1": 0.3093,
+          "support": 344
+        },
+        "Satisfactory": {
+          "precision": 62.79,
+          "recall": 65.01,
+          "f1": 0.6388,
+          "support": 2069
+        },
+        "Moderate": {
+          "precision": 73.74,
+          "recall": 82.19,
+          "f1": 0.7774,
+          "support": 5232
+        },
+        "Poor": {
+          "precision": 58.05,
+          "recall": 40.67,
+          "f1": 0.4783,
+          "support": 1800
+        },
+        "Very Poor": {
+          "precision": 71.69,
+          "recall": 65.13,
+          "f1": 0.6825,
+          "support": 1893
+        },
+        "Severe": {
+          "precision": 64.59,
+          "recall": 83.7,
+          "f1": 0.7291,
+          "support": 865
+        }
+      },
+      "confusion_matrix": [
+        [
+          73,
+          216,
+          45,
+          8,
+          2,
+          0
+        ],
+        [
+          44,
+          1345,
+          656,
+          12,
+          6,
+          6
+        ],
+        [
+          10,
+          551,
+          4300,
+          306,
+          55,
+          10
+        ],
+        [
+          1,
+          26,
+          722,
+          732,
+          294,
+          25
+        ],
+        [
+          0,
+          3,
+          104,
+          197,
+          1233,
+          356
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          130,
+          724
+        ]
+      ]
+    },
+    "fold_metrics": [
+      {
+        "overall_accuracy": 70.3866,
+        "balanced_accuracy": 62.5664,
+        "macro_f1": 0.6262,
+        "weighted_f1": 0.6929,
+        "severe_recall": 89.17,
+        "severe_precision": 61.4,
+        "severe_false_positives": 88,
+        "exact_or_adjacent": 97.97,
+        "per_class": {
+          "Good": {
+            "precision": 66.67,
+            "recall": 26.32,
+            "f1": 0.3774,
+            "support": 76
+          },
+          "Satisfactory": {
+            "precision": 65.04,
+            "recall": 65.48,
+            "f1": 0.6526,
+            "support": 449
+          },
+          "Moderate": {
+            "precision": 74.96,
+            "recall": 83.29,
+            "f1": 0.789,
+            "support": 1089
+          },
+          "Poor": {
+            "precision": 65.84,
+            "recall": 41.34,
+            "f1": 0.5079,
+            "support": 387
+          },
+          "Very Poor": {
+            "precision": 70.81,
+            "recall": 69.8,
+            "f1": 0.703,
+            "support": 351
+          },
+          "Severe": {
+            "precision": 61.4,
+            "recall": 89.17,
+            "f1": 0.7273,
+            "support": 157
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            52,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            294,
+            144,
+            2,
+            0,
+            2
+          ],
+          [
+            3,
+            103,
+            907,
+            57,
+            15,
+            4
+          ],
+          [
+            0,
+            3,
+            146,
+            160,
+            69,
+            9
+          ],
+          [
+            0,
+            0,
+            9,
+            24,
+            245,
+            73
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            17,
+            140
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 70.7679,
+        "balanced_accuracy": 62.4089,
+        "macro_f1": 0.6267,
+        "weighted_f1": 0.6999,
+        "severe_recall": 90.59,
+        "severe_precision": 66.09,
+        "severe_false_positives": 79,
+        "exact_or_adjacent": 97.41,
+        "per_class": {
+          "Good": {
+            "precision": 48.28,
+            "recall": 26.92,
+            "f1": 0.3457,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 57.18,
+            "recall": 62.53,
+            "f1": 0.5974,
+            "support": 363
+          },
+          "Moderate": {
+            "precision": 75.13,
+            "recall": 83.25,
+            "f1": 0.7898,
+            "support": 1027
+          },
+          "Poor": {
+            "precision": 68.53,
+            "recall": 44.92,
+            "f1": 0.5427,
+            "support": 354
+          },
+          "Very Poor": {
+            "precision": 78.96,
+            "recall": 66.24,
+            "f1": 0.7204,
+            "support": 391
+          },
+          "Severe": {
+            "precision": 66.09,
+            "recall": 90.59,
+            "f1": 0.7643,
+            "support": 170
+          }
+        },
+        "confusion_matrix": [
+          [
+            14,
+            29,
+            5,
+            3,
+            1,
+            0
+          ],
+          [
+            11,
+            227,
+            124,
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            126,
+            855,
+            37,
+            6,
+            0
+          ],
+          [
+            1,
+            12,
+            131,
+            159,
+            48,
+            3
+          ],
+          [
+            0,
+            2,
+            22,
+            32,
+            259,
+            76
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            14,
+            154
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 65.8756,
+        "balanced_accuracy": 56.6703,
+        "macro_f1": 0.5613,
+        "weighted_f1": 0.6455,
+        "severe_recall": 80.36,
+        "severe_precision": 59.73,
+        "severe_false_positives": 91,
+        "exact_or_adjacent": 95.83,
+        "per_class": {
+          "Good": {
+            "precision": 58.33,
+            "recall": 14.43,
+            "f1": 0.2314,
+            "support": 97
+          },
+          "Satisfactory": {
+            "precision": 60.81,
+            "recall": 69.77,
+            "f1": 0.6498,
+            "support": 387
+          },
+          "Moderate": {
+            "precision": 74.09,
+            "recall": 79.85,
+            "f1": 0.7686,
+            "support": 1042
+          },
+          "Poor": {
+            "precision": 49.82,
+            "recall": 37.0,
+            "f1": 0.4246,
+            "support": 373
+          },
+          "Very Poor": {
+            "precision": 63.14,
+            "recall": 58.62,
+            "f1": 0.608,
+            "support": 377
+          },
+          "Severe": {
+            "precision": 59.73,
+            "recall": 80.36,
+            "f1": 0.6853,
+            "support": 168
+          }
+        },
+        "confusion_matrix": [
+          [
+            14,
+            53,
+            25,
+            4,
+            1,
+            0
+          ],
+          [
+            8,
+            270,
+            95,
+            6,
+            5,
+            3
+          ],
+          [
+            2,
+            117,
+            832,
+            78,
+            12,
+            1
+          ],
+          [
+            0,
+            4,
+            142,
+            138,
+            81,
+            8
+          ],
+          [
+            0,
+            0,
+            28,
+            49,
+            221,
+            79
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            30,
+            135
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 67.6093,
+        "balanced_accuracy": 58.4894,
+        "macro_f1": 0.5962,
+        "weighted_f1": 0.6647,
+        "severe_recall": 79.5,
+        "severe_precision": 63.05,
+        "severe_false_positives": 75,
+        "exact_or_adjacent": 97.3,
+        "per_class": {
+          "Good": {
+            "precision": 61.54,
+            "recall": 30.77,
+            "f1": 0.4103,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 64.65,
+            "recall": 63.37,
+            "f1": 0.64,
+            "support": 404
+          },
+          "Moderate": {
+            "precision": 71.97,
+            "recall": 82.3,
+            "f1": 0.7679,
+            "support": 1017
+          },
+          "Poor": {
+            "precision": 48.37,
+            "recall": 32.3,
+            "f1": 0.3873,
+            "support": 322
+          },
+          "Very Poor": {
+            "precision": 71.6,
+            "recall": 62.7,
+            "f1": 0.6685,
+            "support": 378
+          },
+          "Severe": {
+            "precision": 63.05,
+            "recall": 79.5,
+            "f1": 0.7033,
+            "support": 161
+          }
+        },
+        "confusion_matrix": [
+          [
+            16,
+            32,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            10,
+            256,
+            135,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            106,
+            837,
+            59,
+            12,
+            3
+          ],
+          [
+            0,
+            2,
+            157,
+            104,
+            54,
+            5
+          ],
+          [
+            0,
+            0,
+            29,
+            46,
+            237,
+            66
+          ],
+          [
+            0,
+            0,
+            2,
+            3,
+            28,
+            128
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 69.7538,
+        "balanced_accuracy": 59.152,
+        "macro_f1": 0.6033,
+        "weighted_f1": 0.6882,
+        "severe_recall": 79.9,
+        "severe_precision": 72.29,
+        "severe_false_positives": 64,
+        "exact_or_adjacent": 98.16,
+        "per_class": {
+          "Good": {
+            "precision": 47.37,
+            "recall": 13.43,
+            "f1": 0.2093,
+            "support": 67
+          },
+          "Satisfactory": {
+            "precision": 65.78,
+            "recall": 63.95,
+            "f1": 0.6485,
+            "support": 466
+          },
+          "Moderate": {
+            "precision": 72.6,
+            "recall": 82.21,
+            "f1": 0.7711,
+            "support": 1057
+          },
+          "Poor": {
+            "precision": 58.16,
+            "recall": 46.98,
+            "f1": 0.5198,
+            "support": 364
+          },
+          "Very Poor": {
+            "precision": 74.25,
+            "recall": 68.43,
+            "f1": 0.7122,
+            "support": 396
+          },
+          "Severe": {
+            "precision": 72.29,
+            "recall": 79.9,
+            "f1": 0.7591,
+            "support": 209
+          }
+        },
+        "confusion_matrix": [
+          [
+            9,
+            50,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            298,
+            158,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            99,
+            869,
+            75,
+            10,
+            2
+          ],
+          [
+            0,
+            5,
+            146,
+            171,
+            42,
+            0
+          ],
+          [
+            0,
+            1,
+            16,
+            46,
+            271,
+            62
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            41,
+            167
+          ]
+        ]
+      }
+    ],
+    "changed_predictions_vs_base": 191,
+    "corrected_errors": 81,
+    "introduced_errors": 95
+  },
+  {
+    "candidate_id": "Cand_4_Multiplier_Scaling",
+    "candidate_name": "Cost-Sensitive Class Multiplier Scaling",
+    "is_calibrated": true,
+    "frozen_params_per_fold": [
+      "(1.15, 0.9)",
+      "(1.1, 1.0)",
+      "(1.15, 1.05)",
+      "(1.0, 0.95)",
+      "(1.15, 1.1)"
+    ],
+    "metrics": {
+      "overall_accuracy": 68.77,
+      "balanced_accuracy": 58.9366,
+      "macro_f1": 0.5954,
+      "weighted_f1": 0.6759,
+      "severe_recall": 83.7,
+      "severe_precision": 64.59,
+      "severe_false_positives": 397,
+      "exact_or_adjacent": 97.44,
+      "per_class": {
+        "Good": {
+          "precision": 58.88,
+          "recall": 18.31,
+          "f1": 0.2794,
+          "support": 344
+        },
+        "Satisfactory": {
+          "precision": 62.91,
+          "recall": 63.94,
+          "f1": 0.6342,
+          "support": 2069
+        },
+        "Moderate": {
+          "precision": 73.4,
+          "recall": 82.86,
+          "f1": 0.7784,
+          "support": 5232
+        },
+        "Poor": {
+          "precision": 57.6,
+          "recall": 39.78,
+          "f1": 0.4706,
+          "support": 1800
+        },
+        "Very Poor": {
+          "precision": 71.45,
+          "recall": 65.03,
+          "f1": 0.6809,
+          "support": 1893
+        },
+        "Severe": {
+          "precision": 64.59,
+          "recall": 83.7,
+          "f1": 0.7291,
+          "support": 865
+        }
+      },
+      "confusion_matrix": [
+        [
+          63,
+          226,
+          45,
+          8,
+          2,
+          0
+        ],
+        [
+          38,
+          1323,
+          684,
+          12,
+          6,
+          6
+        ],
+        [
+          5,
+          527,
+          4335,
+          300,
+          55,
+          10
+        ],
+        [
+          1,
+          23,
+          737,
+          716,
+          298,
+          25
+        ],
+        [
+          0,
+          3,
+          101,
+          202,
+          1231,
+          356
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          131,
+          724
+        ]
+      ]
+    },
+    "fold_metrics": [
+      {
+        "overall_accuracy": 69.988,
+        "balanced_accuracy": 60.9772,
+        "macro_f1": 0.6076,
+        "weighted_f1": 0.6845,
+        "severe_recall": 89.17,
+        "severe_precision": 61.4,
+        "severe_false_positives": 88,
+        "exact_or_adjacent": 98.05,
+        "per_class": {
+          "Good": {
+            "precision": 68.18,
+            "recall": 19.74,
+            "f1": 0.3061,
+            "support": 76
+          },
+          "Satisfactory": {
+            "precision": 64.54,
+            "recall": 65.26,
+            "f1": 0.6489,
+            "support": 449
+          },
+          "Moderate": {
+            "precision": 74.27,
+            "recall": 84.3,
+            "f1": 0.7897,
+            "support": 1089
+          },
+          "Poor": {
+            "precision": 66.35,
+            "recall": 36.18,
+            "f1": 0.4682,
+            "support": 387
+          },
+          "Very Poor": {
+            "precision": 69.83,
+            "recall": 71.23,
+            "f1": 0.7052,
+            "support": 351
+          },
+          "Severe": {
+            "precision": 61.4,
+            "recall": 89.17,
+            "f1": 0.7273,
+            "support": 157
+          }
+        },
+        "confusion_matrix": [
+          [
+            15,
+            57,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            293,
+            146,
+            2,
+            0,
+            2
+          ],
+          [
+            1,
+            101,
+            918,
+            50,
+            15,
+            4
+          ],
+          [
+            0,
+            3,
+            159,
+            140,
+            76,
+            9
+          ],
+          [
+            0,
+            0,
+            9,
+            19,
+            250,
+            73
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            17,
+            140
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 70.7255,
+        "balanced_accuracy": 62.0291,
+        "macro_f1": 0.6247,
+        "weighted_f1": 0.699,
+        "severe_recall": 90.59,
+        "severe_precision": 66.09,
+        "severe_false_positives": 79,
+        "exact_or_adjacent": 97.54,
+        "per_class": {
+          "Good": {
+            "precision": 52.0,
+            "recall": 25.0,
+            "f1": 0.3377,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 56.96,
+            "recall": 61.98,
+            "f1": 0.5937,
+            "support": 363
+          },
+          "Moderate": {
+            "precision": 74.91,
+            "recall": 83.45,
+            "f1": 0.7895,
+            "support": 1027
+          },
+          "Poor": {
+            "precision": 68.53,
+            "recall": 44.92,
+            "f1": 0.5427,
+            "support": 354
+          },
+          "Very Poor": {
+            "precision": 78.96,
+            "recall": 66.24,
+            "f1": 0.7204,
+            "support": 391
+          },
+          "Severe": {
+            "precision": 66.09,
+            "recall": 90.59,
+            "f1": 0.7643,
+            "support": 170
+          }
+        },
+        "confusion_matrix": [
+          [
+            13,
+            30,
+            5,
+            3,
+            1,
+            0
+          ],
+          [
+            10,
+            225,
+            127,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            126,
+            857,
+            37,
+            6,
+            0
+          ],
+          [
+            1,
+            11,
+            132,
+            159,
+            48,
+            3
+          ],
+          [
+            0,
+            2,
+            22,
+            32,
+            259,
+            76
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            14,
+            154
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 65.8756,
+        "balanced_accuracy": 56.0204,
+        "macro_f1": 0.5519,
+        "weighted_f1": 0.6439,
+        "severe_recall": 80.36,
+        "severe_precision": 59.73,
+        "severe_false_positives": 91,
+        "exact_or_adjacent": 95.87,
+        "per_class": {
+          "Good": {
+            "precision": 55.56,
+            "recall": 10.31,
+            "f1": 0.1739,
+            "support": 97
+          },
+          "Satisfactory": {
+            "precision": 60.45,
+            "recall": 69.51,
+            "f1": 0.6466,
+            "support": 387
+          },
+          "Moderate": {
+            "precision": 74.01,
+            "recall": 80.33,
+            "f1": 0.7704,
+            "support": 1042
+          },
+          "Poor": {
+            "precision": 50.18,
+            "recall": 37.27,
+            "f1": 0.4277,
+            "support": 373
+          },
+          "Very Poor": {
+            "precision": 63.4,
+            "recall": 58.36,
+            "f1": 0.6077,
+            "support": 377
+          },
+          "Severe": {
+            "precision": 59.73,
+            "recall": 80.36,
+            "f1": 0.6853,
+            "support": 168
+          }
+        },
+        "confusion_matrix": [
+          [
+            10,
+            57,
+            25,
+            4,
+            1,
+            0
+          ],
+          [
+            7,
+            269,
+            97,
+            6,
+            5,
+            3
+          ],
+          [
+            1,
+            115,
+            837,
+            76,
+            12,
+            1
+          ],
+          [
+            0,
+            4,
+            143,
+            139,
+            79,
+            8
+          ],
+          [
+            0,
+            0,
+            28,
+            50,
+            220,
+            79
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            30,
+            135
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 67.5236,
+        "balanced_accuracy": 58.4843,
+        "macro_f1": 0.5958,
+        "weighted_f1": 0.6641,
+        "severe_recall": 79.5,
+        "severe_precision": 63.05,
+        "severe_false_positives": 75,
+        "exact_or_adjacent": 97.39,
+        "per_class": {
+          "Good": {
+            "precision": 61.54,
+            "recall": 30.77,
+            "f1": 0.4103,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 64.65,
+            "recall": 63.37,
+            "f1": 0.64,
+            "support": 404
+          },
+          "Moderate": {
+            "precision": 72.02,
+            "recall": 82.01,
+            "f1": 0.7669,
+            "support": 1017
+          },
+          "Poor": {
+            "precision": 47.93,
+            "recall": 32.3,
+            "f1": 0.3859,
+            "support": 322
+          },
+          "Very Poor": {
+            "precision": 71.26,
+            "recall": 62.96,
+            "f1": 0.6685,
+            "support": 378
+          },
+          "Severe": {
+            "precision": 63.05,
+            "recall": 79.5,
+            "f1": 0.7033,
+            "support": 161
+          }
+        },
+        "confusion_matrix": [
+          [
+            16,
+            32,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            10,
+            256,
+            135,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            106,
+            834,
+            62,
+            12,
+            3
+          ],
+          [
+            0,
+            2,
+            156,
+            104,
+            55,
+            5
+          ],
+          [
+            0,
+            0,
+            28,
+            46,
+            238,
+            66
+          ],
+          [
+            0,
+            0,
+            2,
+            2,
+            29,
+            128
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 69.6757,
+        "balanced_accuracy": 58.6663,
+        "macro_f1": 0.6016,
+        "weighted_f1": 0.6864,
+        "severe_recall": 79.9,
+        "severe_precision": 72.29,
+        "severe_false_positives": 64,
+        "exact_or_adjacent": 98.32,
+        "per_class": {
+          "Good": {
+            "precision": 56.25,
+            "recall": 13.43,
+            "f1": 0.2169,
+            "support": 67
+          },
+          "Satisfactory": {
+            "precision": 67.8,
+            "recall": 60.09,
+            "f1": 0.6371,
+            "support": 466
+          },
+          "Moderate": {
+            "precision": 71.87,
+            "recall": 84.11,
+            "f1": 0.7751,
+            "support": 1057
+          },
+          "Poor": {
+            "precision": 56.86,
+            "recall": 47.8,
+            "f1": 0.5194,
+            "support": 364
+          },
+          "Very Poor": {
+            "precision": 74.16,
+            "recall": 66.67,
+            "f1": 0.7021,
+            "support": 396
+          },
+          "Severe": {
+            "precision": 72.29,
+            "recall": 79.9,
+            "f1": 0.7591,
+            "support": 209
+          }
+        },
+        "confusion_matrix": [
+          [
+            9,
+            50,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            280,
+            179,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            79,
+            889,
+            75,
+            10,
+            2
+          ],
+          [
+            0,
+            3,
+            147,
+            174,
+            40,
+            0
+          ],
+          [
+            0,
+            1,
+            14,
+            55,
+            264,
+            62
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            41,
+            167
+          ]
+        ]
+      }
+    ],
+    "changed_predictions_vs_base": 194,
+    "corrected_errors": 73,
+    "introduced_errors": 102
+  },
+  {
+    "candidate_id": "Cand_5_Ordinal_Cost",
+    "candidate_name": "Ordinal Expected-Cost Bayes Decision Rule",
+    "is_calibrated": true,
+    "frozen_params_per_fold": [
+      "(1.0, 1.5)",
+      "(1.0, 1.5)",
+      "(1.0, 1.5)",
+      "(0.5, 1.5)",
+      "(1.0, 1.5)"
+    ],
+    "metrics": {
+      "overall_accuracy": 68.7618,
+      "balanced_accuracy": 58.3922,
+      "macro_f1": 0.5886,
+      "weighted_f1": 0.6759,
+      "severe_recall": 84.39,
+      "severe_precision": 63.26,
+      "severe_false_positives": 424,
+      "exact_or_adjacent": 97.49,
+      "per_class": {
+        "Good": {
+          "precision": 61.73,
+          "recall": 14.53,
+          "f1": 0.2353,
+          "support": 344
+        },
+        "Satisfactory": {
+          "precision": 63.43,
+          "recall": 62.45,
+          "f1": 0.6293,
+          "support": 2069
+        },
+        "Moderate": {
+          "precision": 73.4,
+          "recall": 83.31,
+          "f1": 0.7804,
+          "support": 5232
+        },
+        "Poor": {
+          "precision": 56.94,
+          "recall": 43.28,
+          "f1": 0.4918,
+          "support": 1800
+        },
+        "Very Poor": {
+          "precision": 72.72,
+          "recall": 62.39,
+          "f1": 0.6716,
+          "support": 1893
+        },
+        "Severe": {
+          "precision": 63.26,
+          "recall": 84.39,
+          "f1": 0.7231,
+          "support": 865
+        }
+      },
+      "confusion_matrix": [
+        [
+          50,
+          235,
+          49,
+          8,
+          2,
+          0
+        ],
+        [
+          29,
+          1292,
+          722,
+          16,
+          4,
+          6
+        ],
+        [
+          2,
+          487,
+          4359,
+          325,
+          48,
+          11
+        ],
+        [
+          0,
+          20,
+          707,
+          779,
+          266,
+          28
+        ],
+        [
+          0,
+          2,
+          98,
+          233,
+          1181,
+          379
+        ],
+        [
+          0,
+          1,
+          4,
+          7,
+          123,
+          730
+        ]
+      ]
+    },
+    "fold_metrics": [
+      {
+        "overall_accuracy": 70.267,
+        "balanced_accuracy": 60.8156,
+        "macro_f1": 0.6082,
+        "weighted_f1": 0.6901,
+        "severe_recall": 89.81,
+        "severe_precision": 60.78,
+        "severe_false_positives": 91,
+        "exact_or_adjacent": 97.97,
+        "per_class": {
+          "Good": {
+            "precision": 80.0,
+            "recall": 15.79,
+            "f1": 0.2637,
+            "support": 76
+          },
+          "Satisfactory": {
+            "precision": 65.19,
+            "recall": 62.14,
+            "f1": 0.6363,
+            "support": 449
+          },
+          "Moderate": {
+            "precision": 74.11,
+            "recall": 84.39,
+            "f1": 0.7892,
+            "support": 1089
+          },
+          "Poor": {
+            "precision": 63.97,
+            "recall": 44.96,
+            "f1": 0.5281,
+            "support": 387
+          },
+          "Very Poor": {
+            "precision": 73.91,
+            "recall": 67.81,
+            "f1": 0.7073,
+            "support": 351
+          },
+          "Severe": {
+            "precision": 60.78,
+            "recall": 89.81,
+            "f1": 0.7249,
+            "support": 157
+          }
+        },
+        "confusion_matrix": [
+          [
+            12,
+            57,
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            279,
+            161,
+            4,
+            0,
+            2
+          ],
+          [
+            0,
+            90,
+            919,
+            64,
+            12,
+            4
+          ],
+          [
+            0,
+            2,
+            144,
+            174,
+            57,
+            10
+          ],
+          [
+            0,
+            0,
+            9,
+            29,
+            238,
+            75
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            15,
+            141
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 70.9376,
+        "balanced_accuracy": 61.3679,
+        "macro_f1": 0.6175,
+        "weighted_f1": 0.7017,
+        "severe_recall": 90.59,
+        "severe_precision": 65.25,
+        "severe_false_positives": 82,
+        "exact_or_adjacent": 97.75,
+        "per_class": {
+          "Good": {
+            "precision": 50.0,
+            "recall": 19.23,
+            "f1": 0.2778,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 57.48,
+            "recall": 60.33,
+            "f1": 0.5887,
+            "support": 363
+          },
+          "Moderate": {
+            "precision": 75.33,
+            "recall": 83.84,
+            "f1": 0.7935,
+            "support": 1027
+          },
+          "Poor": {
+            "precision": 66.42,
+            "recall": 50.28,
+            "f1": 0.5723,
+            "support": 354
+          },
+          "Very Poor": {
+            "precision": 80.91,
+            "recall": 63.94,
+            "f1": 0.7143,
+            "support": 391
+          },
+          "Severe": {
+            "precision": 65.25,
+            "recall": 90.59,
+            "f1": 0.7586,
+            "support": 170
+          }
+        },
+        "confusion_matrix": [
+          [
+            10,
+            33,
+            5,
+            3,
+            1,
+            0
+          ],
+          [
+            9,
+            219,
+            134,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            116,
+            861,
+            44,
+            4,
+            1
+          ],
+          [
+            0,
+            11,
+            122,
+            178,
+            40,
+            3
+          ],
+          [
+            0,
+            1,
+            20,
+            42,
+            250,
+            78
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            14,
+            154
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 66.0802,
+        "balanced_accuracy": 55.4976,
+        "macro_f1": 0.5453,
+        "weighted_f1": 0.6438,
+        "severe_recall": 80.95,
+        "severe_precision": 59.13,
+        "severe_false_positives": 94,
+        "exact_or_adjacent": 95.99,
+        "per_class": {
+          "Good": {
+            "precision": 77.78,
+            "recall": 7.22,
+            "f1": 0.1321,
+            "support": 97
+          },
+          "Satisfactory": {
+            "precision": 61.54,
+            "recall": 68.22,
+            "f1": 0.6471,
+            "support": 387
+          },
+          "Moderate": {
+            "precision": 73.58,
+            "recall": 81.77,
+            "f1": 0.7745,
+            "support": 1042
+          },
+          "Poor": {
+            "precision": 49.82,
+            "recall": 38.07,
+            "f1": 0.4316,
+            "support": 373
+          },
+          "Very Poor": {
+            "precision": 64.26,
+            "recall": 56.76,
+            "f1": 0.6028,
+            "support": 377
+          },
+          "Severe": {
+            "precision": 59.13,
+            "recall": 80.95,
+            "f1": 0.6834,
+            "support": 168
+          }
+        },
+        "confusion_matrix": [
+          [
+            7,
+            59,
+            26,
+            4,
+            1,
+            0
+          ],
+          [
+            2,
+            264,
+            107,
+            8,
+            3,
+            3
+          ],
+          [
+            0,
+            103,
+            852,
+            76,
+            10,
+            1
+          ],
+          [
+            0,
+            3,
+            144,
+            142,
+            76,
+            8
+          ],
+          [
+            0,
+            0,
+            28,
+            53,
+            214,
+            82
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            29,
+            136
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 66.9237,
+        "balanced_accuracy": 57.039,
+        "macro_f1": 0.5756,
+        "weighted_f1": 0.6586,
+        "severe_recall": 80.75,
+        "severe_precision": 58.56,
+        "severe_false_positives": 92,
+        "exact_or_adjacent": 97.26,
+        "per_class": {
+          "Good": {
+            "precision": 54.55,
+            "recall": 23.08,
+            "f1": 0.3243,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 64.18,
+            "recall": 63.86,
+            "f1": 0.6402,
+            "support": 404
+          },
+          "Moderate": {
+            "precision": 72.43,
+            "recall": 81.61,
+            "f1": 0.7675,
+            "support": 1017
+          },
+          "Poor": {
+            "precision": 48.05,
+            "recall": 34.47,
+            "f1": 0.4014,
+            "support": 322
+          },
+          "Very Poor": {
+            "precision": 71.06,
+            "recall": 58.47,
+            "f1": 0.6415,
+            "support": 378
+          },
+          "Severe": {
+            "precision": 58.56,
+            "recall": 80.75,
+            "f1": 0.6789,
+            "support": 161
+          }
+        },
+        "confusion_matrix": [
+          [
+            12,
+            36,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            10,
+            258,
+            133,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            106,
+            830,
+            66,
+            12,
+            3
+          ],
+          [
+            0,
+            2,
+            150,
+            111,
+            52,
+            7
+          ],
+          [
+            0,
+            0,
+            28,
+            48,
+            221,
+            81
+          ],
+          [
+            0,
+            0,
+            2,
+            3,
+            26,
+            130
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 69.5193,
+        "balanced_accuracy": 58.4133,
+        "macro_f1": 0.5995,
+        "weighted_f1": 0.6842,
+        "severe_recall": 80.86,
+        "severe_precision": 72.22,
+        "severe_false_positives": 65,
+        "exact_or_adjacent": 98.44,
+        "per_class": {
+          "Good": {
+            "precision": 60.0,
+            "recall": 13.43,
+            "f1": 0.2195,
+            "support": 67
+          },
+          "Satisfactory": {
+            "precision": 68.51,
+            "recall": 58.37,
+            "f1": 0.6304,
+            "support": 466
+          },
+          "Moderate": {
+            "precision": 71.65,
+            "recall": 84.86,
+            "f1": 0.777,
+            "support": 1057
+          },
+          "Poor": {
+            "precision": 55.77,
+            "recall": 47.8,
+            "f1": 0.5148,
+            "support": 364
+          },
+          "Very Poor": {
+            "precision": 73.93,
+            "recall": 65.15,
+            "f1": 0.6926,
+            "support": 396
+          },
+          "Severe": {
+            "precision": 72.22,
+            "recall": 80.86,
+            "f1": 0.763,
+            "support": 209
+          }
+        },
+        "confusion_matrix": [
+          [
+            9,
+            50,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            272,
+            187,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            72,
+            897,
+            75,
+            10,
+            2
+          ],
+          [
+            0,
+            2,
+            147,
+            174,
+            41,
+            0
+          ],
+          [
+            0,
+            1,
+            13,
+            61,
+            258,
+            63
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            39,
+            169
+          ]
+        ]
+      }
+    ],
+    "changed_predictions_vs_base": 304,
+    "corrected_errors": 119,
+    "introduced_errors": 149
+  },
+  {
+    "candidate_id": "Cand_6_Constrained_Platt",
+    "candidate_name": "Constrained Temperature Scaling + Threshold Tuning",
+    "is_calibrated": true,
+    "frozen_params_per_fold": [
+      "(0.85, 0.29)",
+      "(1.15, 0.31)",
+      "(1.15, 0.31)",
+      "(0.7, 0.26)",
+      "(1.0, 0.3)"
+    ],
+    "metrics": {
+      "overall_accuracy": 69.0158,
+      "balanced_accuracy": 59.3216,
+      "macro_f1": 0.6017,
+      "weighted_f1": 0.6785,
+      "severe_recall": 83.35,
+      "severe_precision": 64.72,
+      "severe_false_positives": 393,
+      "exact_or_adjacent": 97.34,
+      "per_class": {
+        "Good": {
+          "precision": 57.03,
+          "recall": 21.22,
+          "f1": 0.3093,
+          "support": 344
+        },
+        "Satisfactory": {
+          "precision": 64.39,
+          "recall": 61.62,
+          "f1": 0.6298,
+          "support": 2069
+        },
+        "Moderate": {
+          "precision": 73.08,
+          "recall": 83.83,
+          "f1": 0.7808,
+          "support": 5232
+        },
+        "Poor": {
+          "precision": 58.31,
+          "recall": 40.56,
+          "f1": 0.4784,
+          "support": 1800
+        },
+        "Very Poor": {
+          "precision": 71.63,
+          "recall": 65.35,
+          "f1": 0.6834,
+          "support": 1893
+        },
+        "Severe": {
+          "precision": 64.72,
+          "recall": 83.35,
+          "f1": 0.7287,
+          "support": 865
+        }
+      },
+      "confusion_matrix": [
+        [
+          73,
+          211,
+          51,
+          7,
+          2,
+          0
+        ],
+        [
+          44,
+          1275,
+          726,
+          12,
+          6,
+          6
+        ],
+        [
+          10,
+          470,
+          4386,
+          301,
+          55,
+          10
+        ],
+        [
+          1,
+          21,
+          729,
+          730,
+          294,
+          25
+        ],
+        [
+          0,
+          2,
+          106,
+          196,
+          1237,
+          352
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          133,
+          721
+        ]
+      ]
+    },
+    "fold_metrics": [
+      {
+        "overall_accuracy": 70.3866,
+        "balanced_accuracy": 62.169,
+        "macro_f1": 0.625,
+        "weighted_f1": 0.6918,
+        "severe_recall": 88.54,
+        "severe_precision": 61.78,
+        "severe_false_positives": 86,
+        "exact_or_adjacent": 97.81,
+        "per_class": {
+          "Good": {
+            "precision": 66.67,
+            "recall": 26.32,
+            "f1": 0.3774,
+            "support": 76
+          },
+          "Satisfactory": {
+            "precision": 66.75,
+            "recall": 61.69,
+            "f1": 0.6412,
+            "support": 449
+          },
+          "Moderate": {
+            "precision": 74.02,
+            "recall": 84.76,
+            "f1": 0.7902,
+            "support": 1089
+          },
+          "Poor": {
+            "precision": 65.84,
+            "recall": 41.34,
+            "f1": 0.5079,
+            "support": 387
+          },
+          "Very Poor": {
+            "precision": 70.77,
+            "recall": 70.37,
+            "f1": 0.7057,
+            "support": 351
+          },
+          "Severe": {
+            "precision": 61.78,
+            "recall": 88.54,
+            "f1": 0.7277,
+            "support": 157
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            48,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            277,
+            161,
+            2,
+            0,
+            2
+          ],
+          [
+            3,
+            87,
+            923,
+            57,
+            15,
+            4
+          ],
+          [
+            0,
+            3,
+            146,
+            160,
+            69,
+            9
+          ],
+          [
+            0,
+            0,
+            9,
+            24,
+            247,
+            71
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            18,
+            139
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 71.0649,
+        "balanced_accuracy": 62.2336,
+        "macro_f1": 0.6276,
+        "weighted_f1": 0.7019,
+        "severe_recall": 89.41,
+        "severe_precision": 66.67,
+        "severe_false_positives": 76,
+        "exact_or_adjacent": 97.54,
+        "per_class": {
+          "Good": {
+            "precision": 48.28,
+            "recall": 26.92,
+            "f1": 0.3457,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 58.93,
+            "recall": 60.88,
+            "f1": 0.5989,
+            "support": 363
+          },
+          "Moderate": {
+            "precision": 74.83,
+            "recall": 84.52,
+            "f1": 0.7938,
+            "support": 1027
+          },
+          "Poor": {
+            "precision": 68.53,
+            "recall": 44.92,
+            "f1": 0.5427,
+            "support": 354
+          },
+          "Very Poor": {
+            "precision": 78.38,
+            "recall": 66.75,
+            "f1": 0.721,
+            "support": 391
+          },
+          "Severe": {
+            "precision": 66.67,
+            "recall": 89.41,
+            "f1": 0.7638,
+            "support": 170
+          }
+        },
+        "confusion_matrix": [
+          [
+            14,
+            29,
+            5,
+            3,
+            1,
+            0
+          ],
+          [
+            11,
+            221,
+            130,
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            113,
+            868,
+            37,
+            6,
+            0
+          ],
+          [
+            1,
+            10,
+            133,
+            159,
+            49,
+            2
+          ],
+          [
+            0,
+            1,
+            23,
+            32,
+            261,
+            74
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            16,
+            152
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 66.4075,
+        "balanced_accuracy": 56.4654,
+        "macro_f1": 0.5621,
+        "weighted_f1": 0.6491,
+        "severe_recall": 79.76,
+        "severe_precision": 59.56,
+        "severe_false_positives": 91,
+        "exact_or_adjacent": 95.74,
+        "per_class": {
+          "Good": {
+            "precision": 58.33,
+            "recall": 14.43,
+            "f1": 0.2314,
+            "support": 97
+          },
+          "Satisfactory": {
+            "precision": 63.2,
+            "recall": 67.44,
+            "f1": 0.6525,
+            "support": 387
+          },
+          "Moderate": {
+            "precision": 73.71,
+            "recall": 82.34,
+            "f1": 0.7779,
+            "support": 1042
+          },
+          "Poor": {
+            "precision": 50.56,
+            "recall": 36.19,
+            "f1": 0.4219,
+            "support": 373
+          },
+          "Very Poor": {
+            "precision": 62.96,
+            "recall": 58.62,
+            "f1": 0.6071,
+            "support": 377
+          },
+          "Severe": {
+            "precision": 59.56,
+            "recall": 79.76,
+            "f1": 0.6819,
+            "support": 168
+          }
+        },
+        "confusion_matrix": [
+          [
+            14,
+            52,
+            27,
+            3,
+            1,
+            0
+          ],
+          [
+            8,
+            261,
+            104,
+            6,
+            5,
+            3
+          ],
+          [
+            2,
+            96,
+            858,
+            73,
+            12,
+            1
+          ],
+          [
+            0,
+            4,
+            145,
+            135,
+            81,
+            8
+          ],
+          [
+            0,
+            0,
+            29,
+            48,
+            221,
+            79
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            31,
+            134
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 67.6093,
+        "balanced_accuracy": 58.718,
+        "macro_f1": 0.5979,
+        "weighted_f1": 0.6657,
+        "severe_recall": 80.12,
+        "severe_precision": 62.93,
+        "severe_false_positives": 76,
+        "exact_or_adjacent": 97.3,
+        "per_class": {
+          "Good": {
+            "precision": 61.54,
+            "recall": 30.77,
+            "f1": 0.4103,
+            "support": 52
+          },
+          "Satisfactory": {
+            "precision": 64.65,
+            "recall": 63.37,
+            "f1": 0.64,
+            "support": 404
+          },
+          "Moderate": {
+            "precision": 72.16,
+            "recall": 81.81,
+            "f1": 0.7668,
+            "support": 1017
+          },
+          "Poor": {
+            "precision": 48.0,
+            "recall": 33.54,
+            "f1": 0.3949,
+            "support": 322
+          },
+          "Very Poor": {
+            "precision": 72.04,
+            "recall": 62.7,
+            "f1": 0.6704,
+            "support": 378
+          },
+          "Severe": {
+            "precision": 62.93,
+            "recall": 80.12,
+            "f1": 0.7049,
+            "support": 161
+          }
+        },
+        "confusion_matrix": [
+          [
+            16,
+            32,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            10,
+            256,
+            135,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            106,
+            832,
+            64,
+            12,
+            3
+          ],
+          [
+            0,
+            2,
+            153,
+            108,
+            53,
+            6
+          ],
+          [
+            0,
+            0,
+            28,
+            47,
+            237,
+            66
+          ],
+          [
+            0,
+            0,
+            2,
+            3,
+            27,
+            129
+          ]
+        ]
+      },
+      {
+        "overall_accuracy": 69.5584,
+        "balanced_accuracy": 58.2232,
+        "macro_f1": 0.5979,
+        "weighted_f1": 0.6833,
+        "severe_recall": 79.9,
+        "severe_precision": 72.29,
+        "severe_false_positives": 64,
+        "exact_or_adjacent": 98.24,
+        "per_class": {
+          "Good": {
+            "precision": 47.37,
+            "recall": 13.43,
+            "f1": 0.2093,
+            "support": 67
+          },
+          "Satisfactory": {
+            "precision": 68.24,
+            "recall": 55.79,
+            "f1": 0.6139,
+            "support": 466
+          },
+          "Moderate": {
+            "precision": 70.81,
+            "recall": 85.62,
+            "f1": 0.7752,
+            "support": 1057
+          },
+          "Poor": {
+            "precision": 58.95,
+            "recall": 46.15,
+            "f1": 0.5177,
+            "support": 364
+          },
+          "Very Poor": {
+            "precision": 74.25,
+            "recall": 68.43,
+            "f1": 0.7122,
+            "support": 396
+          },
+          "Severe": {
+            "precision": 72.29,
+            "recall": 79.9,
+            "f1": 0.7591,
+            "support": 209
+          }
+        },
+        "confusion_matrix": [
+          [
+            9,
+            50,
+            8,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            260,
+            196,
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            68,
+            905,
+            70,
+            10,
+            2
+          ],
+          [
+            0,
+            2,
+            152,
+            168,
+            42,
+            0
+          ],
+          [
+            0,
+            1,
+            17,
+            45,
+            271,
+            62
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            41,
+            167
+          ]
+        ]
+      }
+    ],
+    "changed_predictions_vs_base": 11,
+    "corrected_errors": 5,
+    "introduced_errors": 4
+  }
+]

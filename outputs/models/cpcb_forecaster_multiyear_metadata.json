@@ -1,0 +1,304 @@
+{
+  "model_name": "CPCB_NextDay_MultiYear_Operational_Forecaster",
+  "version": "v3.0-multiyear-hybrid",
+  "architecture": "Hybrid 50% Ridge Delta + 50% Severe-Weighted HistGradientBoosting",
+  "calibrated_severe_decision_threshold": 375.0,
+  "feature_count": 33,
+  "features": [
+    "aqi_t",
+    "aqi_lag_1",
+    "aqi_lag_2",
+    "aqi_lag_3",
+    "aqi_lag_7",
+    "aqi_diff_1",
+    "aqi_diff_2",
+    "aqi_accel",
+    "aqi_ratio_1",
+    "aqi_roll_mean_3d",
+    "aqi_roll_mean_7d",
+    "aqi_roll_std_7d",
+    "aqi_roll_min_7d",
+    "aqi_roll_max_7d",
+    "aqi_ewma_3d",
+    "delhi_net_mean",
+    "delhi_net_median",
+    "delhi_net_max",
+    "delhi_net_q75",
+    "delhi_net_mean_diff1",
+    "station_dev_net",
+    "station_ratio_net",
+    "sin_doy",
+    "cos_doy",
+    "sin_month",
+    "cos_month",
+    "day_of_week",
+    "is_weekend",
+    "is_stubble_peak",
+    "is_winter_peak",
+    "latitude",
+    "longitude",
+    "dist_to_cp_km"
+  ],
+  "dataset_provenance": {
+    "raw_archive": "data/raw/ground_observations_multiyear/cpcb-aqi.parquet",
+    "archive_sha256": "809e2e8cd994509040a269cd87c23603986dca8170489b2af64b0a39308fae40",
+    "processed_pairs": "data/processed/ground_observations_multiyear/delhi_cpcb_forecasting_pairs_2018_2023.parquet",
+    "aya_nagar_excluded": true,
+    "nct_eligible_stations": 38
+  },
+  "temporal_split_protocol": {
+    "split_architecture": "Architecture B Refined",
+    "training_years": "2018\u20132021 (N=42,202 pairs)",
+    "held_out_temporal_test_year": "2022 (N=11,219 pairs)",
+    "historical_benchmark_year": "2023 (N=11,311 pairs)"
+  },
+  "evaluation_held_out_2022": {
+    "candidate_metrics": {
+      "MAE": 35.85,
+      "RMSE": 48.94,
+      "R2": 0.779,
+      "Accuracy": 62.26,
+      "Balanced_Acc": 53.65,
+      "Macro_F1": 0.5293,
+      "Severe_Recall": 65.32,
+      "VeryPoor_Recall": 54.69,
+      "Poor_Recall": 68.47,
+      "Moderate_Recall": 64.62,
+      "Satisfactory_Recall": 62.37,
+      "Good_Recall": 6.45,
+      "Severe_Precision": 44.5,
+      "Severe_True_Count": 421,
+      "Severe_Pred_Count": 618
+    },
+    "persistence_metrics": {
+      "MAE": 37.75,
+      "RMSE": 52.49,
+      "R2": 0.7459,
+      "Accuracy": 61.68,
+      "Balanced_Acc": 59.25,
+      "Macro_F1": 0.5893,
+      "Severe_Recall": 50.59,
+      "VeryPoor_Recall": 60.53,
+      "Poor_Recall": 60.91,
+      "Moderate_Recall": 62.26,
+      "Satisfactory_Recall": 67.72,
+      "Good_Recall": 53.46
+    },
+    "confusion_matrix": [
+      [
+        14,
+        182,
+        16,
+        5,
+        0,
+        0
+      ],
+      [
+        7,
+        1049,
+        551,
+        71,
+        4,
+        0
+      ],
+      [
+        0,
+        292,
+        1947,
+        714,
+        51,
+        9
+      ],
+      [
+        0,
+        4,
+        561,
+        2389,
+        490,
+        45
+      ],
+      [
+        0,
+        0,
+        49,
+        748,
+        1311,
+        289
+      ],
+      [
+        0,
+        0,
+        1,
+        7,
+        138,
+        275
+      ]
+    ]
+  },
+  "evaluation_benchmark_2023_full": {
+    "candidate_metrics": {
+      "MAE": 35.39,
+      "RMSE": 49.09,
+      "R2": 0.8061,
+      "Accuracy": 64.41,
+      "Balanced_Acc": 54.26,
+      "Macro_F1": 0.5439,
+      "Severe_Recall": 73.12,
+      "VeryPoor_Recall": 56.92,
+      "Poor_Recall": 59.74,
+      "Moderate_Recall": 74.05,
+      "Satisfactory_Recall": 57.06,
+      "Good_Recall": 4.69,
+      "Severe_Precision": 58.41,
+      "Severe_True_Count": 826,
+      "Severe_Pred_Count": 1034
+    },
+    "persistence_metrics": {
+      "MAE": 38.46,
+      "RMSE": 54.05,
+      "R2": 0.7649,
+      "Accuracy": 62.42,
+      "Balanced_Acc": 58.84,
+      "Macro_F1": 0.5903,
+      "Severe_Recall": 60.05,
+      "VeryPoor_Recall": 59.87,
+      "Poor_Recall": 53.02,
+      "Moderate_Recall": 69.69,
+      "Satisfactory_Recall": 64.31,
+      "Good_Recall": 46.09
+    },
+    "confusion_matrix": [
+      [
+        6,
+        108,
+        13,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        921,
+        649,
+        42,
+        0,
+        0
+      ],
+      [
+        0,
+        285,
+        3054,
+        708,
+        70,
+        7
+      ],
+      [
+        0,
+        0,
+        586,
+        1503,
+        381,
+        46
+      ],
+      [
+        0,
+        0,
+        41,
+        488,
+        1197,
+        377
+      ],
+      [
+        0,
+        0,
+        5,
+        14,
+        203,
+        604
+      ]
+    ]
+  },
+  "evaluation_benchmark_2023_nov_dec": {
+    "candidate_metrics": {
+      "MAE": 36.49,
+      "RMSE": 50.62,
+      "R2": 0.4329,
+      "Accuracy": 66.03,
+      "Balanced_Acc": 38.4,
+      "Macro_F1": 0.3206,
+      "Severe_Recall": 82.04,
+      "VeryPoor_Recall": 65.22,
+      "Poor_Recall": 40.91,
+      "Moderate_Recall": 3.85,
+      "Satisfactory_Recall": 0.0,
+      "Good_Recall": 0.0,
+      "Severe_Precision": 63.7,
+      "Severe_True_Count": 646,
+      "Severe_Pred_Count": 832
+    },
+    "persistence_metrics": {
+      "MAE": 39.94,
+      "RMSE": 56.39,
+      "R2": 0.2962,
+      "Accuracy": 63.49,
+      "Balanced_Acc": 56.27,
+      "Macro_F1": 0.469,
+      "Severe_Recall": 65.94,
+      "VeryPoor_Recall": 68.04,
+      "Poor_Recall": 46.1,
+      "Moderate_Recall": 34.62,
+      "Satisfactory_Recall": 66.67,
+      "Good_Recall": 0.0
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        19,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        1,
+        126,
+        136,
+        45
+      ],
+      [
+        0,
+        0,
+        0,
+        94,
+        647,
+        251
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        110,
+        530
+      ]
+    ]
+  }
+}

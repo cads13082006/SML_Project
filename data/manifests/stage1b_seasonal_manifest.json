@@ -1,0 +1,527 @@
+{
+  "stage": "Stage 1B Seasonal Validation",
+  "timestamp": "2026-11-15T13:38:02.161620",
+  "windows": [
+    [
+      "Monsoon",
+      "2023-07-01",
+      "2023-07-07"
+    ],
+    [
+      "Post-Monsoon",
+      "2023-10-01",
+      "2023-10-07"
+    ]
+  ],
+  "sentinel5p": {
+    "dataset": "Sentinel-5P TROPOMI NO2 (Seasonal)",
+    "granules_processed": 16,
+    "total_transferred_bytes": 289146275,
+    "peak_temp_buffer_bytes": 18385712,
+    "permanent_storage_bytes": 189555,
+    "total_delhi_pixels": 1206,
+    "total_valid_qa_pixels": 1150
+  },
+  "modis": {
+    "dataset": "MODIS MAIAC AOD (Seasonal)",
+    "tiles_processed": 14,
+    "total_transferred_bytes": 149607865,
+    "peak_temp_buffer_bytes": 13861839,
+    "permanent_storage_bytes": 840326,
+    "total_pixel_passes": 143336,
+    "valid_clear_sky_pixels": 39632,
+    "cloud_screened_pixels": 45293
+  },
+  "sentinel5p_granules": [
+    {
+      "season": "Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20230701T071006_20230701T085136_29608_03_020500_20230702T225951.nc",
+      "date": "2023-07-01",
+      "time_utc": "2023-07-01T07:31:41.000Z",
+      "orbit": 29608,
+      "transferred_bytes": 16848188,
+      "permanent_parquet_bytes": 13852,
+      "delhi_pixels": 128,
+      "valid_qa_050_pixels": 128,
+      "stream_sha256": "28012179b9e6607e42d606ec5ba0633d9956cb75f5d1914147ff98359efecc29"
+    },
+    {
+      "season": "Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20230702T065102_20230702T083232_29622_03_020500_20230703T224907.nc",
+      "date": "2023-07-02",
+      "time_utc": "2023-07-02T07:12:36.000Z",
+      "orbit": 29622,
+      "transferred_bytes": 18350041,
+      "permanent_parquet_bytes": 12751,
+      "delhi_pixels": 85,
+      "valid_qa_050_pixels": 85,
+      "stream_sha256": "f82bc3359fe41226274202600a8b40f74769e43a2bf72fc51cbb3e16f97e6fad"
+    },
+    {
+      "season": "Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20230703T063157_20230703T081327_29636_03_020500_20230704T222740.nc",
+      "date": "2023-07-03",
+      "time_utc": "2023-07-03T06:53:32.000Z",
+      "orbit": 29636,
+      "transferred_bytes": 18374957,
+      "permanent_parquet_bytes": 11632,
+      "delhi_pixels": 46,
+      "valid_qa_050_pixels": 46,
+      "stream_sha256": "2655129b921bb23121bcbb69af64a0314e10a87341a34542b8e42acd8d5ce1de"
+    },
+    {
+      "season": "Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20230704T061253_20230704T075422_29650_03_020500_20230705T221357.nc",
+      "date": "2023-07-04",
+      "time_utc": "2023-07-04T06:34:27.000Z",
+      "orbit": 29650,
+      "transferred_bytes": 18385712,
+      "permanent_parquet_bytes": 636,
+      "delhi_pixels": 0,
+      "valid_qa_050_pixels": 0,
+      "stream_sha256": "2d43bf13c743e9dd07a5808dcc07548fb799c7cf0aec8e85cb1691ee038bc895"
+    },
+    {
+      "season": "Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20230704T075422_20230704T093552_29651_03_020500_20230705T235029.nc",
+      "date": "2023-07-04",
+      "time_utc": "2023-07-04T08:15:57.000Z",
+      "orbit": 29651,
+      "transferred_bytes": 18363593,
+      "permanent_parquet_bytes": 11641,
+      "delhi_pixels": 46,
+      "valid_qa_050_pixels": 1,
+      "stream_sha256": "c9901df7da56b3f26059cbeb5ad96e2e6d68f1266b5982eef31369d4cc1de444"
+    },
+    {
+      "season": "Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20230705T073518_20230705T091647_29665_03_020500_20230706T233357.nc",
+      "date": "2023-07-05",
+      "time_utc": "2023-07-05T07:56:52.000Z",
+      "orbit": 29665,
+      "transferred_bytes": 18354158,
+      "permanent_parquet_bytes": 12790,
+      "delhi_pixels": 85,
+      "valid_qa_050_pixels": 74,
+      "stream_sha256": "20f5cdbdf313040bf1d5c8e70def18c7057870109838083715f7c7b029d4a707"
+    },
+    {
+      "season": "Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20230706T071613_20230706T085743_29679_03_020500_20230707T231505.nc",
+      "date": "2023-07-06",
+      "time_utc": "2023-07-06T07:37:48.000Z",
+      "orbit": 29679,
+      "transferred_bytes": 18335742,
+      "permanent_parquet_bytes": 13827,
+      "delhi_pixels": 127,
+      "valid_qa_050_pixels": 127,
+      "stream_sha256": "e033396cb604772b71128c77a6c83dbf303dfe6a605a95ca5576f89742710788"
+    },
+    {
+      "season": "Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20230707T065708_20230707T083837_29693_03_020500_20230708T225212.nc",
+      "date": "2023-07-07",
+      "time_utc": "2023-07-07T07:18:41.000Z",
+      "orbit": 29693,
+      "transferred_bytes": 18350912,
+      "permanent_parquet_bytes": 13295,
+      "delhi_pixels": 105,
+      "valid_qa_050_pixels": 105,
+      "stream_sha256": "c2b13be36340e2c41fe938c68935edb73425c8bbc0b9060c7dfff3f9986fc378"
+    },
+    {
+      "season": "Post-Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20231001T063559_20231001T081729_30913_03_020500_20231002T225642.nc",
+      "date": "2023-10-01",
+      "time_utc": "2023-10-01T06:57:33.000Z",
+      "orbit": 30913,
+      "transferred_bytes": 16854936,
+      "permanent_parquet_bytes": 12379,
+      "delhi_pixels": 70,
+      "valid_qa_050_pixels": 70,
+      "stream_sha256": "5112a83f92e5614615c7dc0344b8374c950a55e9bd3736d907a1babf2c707865"
+    },
+    {
+      "season": "Post-Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20231002T061651_20231002T075820_30927_03_020500_20231003T224517.nc",
+      "date": "2023-10-02",
+      "time_utc": "2023-10-02T06:38:25.000Z",
+      "orbit": 30927,
+      "transferred_bytes": 18378705,
+      "permanent_parquet_bytes": 11398,
+      "delhi_pixels": 37,
+      "valid_qa_050_pixels": 37,
+      "stream_sha256": "4c052322945ba76f0feaab9f0445fb84aeb6383bd172213cce0564eb228cfffd"
+    },
+    {
+      "season": "Post-Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20231002T075820_20231002T093950_30928_03_020500_20231004T001051.nc",
+      "date": "2023-10-02",
+      "time_utc": "2023-10-02T08:19:54.000Z",
+      "orbit": 30928,
+      "transferred_bytes": 16817881,
+      "permanent_parquet_bytes": 11864,
+      "delhi_pixels": 55,
+      "valid_qa_050_pixels": 55,
+      "stream_sha256": "6956a724b496e4056c60b3420a32125cb294bb78500147e00c330189a45b0847"
+    },
+    {
+      "season": "Post-Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20231003T073912_20231003T092042_30942_03_020500_20231004T235824.nc",
+      "date": "2023-10-03",
+      "time_utc": "2023-10-03T08:00:46.000Z",
+      "orbit": 30942,
+      "transferred_bytes": 18345906,
+      "permanent_parquet_bytes": 11858,
+      "delhi_pixels": 55,
+      "valid_qa_050_pixels": 55,
+      "stream_sha256": "3ad3186ed951d68d7c92b13c089620c04d2bddfbbf406474bdf0d67c643f7644"
+    },
+    {
+      "season": "Post-Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20231004T072004_20231004T090133_30956_03_020500_20231005T234040.nc",
+      "date": "2023-10-04",
+      "time_utc": "2023-10-04T07:41:38.000Z",
+      "orbit": 30956,
+      "transferred_bytes": 18336546,
+      "permanent_parquet_bytes": 13241,
+      "delhi_pixels": 104,
+      "valid_qa_050_pixels": 104,
+      "stream_sha256": "3762fb6042e92d86706b0626a2f6387be63f8b557f6f070bc9d6f59a15a2f860"
+    },
+    {
+      "season": "Post-Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20231005T070055_20231005T084225_30970_03_020500_20231006T231803.nc",
+      "date": "2023-10-05",
+      "time_utc": "2023-10-05T07:22:30.000Z",
+      "orbit": 30970,
+      "transferred_bytes": 18342810,
+      "permanent_parquet_bytes": 13938,
+      "delhi_pixels": 130,
+      "valid_qa_050_pixels": 130,
+      "stream_sha256": "b7658e839488cf3a7fc0ea54463a5df8108b736618d9e896729aca67099b0f8a"
+    },
+    {
+      "season": "Post-Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20231006T064147_20231006T082316_30984_03_020500_20231007T230043.nc",
+      "date": "2023-10-06",
+      "time_utc": "2023-10-06T07:03:22.000Z",
+      "orbit": 30984,
+      "transferred_bytes": 18344803,
+      "permanent_parquet_bytes": 12812,
+      "delhi_pixels": 87,
+      "valid_qa_050_pixels": 87,
+      "stream_sha256": "fc7185fd83b3ce0bba648dbd35755dc5f74a87c39e033957212b0211a44857ec"
+    },
+    {
+      "season": "Post-Monsoon",
+      "granule_id": "S5P_OFFL_L2__NO2____20231007T062238_20231007T080408_30998_03_020500_20231008T224118.nc",
+      "date": "2023-10-07",
+      "time_utc": "2023-10-07T06:44:13.000Z",
+      "orbit": 30998,
+      "transferred_bytes": 18361385,
+      "permanent_parquet_bytes": 11641,
+      "delhi_pixels": 46,
+      "valid_qa_050_pixels": 46,
+      "stream_sha256": "2135cfe40f2ee0351a5593c53693a1c4ceb06c6f50222b5e3a6a223268537a60"
+    }
+  ],
+  "modis_tiles": [
+    {
+      "season": "Monsoon",
+      "date": "2023-07-01",
+      "doy": 182,
+      "granule_title": "_tmp_MCD19A2.A2023182.h24v06.061.2023189093713.hdf",
+      "transferred_bytes": 7376472,
+      "permanent_parquet_bytes": 50978,
+      "total_pixels": 12464,
+      "valid_aod_pixels": 12,
+      "cloud_screened_pixels": 6220,
+      "fill_pixels": 12452,
+      "raw_sha256": "9f432880cb90adaad652ac798df9af13925532f158c9d2099b6d284e97aa2cc4"
+    },
+    {
+      "season": "Monsoon",
+      "date": "2023-07-02",
+      "doy": 183,
+      "granule_title": "_tmp_MCD19A2.A2023183.h24v06.061.2023189204327.hdf",
+      "transferred_bytes": 10024736,
+      "permanent_parquet_bytes": 47259,
+      "total_pixels": 6232,
+      "valid_aod_pixels": 0,
+      "cloud_screened_pixels": 6232,
+      "fill_pixels": 6232,
+      "raw_sha256": "25bec2f9bbbec87dd4ce282a62e92d197abb6261170f08b33da243cf4011ed3b"
+    },
+    {
+      "season": "Monsoon",
+      "date": "2023-07-03",
+      "doy": 184,
+      "granule_title": "_tmp_MCD19A2.A2023184.h24v06.061.2023190142008.hdf",
+      "transferred_bytes": 8309662,
+      "permanent_parquet_bytes": 60074,
+      "total_pixels": 12464,
+      "valid_aod_pixels": 590,
+      "cloud_screened_pixels": 5642,
+      "fill_pixels": 11874,
+      "raw_sha256": "1acb7e6dd81b47077cf7712341bccf30e24ec2967a393cab40a6f834423b5513"
+    },
+    {
+      "season": "Monsoon",
+      "date": "2023-07-04",
+      "doy": 185,
+      "granule_title": "_tmp_MCD19A2.A2023185.h24v06.061.2023191063544.hdf",
+      "transferred_bytes": 10022606,
+      "permanent_parquet_bytes": 53639,
+      "total_pixels": 6232,
+      "valid_aod_pixels": 559,
+      "cloud_screened_pixels": 5673,
+      "fill_pixels": 5673,
+      "raw_sha256": "86d4fe61bda0152806464953c7c5a737e20d50e741071afd48162ccf7ee63888"
+    },
+    {
+      "season": "Monsoon",
+      "date": "2023-07-05",
+      "doy": 186,
+      "granule_title": "_tmp_MCD19A2.A2023186.h24v06.061.2023191191032.hdf",
+      "transferred_bytes": 8425948,
+      "permanent_parquet_bytes": 49642,
+      "total_pixels": 12464,
+      "valid_aod_pixels": 0,
+      "cloud_screened_pixels": 6232,
+      "fill_pixels": 12464,
+      "raw_sha256": "3c48a47313af991b1b1533496ceaa0a0028b080badf1c9e52695b357d2b328f7"
+    },
+    {
+      "season": "Monsoon",
+      "date": "2023-07-06",
+      "doy": 187,
+      "granule_title": "_tmp_MCD19A2.A2023187.h24v06.061.2023192012317.hdf",
+      "transferred_bytes": 7436804,
+      "permanent_parquet_bytes": 49382,
+      "total_pixels": 12464,
+      "valid_aod_pixels": 0,
+      "cloud_screened_pixels": 6232,
+      "fill_pixels": 12464,
+      "raw_sha256": "5cd244990aa36d6298b7be1119a1a8370580b800361c7117b7021577ca67bb8d"
+    },
+    {
+      "season": "Monsoon",
+      "date": "2023-07-07",
+      "doy": 188,
+      "granule_title": "_tmp_MCD19A2.A2023188.h24v06.061.2023192220300.hdf",
+      "transferred_bytes": 8151725,
+      "permanent_parquet_bytes": 48995,
+      "total_pixels": 9348,
+      "valid_aod_pixels": 0,
+      "cloud_screened_pixels": 6232,
+      "fill_pixels": 9348,
+      "raw_sha256": "c3322693ce3f0bd5b0a389b442dc98c808a7ff3d17e5f55740d25d9a46da63b1"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-01",
+      "doy": 274,
+      "granule_title": "_tmp_MCD19A2.A2023274.h24v06.061.2023275163613.hdf",
+      "transferred_bytes": 13676281,
+      "permanent_parquet_bytes": 70028,
+      "total_pixels": 9348,
+      "valid_aod_pixels": 4008,
+      "cloud_screened_pixels": 2224,
+      "fill_pixels": 5340,
+      "raw_sha256": "32f8378f1e5171d4d797879f494be37340cbcb463a25245111be2f5adf4ebafe"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-02",
+      "doy": 275,
+      "granule_title": "_tmp_MCD19A2.A2023275.h24v06.061.2023276162323.hdf",
+      "transferred_bytes": 12657458,
+      "permanent_parquet_bytes": 69989,
+      "total_pixels": 12464,
+      "valid_aod_pixels": 6229,
+      "cloud_screened_pixels": 3,
+      "fill_pixels": 6235,
+      "raw_sha256": "e9dfa75deedf09168a49309df817d7808bf8d8f257e9138172b9e0e7e24ab15b"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-03",
+      "doy": 276,
+      "granule_title": "_tmp_MCD19A2.A2023276.h24v06.061.2023278175605.hdf",
+      "transferred_bytes": 12534710,
+      "permanent_parquet_bytes": 69294,
+      "total_pixels": 12464,
+      "valid_aod_pixels": 6171,
+      "cloud_screened_pixels": 61,
+      "fill_pixels": 6293,
+      "raw_sha256": "0d0f5aed10148a2ca95a4c4da94e45173a9c29b7bbb4dc7ffa61e8f06573406f"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-04",
+      "doy": 277,
+      "granule_title": "_tmp_MCD19A2.A2023277.h24v06.061.2023278210403.hdf",
+      "transferred_bytes": 13861839,
+      "permanent_parquet_bytes": 68028,
+      "total_pixels": 6232,
+      "valid_aod_pixels": 6194,
+      "cloud_screened_pixels": 38,
+      "fill_pixels": 38,
+      "raw_sha256": "87147896ecf7610a69f06d06160d8817924e566331660cd35f5e4ad32fa478a8"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-05",
+      "doy": 278,
+      "granule_title": "_tmp_MCD19A2.A2023278.h24v06.061.2023279165841.hdf",
+      "transferred_bytes": 11768569,
+      "permanent_parquet_bytes": 68293,
+      "total_pixels": 12464,
+      "valid_aod_pixels": 6213,
+      "cloud_screened_pixels": 19,
+      "fill_pixels": 6251,
+      "raw_sha256": "22862b65877a864b6233ded248c3c91b3650422c915b4a793482cc33b17de124"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-06",
+      "doy": 279,
+      "granule_title": "_tmp_MCD19A2.A2023279.h24v06.061.2023283144646.hdf",
+      "transferred_bytes": 13188071,
+      "permanent_parquet_bytes": 69827,
+      "total_pixels": 6232,
+      "valid_aod_pixels": 6095,
+      "cloud_screened_pixels": 137,
+      "fill_pixels": 137,
+      "raw_sha256": "5e31294da217b07dff4400a9dd5ba87a464c4a77cde4f7fcf523a86d9d6d58f1"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-07",
+      "doy": 280,
+      "granule_title": "_tmp_MCD19A2.A2023280.h24v06.061.2023283151808.hdf",
+      "transferred_bytes": 12172984,
+      "permanent_parquet_bytes": 64898,
+      "total_pixels": 12464,
+      "valid_aod_pixels": 3561,
+      "cloud_screened_pixels": 348,
+      "fill_pixels": 8903,
+      "raw_sha256": "b2a6d8f7660e9cd58f8605c7d39cf01856a6674f8520d55377585ac84ba1718f"
+    }
+  ],
+  "merra2_files": [
+    {
+      "season": "Monsoon",
+      "date": "2023-07-01",
+      "filename": "MERRA2_delhi_authentic_20230701.nc",
+      "status": "ALREADY_EXISTS",
+      "size_bytes": 23065,
+      "sha256": "b12afe0e5046627c07ec36bb0f30aa53c93ee16b66b1cddc6949fc0774185da5"
+    },
+    {
+      "season": "Monsoon",
+      "date": "2023-07-02",
+      "filename": "MERRA2_delhi_authentic_20230702.nc",
+      "status": "DOWNLOADED",
+      "size_bytes": 23065,
+      "sha256": "063e0e0c0153378bdf653c76b31fea317ee3ce131d9ec66c8c1e4cc47f859d9e"
+    },
+    {
+      "season": "Monsoon",
+      "date": "2023-07-03",
+      "filename": "MERRA2_delhi_authentic_20230703.nc",
+      "status": "DOWNLOADED",
+      "size_bytes": 23065,
+      "sha256": "199772ca64f8b56c07fb1b744cd4c0155020cd4a8f98d9a254ae98c3f55454ae"
+    },
+    {
+      "season": "Monsoon",
+      "date": "2023-07-04",
+      "filename": "MERRA2_delhi_authentic_20230704.nc",
+      "status": "DOWNLOADED",
+      "size_bytes": 23065,
+      "sha256": "f3445e07c034847cf9c23bd2a6c2a3e7643e5fd628596ebdedd293fed86c6b63"
+    },
+    {
+      "season": "Monsoon",
+      "date": "2023-07-05",
+      "filename": "MERRA2_delhi_authentic_20230705.nc",
+      "status": "DOWNLOADED",
+      "size_bytes": 23065,
+      "sha256": "bad0e6061adda05bd01e74335019f799a8d09b2b25bbecd91c53d9a5e3ab91ed"
+    },
+    {
+      "season": "Monsoon",
+      "date": "2023-07-06",
+      "filename": "MERRA2_delhi_authentic_20230706.nc",
+      "status": "DOWNLOADED",
+      "size_bytes": 23065,
+      "sha256": "bd799c1b19dfd8a110ccf361dd4dd8fd9e449fb277608863589da5677f2115fd"
+    },
+    {
+      "season": "Monsoon",
+      "date": "2023-07-07",
+      "filename": "MERRA2_delhi_authentic_20230707.nc",
+      "status": "DOWNLOADED",
+      "size_bytes": 23065,
+      "sha256": "6c0dd4e67fbf3681982566d725b16f44bbad0216fe26bd391bfd8855db9a8219"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-01",
+      "filename": "MERRA2_delhi_authentic_20231001.nc",
+      "status": "DOWNLOADED",
+      "size_bytes": 23065,
+      "sha256": "bccdec966ae03b4eb0121c2716f90c9611764261861b6304dc9d4495fc1ffbfd"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-02",
+      "filename": "MERRA2_delhi_authentic_20231002.nc",
+      "status": "DOWNLOADED",
+      "size_bytes": 23065,
+      "sha256": "988734dfdb69d89d7061acf4c93e30d6ae633dfe50f8e454a1cf305c0193ff27"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-03",
+      "filename": "MERRA2_delhi_authentic_20231003.nc",
+      "status": "DOWNLOADED",
+      "size_bytes": 23065,
+      "sha256": "9c7379b86a41c90bbb5192b4c89fae831377d0755785206089c42cce88101c90"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-04",
+      "filename": "MERRA2_delhi_authentic_20231004.nc",
+      "status": "DOWNLOADED",
+      "size_bytes": 23065,
+      "sha256": "9a82008aa16707aa65f19ac8e4968a61356b45a078e04ac58bde5541a8bf3ce4"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-05",
+      "filename": "MERRA2_delhi_authentic_20231005.nc",
+      "status": "DOWNLOADED",
+      "size_bytes": 23065,
+      "sha256": "e620d5e63dadfa66f1ce94e6dd0e20a6c5e89ca3a3e2c4b59bd58e5cc8e3a06e"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-06",
+      "filename": "MERRA2_delhi_authentic_20231006.nc",
+      "status": "DOWNLOADED",
+      "size_bytes": 23065,
+      "sha256": "6b570988eaffbdcd297d198938aae4d4b0973fc75af7fda400015e3900516e3e"
+    },
+    {
+      "season": "Post-Monsoon",
+      "date": "2023-10-07",
+      "filename": "MERRA2_delhi_authentic_20231007.nc",
+      "status": "DOWNLOADED",
+      "size_bytes": 23065,
+      "sha256": "db9388d343fab17f4a89a03da95464a032925ffca0696a113009bf37202bb575"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+candidate_id,candidate_name,overall_accuracy,balanced_accuracy,macro_f1,good_recall,satisfactory_recall,moderate_recall,poor_recall,very_poor_recall,severe_recall,severe_precision
+Candidate_A_OptionA_Baseline,Option A Production ExtraTrees Baseline (Verified),69.0076,59.3441,0.6017,21.22,61.62,83.83,40.56,65.13,83.7,64.59
+Candidate_B_ET_Physics,ExtraTrees + Physical Interaction Features,68.983,59.207,0.6013,20.93,61.14,83.98,40.28,65.56,83.35,64.95
+Candidate_C_ET_Phys_IDW,ExtraTrees + Physics + Fold-Isolated IDW Prior,68.983,59.2684,0.6015,20.93,61.53,83.75,40.28,65.77,83.35,64.78
+Candidate_D_HistGB_Phys_IDW,HistGradientBoosting + Physics + IDW Prior,65.8281,57.7249,0.5881,29.65,56.07,78.21,44.06,67.04,71.33,69.02
+Candidate_E_Stacking_Ensemble,Stacking Blend: ExtraTrees + HistGB (Physics + IDW),67.844,59.3449,0.6055,27.91,58.1,80.93,43.83,68.2,77.11,69.48

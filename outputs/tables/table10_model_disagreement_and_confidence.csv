@@ -1,0 +1,5 @@
+date,benchmark_regime,grid_cells_evaluated,mean_rf_confidence,median_rf_confidence,p25_confidence,p75_confidence,low_confidence_pct_under_50,high_confidence_pct_over_80,rf_hgb_spatial_agreement_pct
+2023-01-15,Winter Severe Smog Episode,3116,0.5626,0.5571,0.5107,0.6067,19.09,0.0,74.29
+2023-04-15,Pre-Monsoon Dust Event,3116,0.6325,0.6407,0.5395,0.7218,13.0,4.56,86.84
+2023-07-15,Monsoon Clean Washout,3116,0.5722,0.5555,0.5112,0.6289,19.54,0.9,98.72
+2023-11-05,Post-Monsoon Stubble Burning Peak,3116,0.9185,0.932,0.897,0.9622,0.0,93.77,99.45

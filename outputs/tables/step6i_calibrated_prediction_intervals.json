@@ -1,0 +1,27 @@
+{
+  "calibration_source": "2020-2021 Development Validation Set (N=22,517)",
+  "evaluation_target": "2022 Held-Out Temporal Test Set (N=11,219)",
+  "rmse_naive": {
+    "width_aqi": 48.94,
+    "test_coverage_pct": 74.61,
+    "interpretation": "Point-error standard deviation. Not a nominal prediction interval."
+  },
+  "calibrated_intervals": {
+    "nominal_70_pct": {
+      "half_width_aqi": 33.37,
+      "empirical_test_coverage_pct": 59.46
+    },
+    "nominal_80_pct": {
+      "half_width_aqi": 42.93,
+      "empirical_test_coverage_pct": 69.63
+    },
+    "nominal_90_pct": {
+      "half_width_aqi": 59.07,
+      "empirical_test_coverage_pct": 81.48
+    },
+    "nominal_95_pct": {
+      "half_width_aqi": 76.44,
+      "empirical_test_coverage_pct": 89.52
+    }
+  }
+}

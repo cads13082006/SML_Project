@@ -1,0 +1,291 @@
+{
+  "model_name": "CPCB_NextDay_Hybrid_Forecaster",
+  "version": "v1.0-hybrid-ridge-hgb",
+  "created_at": "2026-11-17T22:30:00",
+  "target_definition": "CAAQMS 24-Hour Calendar-Day Mean AQI",
+  "data_splits": {
+    "train": "2023-01-01 to 2023-09-30 (8,386 pairs)",
+    "val": "2023-10-01 to 2023-10-31 (950 pairs)",
+    "test": "2023-11-01 to 2023-12-30 (1,975 pairs)"
+  },
+  "features_count": 26,
+  "features_list": [
+    "aqi_diff_1",
+    "aqi_diff_2",
+    "aqi_roll_mean_3d",
+    "aqi_roll_mean_7d",
+    "aqi_roll_std_7d",
+    "delhi_net_mean_aqi",
+    "station_dev_net",
+    "merra2_pblh_daily_mean",
+    "merra2_wind_speed_daily_mean",
+    "ventilation_index_daily",
+    "fcst_pblh_tp1",
+    "fcst_wind_tp1",
+    "fcst_vent_tp1",
+    "fcst_t2m_tp1",
+    "delta_pblh",
+    "delta_wind",
+    "delta_vent",
+    "vent_ratio",
+    "sin_doy",
+    "cos_doy",
+    "sin_month",
+    "cos_month",
+    "day_of_week",
+    "is_weekend",
+    "latitude",
+    "longitude"
+  ],
+  "test_metrics": {
+    "Persistence_Baseline": {
+      "mae": 39.94,
+      "rmse": 56.39,
+      "r2": 0.2962,
+      "accuracy": 63.49,
+      "balanced_accuracy": 56.27,
+      "macro_f1": 0.5628,
+      "severe_recall": 65.94,
+      "severe_detected": 426,
+      "severe_total": 646,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          9,
+          10,
+          1,
+          5
+        ],
+        [
+          0,
+          0,
+          13,
+          142,
+          119,
+          34
+        ],
+        [
+          0,
+          0,
+          3,
+          145,
+          675,
+          169
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          205,
+          426
+        ]
+      ]
+    },
+    "Ridge_Delta_Model": {
+      "mae": 43.2,
+      "rmse": 55.0,
+      "r2": 0.3304,
+      "accuracy": 57.37,
+      "balanced_accuracy": 33.57,
+      "macro_f1": 0.3309,
+      "severe_recall": 21.21,
+      "severe_detected": 137,
+      "severe_total": 646,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          18,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          173,
+          122,
+          12
+        ],
+        [
+          0,
+          0,
+          0,
+          149,
+          821,
+          22
+        ],
+        [
+          0,
+          0,
+          0,
+          19,
+          490,
+          137
+        ]
+      ]
+    },
+    "HistGB_Delta_Model": {
+      "mae": 38.76,
+      "rmse": 52.66,
+      "r2": 0.3863,
+      "accuracy": 63.29,
+      "balanced_accuracy": 50.43,
+      "macro_f1": 0.5398,
+      "severe_recall": 59.91,
+      "severe_detected": 387,
+      "severe_total": 646,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9,
+          11,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          10,
+          171,
+          99,
+          28
+        ],
+        [
+          0,
+          0,
+          1,
+          177,
+          682,
+          132
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          244,
+          387
+        ]
+      ]
+    },
+    "Hybrid_Ensemble_Forecaster": {
+      "mae": 39.3,
+      "rmse": 52.21,
+      "r2": 0.3966,
+      "accuracy": 62.48,
+      "balanced_accuracy": 45.57,
+      "macro_f1": 0.504,
+      "severe_recall": 44.74,
+      "severe_detected": 289,
+      "severe_total": 646,
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          16,
+          4,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          177,
+          110,
+          20
+        ],
+        [
+          0,
+          0,
+          0,
+          159,
+          763,
+          70
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          342,
+          289
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "Trained on a single calendar year (2023); multi-year interannual climate trends (e.g., El Nino/La Nina) are not captured.",
+    "Assumes accurate 24-hr advance meteorological boundary conditions (NWP/reanalysis).",
+    "Cannot predict sudden unmodeled industrial accidents or local fireworks events not reflected in regional trends."
+  ]
+}

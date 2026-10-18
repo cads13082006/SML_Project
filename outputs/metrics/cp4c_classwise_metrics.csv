@@ -1,0 +1,43 @@
+protocol,model_name,category,precision,recall,f1_score,support
+Protocol_B_Spatial_Block,Random_Forest,Good,0.2801,0.3517,0.3119,344
+Protocol_B_Spatial_Block,Random_Forest,Satisfactory,0.5363,0.6177,0.5741,2069
+Protocol_B_Spatial_Block,Random_Forest,Moderate,0.7563,0.6384,0.6924,5232
+Protocol_B_Spatial_Block,Random_Forest,Poor,0.4533,0.5233,0.4858,1800
+Protocol_B_Spatial_Block,Random_Forest,Very Poor,0.6858,0.6746,0.6802,1893
+Protocol_B_Spatial_Block,Random_Forest,Severe,0.6647,0.7931,0.7232,865
+Protocol_B_Spatial_Block,HistGradientBoosting,Good,0.2997,0.3372,0.3174,344
+Protocol_B_Spatial_Block,HistGradientBoosting,Satisfactory,0.5415,0.6119,0.5745,2069
+Protocol_B_Spatial_Block,HistGradientBoosting,Moderate,0.7536,0.6594,0.7034,5232
+Protocol_B_Spatial_Block,HistGradientBoosting,Poor,0.4654,0.5111,0.4872,1800
+Protocol_B_Spatial_Block,HistGradientBoosting,Very Poor,0.6814,0.6746,0.678,1893
+Protocol_B_Spatial_Block,HistGradientBoosting,Severe,0.6387,0.7746,0.7001,865
+Protocol_A_Station_Grouped_5Fold,Random_Forest,Good,0.2935,0.407,0.341,344
+Protocol_A_Station_Grouped_5Fold,Random_Forest,Satisfactory,0.5534,0.6564,0.6005,2069
+Protocol_A_Station_Grouped_5Fold,Random_Forest,Moderate,0.7896,0.6644,0.7216,5232
+Protocol_A_Station_Grouped_5Fold,Random_Forest,Poor,0.4957,0.5728,0.5314,1800
+Protocol_A_Station_Grouped_5Fold,Random_Forest,Very Poor,0.7135,0.6894,0.7012,1893
+Protocol_A_Station_Grouped_5Fold,Random_Forest,Severe,0.7066,0.785,0.7437,865
+Protocol_C_Buffered_5km,Random_Forest,Good,0.2746,0.3488,0.3073,344
+Protocol_C_Buffered_5km,Random_Forest,Satisfactory,0.5426,0.6365,0.5859,2069
+Protocol_C_Buffered_5km,Random_Forest,Moderate,0.7601,0.6414,0.6958,5232
+Protocol_C_Buffered_5km,Random_Forest,Poor,0.4541,0.5244,0.4867,1800
+Protocol_C_Buffered_5km,Random_Forest,Very Poor,0.6799,0.6809,0.6804,1893
+Protocol_C_Buffered_5km,Random_Forest,Severe,0.6744,0.7399,0.7056,865
+Protocol_C_Buffered_5km,HistGradientBoosting,Good,0.3176,0.2355,0.2705,344
+Protocol_C_Buffered_5km,HistGradientBoosting,Satisfactory,0.5602,0.5708,0.5655,2069
+Protocol_C_Buffered_5km,HistGradientBoosting,Moderate,0.7248,0.7089,0.7168,5232
+Protocol_C_Buffered_5km,HistGradientBoosting,Poor,0.4448,0.45,0.4474,1800
+Protocol_C_Buffered_5km,HistGradientBoosting,Very Poor,0.6315,0.7026,0.6652,1893
+Protocol_C_Buffered_5km,HistGradientBoosting,Severe,0.6721,0.6185,0.6442,865
+Protocol_C_Buffered_10km,Random_Forest,Good,0.3118,0.3227,0.3171,344
+Protocol_C_Buffered_10km,Random_Forest,Satisfactory,0.517,0.7115,0.5989,2069
+Protocol_C_Buffered_10km,Random_Forest,Moderate,0.7529,0.6294,0.6856,5232
+Protocol_C_Buffered_10km,Random_Forest,Poor,0.4715,0.4878,0.4795,1800
+Protocol_C_Buffered_10km,Random_Forest,Very Poor,0.6595,0.6672,0.6633,1893
+Protocol_C_Buffered_10km,Random_Forest,Severe,0.6572,0.6451,0.6511,865
+Protocol_C_Buffered_10km,HistGradientBoosting,Good,0.3602,0.2209,0.2739,344
+Protocol_C_Buffered_10km,HistGradientBoosting,Satisfactory,0.4974,0.6452,0.5618,2069
+Protocol_C_Buffered_10km,HistGradientBoosting,Moderate,0.6858,0.6883,0.687,5232
+Protocol_C_Buffered_10km,HistGradientBoosting,Poor,0.4414,0.3517,0.3915,1800
+Protocol_C_Buffered_10km,HistGradientBoosting,Very Poor,0.6114,0.6424,0.6265,1893
+Protocol_C_Buffered_10km,HistGradientBoosting,Severe,0.6546,0.4798,0.5537,865

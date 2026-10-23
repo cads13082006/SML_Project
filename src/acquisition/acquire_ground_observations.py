@@ -25,6 +25,7 @@ STATION_METADATA = {
     'DTU Delhi CPCB': {'lat': 28.7501, 'lon': 77.1113, 'type': 'Institutional/Suburban'},
     'Dr. Karni Singh Shooting Range Delhi DPCC': {'lat': 28.4986, 'lon': 77.2648, 'type': 'Recreation/Green'},
     'Dwarka-Sector 8 Delhi DPCC': {'lat': 28.5710, 'lon': 77.0719, 'type': 'Residential/Suburban'},
+    'Dwarka-Sector 8 Delhi DPCC ': {'lat': 28.5710, 'lon': 77.0719, 'type': 'Residential/Suburban'},
     'IGI Airport (T3) Delhi IMD': {'lat': 28.5628, 'lon': 77.1180, 'type': 'Airport/Transport'},
     'IHBAS Dilshad Garden Delhi CPCB': {'lat': 28.6811, 'lon': 77.3153, 'type': 'Institutional/Hospital'},
     'ITO Delhi CPCB': {'lat': 28.6286, 'lon': 77.2410, 'type': 'Major Traffic Intersection'},
@@ -71,15 +72,9 @@ def classify_naqi(aqi_val):
     else:
         return "Severe"
 
-def acquire_ground_observations(force_redownload: bool = False):
+def acquire_ground_observations():
     GROUND_OBS_DIR.mkdir(parents=True, exist_ok=True)
     target_csv = GROUND_OBS_DIR / "cpcb_delhi_ground_stations_2023.csv"
-
-    if target_csv.exists() and not force_redownload and target_csv.stat().st_size > 1000000:
-        print(f"CPCB ground observations already present: {target_csv}")
-        df = pd.read_csv(target_csv)
-        print(f"Verified {len(df)} records across {df['Station Name'].nunique()} stations.")
-        return target_csv
 
     url = "https://raw.githubusercontent.com/Vonter/india-cpcb-aqi/main/data/cpcb-aqi.csv.gz"
     print(f"Downloading CPCB CAAQMS repository archive from: {url}")

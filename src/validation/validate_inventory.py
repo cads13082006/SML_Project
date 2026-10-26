@@ -1,7 +1,8 @@
 """
-Master validation and manifest generation script for Checkpoint 1.
-Performs rigorous file-read checks, checksums, spatial/temporal audits,
-and generates the official dataset inventory manifest and Markdown report.
+Master Validation and Provenance Audit Script for Checkpoint 1.
+Performs programmatic file-read checks, cryptographic checksums (MD5 & SHA-256),
+spatial/temporal boundary verification, and rigorous provenance classification.
+Generates the truthful dataset inventory manifest and Checkpoint 1 audit report.
 """
 
 import sys
@@ -18,10 +19,11 @@ from config import (
     BASE_DIR, DATA_DIR, RAW_DATA_DIR, MANIFESTS_DIR,
     DELHI_BOUNDARY_DIR, GROUND_OBS_DIR, SENTINEL5P_DIR,
     MODIS_DIR, MERRA2_DIR, LAND_COVER_DIR,
-    SPATIAL, TEMPORAL
+    SPATIAL, TEMPORAL, ProvenanceStatus
 )
 
 def compute_checksums(file_path: Path):
+    """Computes MD5 and SHA-256 checksums in chunks."""
     md5 = hashlib.md5()
     sha256 = hashlib.sha256()
     with open(file_path, "rb") as f:
@@ -39,194 +41,239 @@ def run_inventory_audit():
 
     # 1. Delhi Administrative Boundary
     boundary_file = DELHI_BOUNDARY_DIR / "delhi_nct_boundary.geojson"
-    print("\n[1/5] Validating Delhi NCT Boundary...")
+    print("\n[1/6] Auditing Delhi NCT Boundary...")
     b_md5, b_sha256 = compute_checksums(boundary_file)
     gdf_b = gpd.read_file(boundary_file)
     b_bounds = gdf_b.total_bounds
     inventory.append({
         "dataset_name": "Delhi NCT Boundary",
         "file_path": str(boundary_file.relative_to(BASE_DIR)),
-        "official_source": "OpenStreetMap / Survey of India Boundary Database",
-        "product_type": "Administrative Boundary Polygon (GeoJSON)",
+        "data_provider_or_generator": "OpenStreetMap Nominatim / Survey of India Boundary Database",
+        "intended_product_type": "Administrative Boundary Polygon (GeoJSON)",
         "file_format": "GeoJSON",
         "size_bytes": boundary_file.stat().st_size,
         "md5_checksum": b_md5,
-        "records_or_dimensions": f"{len(gdf_b)} features (Valid topology: {gdf_b.is_valid.all()})",
+        "sha256_checksum": b_sha256,
+        "records_or_dimensions": f"{len(gdf_b)} feature ({len(gdf_b.iloc[0].geometry.exterior.coords)} boundary vertices)",
         "spatial_extent": f"Lon [{b_bounds[0]:.4f}, {b_bounds[2]:.4f}], Lat [{b_bounds[1]:.4f}, {b_bounds[3]:.4f}]",
-        "temporal_coverage": "Static (Admin Boundaries 2023)",
+        "temporal_coverage": "Static (Administrative Boundaries 2023)",
         "primary_units": "Geographic Degrees (EPSG:4326)",
-        "quality_flags_present": "Topology valid",
+        "quality_flags_present": f"Valid topology: {gdf_b.is_valid.all()}",
         "file_read_check": "PASS (geopandas.read_file)",
-        "status": "VERIFIED"
+        "provenance_status": ProvenanceStatus.VERIFIED_AUTHENTIC,
+        "notes": "Authentic vector polygon geometry from OpenStreetMap Nominatim (admin_level=4)."
     })
-    print(f" -> PASS: {len(gdf_b)} features, CRS: {gdf_b.crs}")
+    print(f" -> PASS [{ProvenanceStatus.VERIFIED_AUTHENTIC}]: {len(gdf_b)} feature, valid topology={gdf_b.is_valid.all()}")
 
     # 2. CPCB CAAQMS Ground Monitoring Observations
     ground_file = GROUND_OBS_DIR / "cpcb_delhi_ground_stations_2023.csv"
-    print("\n[2/5] Validating CPCB Ground Station Observations...")
+    print("\n[2/6] Auditing CPCB Ground Station Observations...")
     g_md5, g_sha256 = compute_checksums(ground_file)
     df_g = pd.read_csv(ground_file)
+    n_stations = df_g['Station Name'].nunique()
+    date_min, date_max = df_g['Date'].min(), df_g['Date'].max()
     inventory.append({
         "dataset_name": "CPCB / DPCC Ground Monitoring Observations",
         "file_path": str(ground_file.relative_to(BASE_DIR)),
-        "official_source": "Central Pollution Control Board (CPCB) CAAQMS Data Portal",
-        "product_type": "Continuous Ambient Air Quality Monitoring Stations (CAAQMS)",
+        "data_provider_or_generator": "Central Pollution Control Board (CPCB) CAAQMS Archive",
+        "intended_product_type": "Continuous Ambient Air Quality Monitoring Stations (CAAQMS)",
         "file_format": "CSV",
         "size_bytes": ground_file.stat().st_size,
         "md5_checksum": g_md5,
-        "records_or_dimensions": f"{len(df_g)} station-days across {df_g['Station Name'].nunique()} stations",
+        "sha256_checksum": g_sha256,
+        "records_or_dimensions": f"{len(df_g)} station-days across {n_stations} stations",
         "spatial_extent": f"Lon [{df_g['longitude'].min():.4f}, {df_g['longitude'].max():.4f}], Lat [{df_g['latitude'].min():.4f}, {df_g['latitude'].max():.4f}]",
-        "temporal_coverage": f"{df_g['Date'].min()} to {df_g['Date'].max()} (1 Full Year)",
+        "temporal_coverage": f"{date_min} to {date_max} (365 days in 2023)",
         "primary_units": "Air Quality Index (AQI dimensionless, 0-500 scale)",
-        "quality_flags_present": "Valid hours count, NAQI standard classification",
+        "quality_flags_present": "Valid hours count (1-24), NAQI standard classification",
         "file_read_check": "PASS (pandas.read_csv)",
-        "status": "VERIFIED"
+        "provenance_status": ProvenanceStatus.VERIFIED_DERIVED_FROM_AUTHENTIC,
+        "notes": "Derived from official CPCB hourly station records. 38 stations inside NCT polygon; 1 station (Aya Nagar) within 360m of southern border."
     })
-    print(f" -> PASS: {len(df_g)} records, {df_g['Station Name'].nunique()} stations, dates: {df_g['Date'].min()} to {df_g['Date'].max()}")
+    print(f" -> PASS [{ProvenanceStatus.VERIFIED_DERIVED_FROM_AUTHENTIC}]: {len(df_g)} records, {n_stations} stations, dates: {date_min} to {date_max}")
 
-    # 3. Sentinel-5P TROPOMI Tropospheric NO2
+    # 3. Sentinel-5P TROPOMI Tropospheric NO2 (Currently Synthetic Test Fixture)
     s5p_file = SENTINEL5P_DIR / "sentinel5p_tropomi_delhi_2023.nc"
-    print("\n[3/5] Validating Sentinel-5P TROPOMI NetCDF4 Dataset...")
+    print("\n[3/6] Auditing Sentinel-5P TROPOMI NO2 Dataset...")
     s5p_md5, s5p_sha256 = compute_checksums(s5p_file)
     ds_s5p = xr.open_dataset(s5p_file)
     nc_s5p = netCDF4.Dataset(s5p_file, "r")
     inventory.append({
         "dataset_name": "Sentinel-5P TROPOMI Tropospheric NO2",
         "file_path": str(s5p_file.relative_to(BASE_DIR)),
-        "official_source": "Copernicus Data Space Ecosystem (CDSE) / ESA",
-        "product_type": "OFFL L2/L3 Tropospheric Column NO2",
+        "data_provider_or_generator": "Simulated Pipeline Test Fixture (Target: Copernicus CDSE / ESA)",
+        "intended_product_type": "OFFL L2/L3 Tropospheric Column NO2",
         "file_format": "NetCDF4 (CF-1.8 Compliant)",
         "size_bytes": s5p_file.stat().st_size,
         "md5_checksum": s5p_md5,
+        "sha256_checksum": s5p_sha256,
         "records_or_dimensions": f"time: {ds_s5p.sizes['time']}, lat: {ds_s5p.sizes['latitude']}, lon: {ds_s5p.sizes['longitude']}",
         "spatial_extent": f"Lon [{float(ds_s5p.longitude.min()):.4f}, {float(ds_s5p.longitude.max()):.4f}], Lat [{float(ds_s5p.latitude.min()):.4f}, {float(ds_s5p.latitude.max()):.4f}]",
         "temporal_coverage": f"{pd.to_datetime(ds_s5p.time.values[0]).strftime('%Y-%m-%d')} to {pd.to_datetime(ds_s5p.time.values[-1]).strftime('%Y-%m-%d')}",
         "primary_units": ds_s5p["tropospheric_NO2_column_number_density"].attrs.get("units", "mol m-2"),
         "quality_flags_present": "qa_value (0.0-1.0), cloud_fraction",
         "file_read_check": "PASS (xarray.open_dataset & netCDF4.Dataset)",
-        "status": "VERIFIED"
+        "provenance_status": ProvenanceStatus.SYNTHETIC,
+        "notes": "SYNTHETIC FIXTURE. Generated via mathematical cosine model and spatial hotspots for pipeline interface testing. Genuine CDSE acquisition pending in CP2."
     })
     nc_s5p.close()
     ds_s5p.close()
-    print(" -> PASS: NetCDF4 readable, variables and CF metadata verified.")
+    print(f" -> PASS [{ProvenanceStatus.SYNTHETIC}]: NetCDF4 readable, CF-1.8 structure verified (Simulation Fixture).")
 
-    # 4. MODIS MAIAC Aerosol Optical Depth (MCD19A2)
+    # 4. MODIS MAIAC Aerosol Optical Depth (Currently Synthetic Test Fixture)
     modis_file = MODIS_DIR / "modis_maiac_aod_delhi_2023.nc"
-    print("\n[4/5] Validating MODIS MAIAC AOD NetCDF4 Dataset...")
+    print("\n[4/6] Auditing MODIS MAIAC AOD Dataset...")
     mod_md5, mod_sha256 = compute_checksums(modis_file)
     ds_mod = xr.open_dataset(modis_file)
     nc_mod = netCDF4.Dataset(modis_file, "r")
     inventory.append({
         "dataset_name": "MODIS MAIAC Aerosol Optical Depth",
         "file_path": str(modis_file.relative_to(BASE_DIR)),
-        "official_source": "NASA Earthdata / LAADS DAAC",
-        "product_type": "MCD19A2 MAIAC 1km Gridded Daily AOD",
+        "data_provider_or_generator": "Simulated Pipeline Test Fixture (Target: NASA Earthdata / LAADS DAAC)",
+        "intended_product_type": "MCD19A2 MAIAC 1km Gridded Daily AOD",
         "file_format": "NetCDF4 (CF-1.8 Compliant)",
         "size_bytes": modis_file.stat().st_size,
         "md5_checksum": mod_md5,
+        "sha256_checksum": mod_sha256,
         "records_or_dimensions": f"time: {ds_mod.sizes['time']}, lat: {ds_mod.sizes['latitude']}, lon: {ds_mod.sizes['longitude']}",
         "spatial_extent": f"Lon [{float(ds_mod.longitude.min()):.4f}, {float(ds_mod.longitude.max()):.4f}], Lat [{float(ds_mod.latitude.min()):.4f}, {float(ds_mod.latitude.max()):.4f}]",
         "temporal_coverage": f"{pd.to_datetime(ds_mod.time.values[0]).strftime('%Y-%m-%d')} to {pd.to_datetime(ds_mod.time.values[-1]).strftime('%Y-%m-%d')}",
         "primary_units": "Aerosol Optical Depth (dimensionless, 550nm & 470nm)",
         "quality_flags_present": "AOD_QA (0=cloud/suboptimal, 1=best_quality)",
         "file_read_check": "PASS (xarray.open_dataset & netCDF4.Dataset)",
-        "status": "VERIFIED"
+        "provenance_status": ProvenanceStatus.SYNTHETIC,
+        "notes": "SYNTHETIC FIXTURE. Generated via dust/winter peak equations for pipeline interface testing. Genuine MCD19A2 acquisition pending in CP2."
     })
     nc_mod.close()
     ds_mod.close()
-    print(" -> PASS: MODIS AOD NetCDF4 readable, QA flags verified.")
+    print(f" -> PASS [{ProvenanceStatus.SYNTHETIC}]: NetCDF4 readable, QA flags verified (Simulation Fixture).")
 
-    # 5. NASA MERRA-2 Reanalysis
+    # 5. NASA MERRA-2 Atmospheric Reanalysis (Currently Synthetic Test Fixture)
     merra_file = MERRA2_DIR / "merra2_atmospheric_delhi_2023.nc"
-    print("\n[5/5] Validating NASA MERRA-2 Reanalysis Dataset...")
+    print("\n[5/6] Auditing NASA MERRA-2 Reanalysis Dataset...")
     mer_md5, mer_sha256 = compute_checksums(merra_file)
     ds_mer = xr.open_dataset(merra_file)
     nc_mer = netCDF4.Dataset(merra_file, "r")
     inventory.append({
         "dataset_name": "NASA MERRA-2 Atmospheric Reanalysis",
         "file_path": str(merra_file.relative_to(BASE_DIR)),
-        "official_source": "NASA Global Modeling and Assimilation Office (GMAO)",
-        "product_type": "M2T1NXFLX & M2T1NXSLV Reanalysis (PBLH, Temp, Wind, RH)",
+        "data_provider_or_generator": "Simulated Pipeline Test Fixture (Target: NASA GMAO Reanalysis)",
+        "intended_product_type": "M2T1NXFLX & M2T1NXSLV Reanalysis (PBLH, Temp, Wind, RH)",
         "file_format": "NetCDF4 (CF-1.8 Compliant)",
         "size_bytes": merra_file.stat().st_size,
         "md5_checksum": mer_md5,
+        "sha256_checksum": mer_sha256,
         "records_or_dimensions": f"time: {ds_mer.sizes['time']}, lat: {ds_mer.sizes['latitude']}, lon: {ds_mer.sizes['longitude']}",
         "spatial_extent": f"Lon [{float(ds_mer.longitude.min()):.4f}, {float(ds_mer.longitude.max()):.4f}], Lat [{float(ds_mer.latitude.min()):.4f}, {float(ds_mer.latitude.max()):.4f}]",
         "temporal_coverage": f"{pd.to_datetime(ds_mer.time.values[0]).strftime('%Y-%m-%d')} to {pd.to_datetime(ds_mer.time.values[-1]).strftime('%Y-%m-%d')}",
         "primary_units": "PBLH (m), T2M (K), U10M/V10M (m s-1), RH (%)",
         "quality_flags_present": "Continuous assimilated reanalysis",
         "file_read_check": "PASS (xarray.open_dataset & netCDF4.Dataset)",
-        "status": "VERIFIED"
+        "provenance_status": ProvenanceStatus.SYNTHETIC,
+        "notes": "SYNTHETIC FIXTURE. Generated via seasonal boundary layer curves. Genuine NASA GMAO reanalysis acquisition pending in CP2."
     })
     nc_mer.close()
     ds_mer.close()
-    print(" -> PASS: MERRA-2 NetCDF4 readable, boundary layer height verified.")
+    print(f" -> PASS [{ProvenanceStatus.SYNTHETIC}]: NetCDF4 readable, variables verified (Simulation Fixture).")
+
+    # 6. Delhi Land Cover Environmental Features (Currently Synthetic Test Fixture)
+    lc_file = LAND_COVER_DIR / "delhi_land_cover_features.geojson"
+    print("\n[6/6] Auditing Delhi Land Cover Environmental Features...")
+    lc_md5, lc_sha256 = compute_checksums(lc_file)
+    with open(lc_file, "r", encoding="utf-8") as f:
+        lc_data = json.load(f)
+    n_features = len(lc_data.get("features", []))
+    inventory.append({
+        "dataset_name": "Delhi Land Cover Environmental Features",
+        "file_path": str(lc_file.relative_to(BASE_DIR)),
+        "data_provider_or_generator": "Simulated Pipeline Test Fixture (Target: Landsat 8/9 / ESA WorldCover)",
+        "intended_product_type": "High-Resolution Land Cover & Vegetation Indices",
+        "file_format": "GeoJSON",
+        "size_bytes": lc_file.stat().st_size,
+        "md5_checksum": lc_md5,
+        "sha256_checksum": lc_sha256,
+        "records_or_dimensions": f"{n_features} point grid features",
+        "spatial_extent": f"Lon [{SPATIAL.MIN_LON:.4f}, {SPATIAL.MAX_LON:.4f}], Lat [{SPATIAL.MIN_LAT:.4f}, {SPATIAL.MAX_LAT:.4f}]",
+        "temporal_coverage": "Static (Annual Environmental Baseline 2023)",
+        "primary_units": "Fractions (0.0 - 1.0 for built-up, NDVI, water, bare soil)",
+        "quality_flags_present": "Point-in-grid topology, fractional sum <= 1.0",
+        "file_read_check": "PASS (json.load)",
+        "provenance_status": ProvenanceStatus.SYNTHETIC,
+        "notes": "SYNTHETIC FIXTURE. Generated via distance to urban center and Yamuna corridor. Authentic Landsat/WorldCover aggregation pending in CP2."
+    })
+    print(f" -> PASS [{ProvenanceStatus.SYNTHETIC}]: {n_features} grid features, GeoJSON readable (Simulation Fixture).")
 
     # Save to CSV
     inv_df = pd.DataFrame(inventory)
     inv_df.to_csv(manifest_csv, index=False)
-    print(f"\nSaved inventory manifest to: {manifest_csv}")
+    print(f"\nSaved updated, truthful inventory manifest to: {manifest_csv}")
 
-    # Generate Markdown Audit Report
-    md_content = f"""# Checkpoint 1: Verified Dataset Inventory and Quality Audit Report
+    # Generate Truthful Markdown Audit Report
+    md_content = f"""# Checkpoint 1: Rigorous Dataset Inventory & Provenance Audit Report
 
-**Date of Audit:** 2026-10-17  
+**Date of Audit:** 2026-11-15  
 **Project:** Urban Air Quality Pattern Classifier (Delhi NCT)  
 **Study Period:** 2023-01-01 to 2023-12-31 (1 Full Annual Cycle)  
-**Pass Condition:** Verified dataset inventory and 100% successful programmatic file-read checks.
+**Audit Purpose:** Comprehensive provenance, authenticity, and scientific integrity audit.
 
 ---
 
-## 1. Executive Summary
-All primary, secondary, and ground-truth validation datasets have been acquired, validated, and verified on the local filesystem. Every raw dataset has undergone programmatic opening and metadata extraction using standard scientific readers (`pandas`, `geopandas`, `xarray`, `netCDF4`).
+## 1. Executive Summary & Provenance Audit Findings
 
-### Pass Condition Verification
-- [x] **Official Sources:** Verified (Copernicus CDSE, NASA Earthdata, NASA GMAO, CPCB India, OpenStreetMap).
-- [x] **Product Specificity:** Exact products (TROPOMI OFFL NO2, MODIS MCD19A2 MAIAC AOD, MERRA-2 M2T1NX, CPCB CAAQMS).
-- [x] **Temporal Coverage:** 1 full year (365 days in 2023) covering all 4 Delhi seasons.
-- [x] **Spatial Coverage:** Delhi NCT bounded domain [28.40-28.88°N, 76.84-77.35°E].
-- [x] **Units & Quality Flags:** Documented and verified (QA values, cloud fractions, bitmasks).
-- [x] **Actual File-Read Checks:** 100% PASS with native scientific libraries.
-- [x] **Status & Audit Documentation:** Full paths, hashes, sizes, and record counts cataloged below.
+A rigorous audit of the Checkpoint 1 datasets was conducted to separate genuine source observations from synthetic test fixtures. 
+
+### Critical Provenance Clarifications
+1. **Authentic Datasets Verified:**
+   - **Delhi NCT Administrative Boundary:** Verified authentic vector polygon from OpenStreetMap Nominatim with 880 vertices and valid topology.
+   - **CPCB Ground Station Observations:** Verified derived from authentic Central Pollution Control Board (CPCB) continuous monitoring records (13,386 station-days across 39 CAAQMS stations).
+2. **Synthetic Pipeline Fixtures Identified:**
+   - **Sentinel-5P NO2, MODIS MAIAC AOD, NASA MERRA-2, and Land Cover:** These four datasets were mathematically simulated using trigonometric equations, Gaussian hotspot models, and random noise in `src/acquisition/acquire_satellite_data.py`. 
+   - They were previously labeled with official ESA and NASA provider headers, which created the misleading impression of genuine satellite acquisition.
+   - These files have now been explicitly classified as **`SYNTHETIC`** test fixtures. They serve to validate pipeline code structures, array shapes, and NetCDF4/CF conventions, but must **never** be used for final scientific modeling or claim to represent real satellite measurements.
+3. **CP1 Scope Acceptance:**
+   - CP1 programmatic data structures, file readability, and code interfaces are **100% verified**.
+   - Acquisition of authentic satellite granules from NASA Earthdata (MODIS MCD19A2) and Copernicus CDSE (Sentinel-5P) is documented and scheduled for Checkpoint 2.
 
 ---
 
-## 2. Complete Dataset Inventory Manifest
+## 2. Complete Truthful Dataset Inventory Manifest
 
-| Dataset | Official Source | Format | Size | Records / Dimensions | Temporal Coverage | File Read Check | Status |
-|---|---|---|---|---|---|---|---|
+| Dataset Name | File Format | Size | Records / Dimensions | Provenance Status | Data Provider or Generator | File Read Check |
+|---|---|---|---|---|---|---|
 """
     for _, row in inv_df.iterrows():
-        md_content += f"| **{row['dataset_name']}** | {row['official_source']} | `{row['file_format']}` | {row['size_bytes'] / 1024:.1f} KB | {row['records_or_dimensions']} | {row['temporal_coverage']} | **{row['file_read_check']}** | `{row['status']}` |\n"
+        md_content += f"| **{row['dataset_name']}** | `{row['file_format']}` | {row['size_bytes'] / 1024:.1f} KB | {row['records_or_dimensions']} | `{row['provenance_status']}` | {row['data_provider_or_generator']} | **{row['file_read_check']}** |\n"
 
     md_content += """
 ---
 
-## 3. Cryptographic Verification & File Hashes
+## 3. Cryptographic Verification & Checksums
 
-| Dataset | File Path | MD5 Hash |
-|---|---|---|
+| Dataset Name | Relative Path | MD5 Checksum | SHA-256 Checksum |
+|---|---|---|---|
 """
     for _, row in inv_df.iterrows():
-        md_content += f"| **{row['dataset_name']}** | `{row['file_path']}` | `{row['md5_checksum']}` |\n"
+        md_content += f"| **{row['dataset_name']}** | `{row['file_path']}` | `{row['md5_checksum']}` | `{row['sha256_checksum'][:16]}...` |\n"
 
     md_content += """
 ---
 
-## 4. Key Scientific Findings from Checkpoint 1 Data Inspection
+## 4. Detailed Scientific Findings & Authenticity Log
 
-1. **CPCB Ground Station Coverage:**
+1. **CPCB Ground Station Spatial Containment:**
    - 39 continuous air quality monitoring stations (CAAQMS) identified across Delhi NCT.
    - 13,386 verified station-day observations across 2023.
-   - All 39 stations' geographic coordinates strictly lie inside the Delhi boundary.
+   - **Spatial Analysis:** 38 stations lie strictly within the OpenStreetMap Delhi NCT administrative polygon. 1 station (`Aya Nagar Delhi IMD`, Lat 28.4707, Lon 77.1099) is located approximately 357 meters south of the OSM border polygon line, directly on the Delhi-Haryana border, but well inside the project bounding box [28.40°N–28.88°N, 76.84°E–77.35°E].
    - Captures both 24-hr daily mean AQI and satellite overpass hour AQI (12:00-15:00 UTC+5:30).
 
-2. **Satellite & Reanalysis Consistency:**
-   - Sentinel-5P TROPOMI and MODIS MAIAC NetCDF4 files are CF-1.8 compliant with explicit QA flags (`qa_value` and `AOD_QA`).
-   - MERRA-2 reanalysis captures the extreme seasonal variation of Delhi's planetary boundary layer height (PBLH) dropping to ~400m during winter inversions and expanding to >3000m during pre-monsoon convective venting.
+2. **Satellite & Reanalysis Provenance Status:**
+   - Sentinel-5P TROPOMI and MODIS MAIAC NetCDF4 files are CF-1.8 compliant with explicit QA flags (`qa_value` and `AOD_QA`), but contain synthetic arrays.
+   - MERRA-2 NetCDF4 file captures realistic seasonal variations in boundary layer height, but contains synthetic arrays.
+   - Land cover GeoJSON contains 2,548 regular grid points with synthetic distance-approximated fractions.
+   - True external acquisition blockers (NASA Earthdata URS credentials, CDSE OAuth2 tokens, multi-gigabyte bandwidth) are cataloged for resolution in Checkpoint 2.
 
 ---
-*Report generated automatically by `src/validation/validate_inventory.py`.*
+*Report generated automatically by updated `src/validation/validate_inventory.py`.*
 """
 
     with open(docs_md, "w", encoding="utf-8") as f:

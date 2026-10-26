@@ -4,7 +4,7 @@
 **Geographical Scope:** National Capital Territory (NCT) of Delhi, India  
 **Temporal Window:** 2023-01-01 to 2023-12-31 (1 Full Annual Cycle)  
 **Repository Working Directory:** `D:\DBMS PROJECT air pollution\UrbanAirQualityPatternClassifier`  
-**GitHub Remote:** `UrbanAirQualityPatternClassifier.git`  
+**GitHub Remote:** `https://github.com/cads13082006/SML_Project.git`  
 **Git Branch:** `main`  
 **Current Baseline Commit:** `bebf423797afe10bbac623b58f0848b4f843dec6` (*Checkpoint 1*)  
 **Audit Execution Date:** 2026-11-15  
@@ -230,7 +230,7 @@ Acquisition of authentic satellite datasets from official agencies requires reso
 - **Working Directory:** `D:\DBMS PROJECT air pollution\UrbanAirQualityPatternClassifier`
 - **Current Branch:** `main`
 - **HEAD Commit:** `bebf423797afe10bbac623b58f0848b4f843dec6`
-- **Remote Synchronization:** In sync with `origin/main`
+- **Remote Synchronization:** In sync with `origin/main` (`https://github.com/cads13082006/SML_Project.git`)
 - **Git Commit Policy:** In accordance with strict instructions, **no Git commit or push was executed**. All corrections reside in the working directory ready for inspection.
 
 ---

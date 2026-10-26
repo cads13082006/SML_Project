@@ -3,7 +3,7 @@
 **Date of Reset:** 2026-11-15  
 **Project:** Urban Air Quality Pattern Classifier (`UrbanAirQualityPatternClassifier`)  
 **Repository Working Directory:** `D:\DBMS PROJECT air pollution\UrbanAirQualityPatternClassifier`  
-**GitHub Remote URL:** `UrbanAirQualityPatternClassifier.git`  
+**GitHub Remote URL:** `https://github.com/cads13082006/SML_Project.git`  
 **Git Branch:** `main`  
 **Verified Baseline Commit:** `bebf423797afe10bbac623b58f0848b4f843dec6` (*Checkpoint 1*)  
 **Status:** **100% COMPLETE & VERIFIED**
@@ -104,7 +104,7 @@ Execution of `python src/validation/validate_inventory.py` succeeded with **5/5 
 
 - **Branch:** `main`
 - **HEAD Commit:** `bebf423797afe10bbac623b58f0848b4f843dec6`
-- **Remote Synchronization:** Up to date with `origin/main`
+- **Remote Synchronization:** Up to date with `origin/main` (`https://github.com/cads13082006/SML_Project.git`)
 - **Git History:** Completely unmodified; no rewrites, no force-pushes, no deleted commits.
 
 ---

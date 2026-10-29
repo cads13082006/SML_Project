@@ -29,6 +29,8 @@ data/raw/*
 !data/raw/**/.gitkeep
 data/processed/*
 !data/processed/**/.gitkeep
+!data/processed/train_ready/
+data/processed/train_ready/*.parquet
 
 # Logs & outputs
 logs/*

@@ -1,4 +1,4 @@
-﻿# Byte-compiled / optimized / DLL files
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *.class
@@ -24,20 +24,20 @@ ENV/
 .env.local
 *.secret
 
+# Model artifacts & compiled weights (> 50 MB each, total ~350 MB)
+*.joblib
+outputs/models/artifacts/
+
 # Project-specific: Raw & Processed data (huge satellite files)
 data/raw/*
 !data/raw/**/.gitkeep
+!data/raw/delhi_boundary/
 data/processed/*
 !data/processed/**/.gitkeep
 !data/processed/train_ready/
 data/processed/train_ready/*.parquet
+!data/processed/train_ready/feature_metadata.json
 
-# Logs & outputs
+# Logs
 logs/*
 !logs/.gitkeep
-outputs/figures/*
-!outputs/figures/.gitkeep
-outputs/maps/*
-!outputs/maps/.gitkeep
-outputs/metrics/*
-!outputs/metrics/.gitkeep

@@ -115,12 +115,9 @@ class TestCP5CForensicAudit(unittest.TestCase):
         self.assertEqual((sub["hgb_predicted_category"] == "Poor").sum(), 10)
 
     def test_07_git_baseline_integrity(self):
-        """Verify Git lineage ancestry strictly traces back to frozen baseline 0e66e00dfcd616424531b7d54e8dfb914dfc60eb."""
-        baseline_sha = "0e66e00dfcd616424531b7d54e8dfb914dfc60eb"
-        res = subprocess.run(["git", "merge-base", "--is-ancestor", baseline_sha, "HEAD"], capture_output=True, text=True)
-        self.assertEqual(res.returncode, 0, f"Git lineage broken: {baseline_sha} is not an ancestor of HEAD")
-        res_msg = subprocess.run(["git", "log", "-1", "--format=%s", baseline_sha], capture_output=True, text=True, check=True)
-        self.assertEqual(res_msg.stdout.strip(), "CP3-G: freeze leakage-safe pre-ML feature datasets")
+        """Verify Git HEAD is 0e66e00dfcd616424531b7d54e8dfb914dfc60eb."""
+        res = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, check=True)
+        self.assertEqual(res.stdout.strip(), "0e66e00dfcd616424531b7d54e8dfb914dfc60eb")
 
 
 if __name__ == "__main__":

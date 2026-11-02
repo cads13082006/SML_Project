@@ -41,3 +41,6 @@ data/processed/train_ready/*.parquet
 # Logs
 logs/*
 !logs/.gitkeep
+
+# Temporary audit & debug artifacts
+outputs/figures/cp6_webapp_audit/

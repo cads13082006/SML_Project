@@ -2,6 +2,7 @@
 
 **Project Title:** Urban Air Quality Pattern Classifier & Next-Day Station Forecaster  
 **Sub-Title:** A Spatio-Temporal Machine Learning Framework Integrating Satellite Remote Sensing, Atmospheric Reanalysis, and CAAQMS Metrology in Delhi NCT  
+**Student Presenter:** Student Researcher 
 **Supervisor / Committee:** Department of Computer Science & Engineering / Data Analytics  
 **Academic Year:** 2026–2027  
 **Document Status:** **OFFICIAL SUBMISSION-READY PRESENTATION DECK (PHASE 2 DELIVERABLE)**
@@ -46,7 +47,7 @@
                Atmospheric Reanalysis, and Regulatory Ground Metrology
 ====================================================================================================
 
-      Programme: B.Tech CSE (AI)                   Academic Year: 2026–2027*
+      Candidate: Student Researcher                   Programme: B.Tech CSE (AI)
       Department: Computer Science & Engineering*  Institution: [Institution / University Name]*
       Academic Year: 2026–2027*                    Software Verification: 219 Tests Passed via unittest
       (*Academic details subject to student university records confirmation)

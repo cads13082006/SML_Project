@@ -130,7 +130,7 @@ def predict_cell_day(
         model_meta = {
             "name": "Option A: Threshold-Shifted ExtraTrees",
             "version": "v2.0-optionA-acc69.01",
-            "validated_accuracy": "74.23%",
+            "validated_accuracy": "69.01%",
             "severe_recall": "83.70%",
             "decision_threshold_severe": 0.30,
             "status": "Production Champion"

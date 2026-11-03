@@ -1,6 +1,7 @@
 # INTERNAL ORIGINALITY AND CITATION SELF-AUDIT
 
 **Project Title:** Urban Air Quality Pattern Classifier & Next-Day Station Forecaster  
+**Candidate Name:** Student Researcher  
 **Programme / Degree:** Bachelor of Technology (B.Tech) in Computer Science & Engineering (Artificial Intelligence) [B.Tech CSE (AI)]  
 **Department:** Department of Computer Science & Engineering *(Subject to student institutional confirmation)*  
 **Institution / University:** *[Institution / University Name — For Student Confirmation]*  
@@ -115,7 +116,7 @@ In alignment with university academic integrity directives regarding generative 
 │ & Responsibility:   selection, decision-threshold calibration (Option A τ = 0.30),               │
 │                     separation of production and research pipelines, review of data integrity,   │
 │                     and final submission approvals—were directed, reviewed, and finalized by     │
-│                     the student research team.                                                   │
+│                     the student researcher (Student Researcher).                                    │
 │ Verifiability:      Reported pipeline behaviors are backed by reproducible software tests        │
 │                     (219 automated unit tests via python -m unittest) in codebase.                      │
 └──────────────────────────────────────────────────────────────────────────────────────────────────┘

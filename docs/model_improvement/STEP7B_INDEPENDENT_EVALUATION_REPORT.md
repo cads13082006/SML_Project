@@ -164,6 +164,6 @@ Severe              0             0         5    13        256     552   <-- 552
 
 Step 7B has successfully established independent empirical evaluation across both held-out 2022 and historical 2023.
 
-### Recommended Choices for Project Team & Mentor:
+### Recommended Choices for Student & Mentor:
 1. **Option 1 (Production Promotion of C9 Forecaster):** Package the C9 Dual-Head Forecaster as the verified production forecaster artifact (`v3.1-dualhead-production`), updating the dashboard Page 7 to display both Head 1 numeric forecast with conformal intervals and Head 2 category probabilities.
 2. **Option 2 (Proceed to Priority 2 — Spatial Classifier):** Leave the Forecaster frozen with its validated dual-head metrics, and now turn 100% of focus to maximizing the accuracy of the **Delhi Spatial Classifier** (Option A baseline: 69.01% Overall Accuracy, 83.70% Severe Recall).

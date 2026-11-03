@@ -26,7 +26,7 @@ The Git HEAD moved from `007a286` to `db073a7` as a direct result of explicit us
 > *"Perform the FINAL PROJECT COMMIT AND PUSH for UrbanAirQualityPatternClassifier.  
 > I explicitly authorize committing and pushing all completed CP6-A, CP6-B, and CP6-C work.  
 > Repository: `D:\DBMS PROJECT air pollution\UrbanAirQualityPatternClassifier`  
-> Remote: `UrbanAirQualityPatternClassifier.git`  
+> Remote: `https://github.com/cads13082006/SML_Project.git`  
 > Current expected baseline: `007a28687c887c6df1ec10fc845a0a2b182348c1`"*
 
 ### 1.3 Inspection of Changes in `db073a7`

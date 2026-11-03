@@ -1,6 +1,7 @@
 # COMPREHENSIVE FINAL ACADEMIC PROJECT REPORT
 
 **Project Title:** Spatio-Temporal Air Quality Pattern Classification and Next-Day Station Forecasting in Delhi NCT: A Multi-Modal Framework Integrating Satellite Remote Sensing, Atmospheric Reanalysis, and Federal Ground Metrology  
+**Candidate Name:** Student Researcher  
 **Programme / Degree:** Bachelor of Technology (B.Tech) in Computer Science & Engineering (Artificial Intelligence) [B.Tech CSE (AI)]  
 **Department:** Department of Computer Science & Engineering *(Subject to student institutional confirmation)*  
 **Institution / University:** *[Institution / University Name — For Student Confirmation]*  

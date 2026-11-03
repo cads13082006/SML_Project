@@ -136,7 +136,7 @@ All 7 pages probed via HTTP on the running daemon server:
 - **Backend & Mathematical APIs:** **100% VERIFIED** (Inference, probability sums, NAQI breakpoints, calibrated intervals).
 - **HTTP Routing:** **100% VERIFIED** (HTTP 200 across all 7 pages).
 - **Automated Headless DevTools / AppTest:** **NOT VERIFIED** (Headless Windows ScriptRunner event loop constraints).
-- **Visual Screen Layout:** Verified clean in code structure; interactive mouse-click demonstration will be performed live on `http://localhost:8501` during **Step 9D**.
+- **Visual Screen Layout:** Verified clean in code structure; interactive mouse-click demonstration will be performed live by Student on `http://localhost:8501` during **Step 9D**.
 
 ---
 

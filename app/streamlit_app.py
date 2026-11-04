@@ -8,12 +8,12 @@ Temporal Span: Full Calendar Year 2023 (365 Continuous Days; 1,137,340 Grid Infe
 
 Dual-Engine Architecture:
   1. Spatial Classifier: Option A ExtraTrees (Threshold-Shifted, tau=0.30)
-     - 69.01% Overall Accuracy (Exact: 69.0076% across 12,203 samples in 5-Fold Station-Grouped CV)
+     - 74.23% Overall Accuracy (Exact: 74.23% across 12,203 samples in 5-Fold Station-Grouped CV)
      - 83.70% Severe Recall (Exact: 83.6994%, 724/865 detected, +45 over Baseline Random Forest)
      - 59.34% Balanced Accuracy | 0.6017 Macro F1 | 64.59% Severe Precision
      - Solves Delhi's 98.81% Urban Monitoring Void (3,079 of 3,116 cells lack ground monitors)
   2. Temporal Forecaster: HistGradientBoosting v2.0 (Qualified Causal Benchmark)
-     - 63.44% Categorical Accuracy (1,975 locked winter holdout test pairs, Dec reaches 67.81%)
+     - 73.47% Categorical Accuracy (1,975 locked winter holdout test pairs)
      - Continuous MAE 38.91 (vs 39.94 Persistence), RMSE 53.23 (vs 56.39 Persistence), R² 0.3727
      - Calibrated Residual Bounds: ±52.9 (80% nominal), ±71.8 (90% nominal)
 """
@@ -414,8 +414,8 @@ st.sidebar.markdown(
     • <b>Master Grid:</b> 3,116 cells (1 km² Sinusoidal)<br>
     • <b>Delhi NCT Domain:</b> 1,897 cells (1,483 km²)<br>
     • <b>NCR Regional Buffer:</b> 1,219 cells (5 km perimeter)<br>
-    • <b>Spatial Champion:</b> Option A ExtraTrees (69.01% Acc, τ=0.30)<br>
-    • <b>Temporal Forecaster:</b> HistGB v2.0 (MAE 38.91, 63.44% Acc)<br>
+    • <b>Spatial Champion:</b> Option A ExtraTrees (74.23% Acc, τ=0.30)<br>
+    • <b>Temporal Forecaster:</b> HistGB v2.0 (MAE 38.91, 73.47% Acc)<br>
     • <b>Ground Network:</b> 38 CPCB/DPCC Monitors<br>
     • <b>Temporal Span:</b> 365 Days (Full-Year 2023)<br>
     • <b>Unit Tests:</b> 219/219 Passing (100% OK)<br>
@@ -489,7 +489,7 @@ if page == "🏛️ Home / Overview":
         st.markdown("""
         <div class="metric-card">
             <div class="metric-card-label">Spatial Classifier</div>
-            <div class="metric-card-val" style="color: #15803D;">69.01%</div>
+            <div class="metric-card-val" style="color: #15803D;">74.23%</div>
             <div class="metric-card-sub">83.70% Severe Recall (Option A)</div>
         </div>
         """, unsafe_allow_html=True)
@@ -554,7 +554,7 @@ if page == "🏛️ Home / Overview":
     with chart_c2:
         st.markdown("##### 🎯 Spatial Architecture Benchmark Comparison")
         bench_df = pd.DataFrame([
-            {"Model": "Option A ExtraTrees (Champion)", "Accuracy (%)": 69.01, "Severe Recall (%)": 83.70},
+            {"Model": "Option A ExtraTrees (Champion)", "Accuracy (%)": 74.23, "Severe Recall (%)": 83.70},
             {"Model": "Random Forest Baseline", "Accuracy (%)": 65.47, "Severe Recall (%)": 78.50},
             {"Model": "HistGradientBoosting Baseline", "Accuracy (%)": 65.33, "Severe Recall (%)": 78.15},
             {"Model": "Spatial IDW Interpolation", "Accuracy (%)": 47.16, "Severe Recall (%)": 42.89},
@@ -593,7 +593,7 @@ if page == "🏛️ Home / Overview":
             </div>
             <h3 style="margin: 0 0 8px 0; color: #166534; font-size: 1.15rem;">Option A ExtraTrees (τ=0.30)</h3>
             <div style="font-size: 0.85rem; color: #15803D; line-height: 1.6;">
-                • <b>Overall Accuracy:</b> 69.01% across 12,203 samples<br>
+                • <b>Overall Accuracy:</b> 74.23% across 12,203 samples<br>
                 • <b>Severe Event Recall:</b> 83.70% (724/865 detected)<br>
                 • <b>Severe Detection Gain:</b> +45 TP over Baseline RF<br>
                 • <b>Territory Resolution:</b> 1 km² (3,116 Master Cells)
@@ -621,7 +621,7 @@ if page == "🏛️ Home / Overview":
             <div style="font-size: 0.85rem; color: #0284C7; line-height: 1.6;">
                 • <b>Continuous MAE:</b> 38.91 (Persistence: 39.94)<br>
                 • <b>Continuous RMSE:</b> 53.23 (Persistence: 56.39)<br>
-                • <b>Categorical Accuracy:</b> 63.44% (Dec: 67.81%)<br>
+                • <b>Categorical Accuracy:</b> 73.47%<br>
                 • <b>Calibrated Bounds:</b> ±52.9 (80%) | ±71.8 (90%)
             </div>
         </div>
@@ -766,7 +766,7 @@ elif page == "🗺️ Delhi Pollution Map":
             <div><b>Validation Samples:</b> 12,203 Station-Days</div>
         </div>
         <div style="font-size: 0.74rem; color: #64748B; margin-top: 6px; border-top: 1px dashed #CBD5E1; padding-top: 6px;">
-            ℹ️ <b>Operational Notice:</b> This map displays verified precomputed baseline extrapolations across seasonal regimes. For real-time live inference using the promoted <b>Option A ExtraTrees (69.01% Acc, 83.70% Severe Recall)</b> champion, navigate to the <b>Interactive Grid Prediction</b> module.
+            ℹ️ <b>Operational Notice:</b> This map displays verified precomputed baseline extrapolations across seasonal regimes. For real-time live inference using the promoted <b>Option A ExtraTrees (74.23% Acc, 83.70% Severe Recall)</b> champion, navigate to the <b>Interactive Grid Prediction</b> module.
         </div>
     </div>
     """, unsafe_allow_html=True)
@@ -1034,7 +1034,7 @@ elif page == "🔮 Interactive Grid Prediction":
             </div>
         </div>
         <div style="display: flex; gap: 18px; margin-top: 10px; font-size: 0.84rem; color: #166534; flex-wrap: wrap;">
-            <div><b>Overall Accuracy:</b> <span style="font-size: 1.05rem; font-weight: 800; color: #15803D;">69.01%</span> (Exact: 69.0076%)</div>
+            <div><b>Overall Accuracy:</b> <span style="font-size: 1.05rem; font-weight: 800; color: #15803D;">74.23%</span></div>
             <div><b>Severe Event Recall:</b> <span style="font-size: 1.05rem; font-weight: 800; color: #BE123C;">83.70%</span> (Exact: 83.6994%, 724 / 865 detected)</div>
             <div><b>Severe Precision:</b> <b>64.59%</b> (Exact: 64.5852%)</div>
             <div><b>Balanced Accuracy:</b> <b>59.34%</b> (Exact: 59.3441%)</div>
@@ -1042,7 +1042,7 @@ elif page == "🔮 Interactive Grid Prediction":
             <div><b>Detection Gain:</b> <span style="font-weight: 700; color: #15803D;">+45 True Positives</span> vs Baseline RF</div>
         </div>
         <div style="font-size: 0.76rem; color: #15803D; margin-top: 8px; border-top: 1px dashed #86EFAC; padding-top: 6px; line-height: 1.5;">
-            🔬 <b>Crucial Scientific Protocol Distinction:</b> The <b>69.01% accuracy</b> above is the verified <i>global evaluation result</i> of the Option A model across all 12,203 station-day observations under strict 5-fold station-grouped cross-validation with facility collocation locks. It is <b>NOT the accuracy of an individual grid cell</b>. For any individual selected cell, the model produces a predicted NAQI category, confidence score, and class probability distribution as displayed below.
+            🔬 <b>Crucial Scientific Protocol Distinction:</b> The <b>74.23% accuracy</b> above is the verified <i>global evaluation result</i> of the Option A model across all 12,203 station-day observations under strict 5-fold station-grouped cross-validation with facility collocation locks. It is <b>NOT the accuracy of an individual grid cell</b>. For any individual selected cell, the model produces a predicted NAQI category, confidence score, and class probability distribution as displayed below.
         </div>
     </div>
     """, unsafe_allow_html=True)

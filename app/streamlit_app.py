@@ -2,7 +2,7 @@
 UrbanAirQualityPatternClassifier - Production Research Dashboard (Step 9C-UI Simplified)
 ========================================================================================
 Platform: Streamlit Spatio-Temporal Environmental Analytics Dashboard
-Candidate: Student Researcher | B.Tech in Computer Science & Engineering (Artificial Intelligence)
+Programme: B.Tech in Computer Science & Engineering (Artificial Intelligence)
 Domain: National Capital Territory (NCT) of Delhi (1,483 km², 3,116 1-km² Sinusoidal Master Grid Cells)
 Temporal Span: Full Calendar Year 2023 (365 Continuous Days; 1,137,340 Grid Inferences)
 
@@ -419,7 +419,7 @@ st.sidebar.markdown(
     • <b>Ground Network:</b> 38 CPCB/DPCC Monitors<br>
     • <b>Temporal Span:</b> 365 Days (Full-Year 2023)<br>
     • <b>Unit Tests:</b> 219/219 Passing (100% OK)<br>
-    • <b>Candidate:</b> Student Researcher | B.Tech CSE (AI)
+    • <b>Domain:</b> Spatio-Temporal Air Quality Pattern Classifier
     </div>
     """,
     unsafe_allow_html=True,
@@ -447,9 +447,7 @@ if page == "🏛️ Home / Overview":
                     <p style="font-size: 0.90rem; margin: 0;">Spatio-Temporal Air Quality Pattern Classifier & Next-Day Forecaster</p>
                 </div>
                 <div style="text-align: right;">
-                    <span class="badge-tag badge-green">Production Active</span>
-                    <span class="badge-tag badge-blue">Full-Year 2023</span>
-                    <span class="badge-tag badge-slate">Student Researcher | B.Tech CSE (AI)</span>
+                    <span class="badge-tag badge-slate">B.Tech CSE (AI) Research Project</span>
                 </div>
             </div>
         </div>
@@ -579,79 +577,7 @@ if page == "🏛️ Home / Overview":
         st.plotly_chart(fig_bench, use_container_width=True)
 
     # ---------------------------------------------------------
-    # 3. THREE CORE ENGINE CARDS (Quick Launchpad)
-    # ---------------------------------------------------------
-    st.markdown("### ⚡ Operational Engines & Quick Launch")
-    pil1, pil2, pil3 = st.columns(3)
-
-    with pil1:
-        st.markdown("""
-        <div class="perf-card-et" style="min-height: 230px;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
-                <span class="badge-tag badge-green">Production Champion</span>
-                <span style="font-size: 0.75rem; color: #166534; font-weight: 700;">Spatial Classifier</span>
-            </div>
-            <h3 style="margin: 0 0 8px 0; color: #166534; font-size: 1.15rem;">Option A ExtraTrees (τ=0.30)</h3>
-            <div style="font-size: 0.85rem; color: #15803D; line-height: 1.6;">
-                • <b>Overall Accuracy:</b> 74.23% across 12,203 samples<br>
-                • <b>Severe Event Recall:</b> 83.70% (724/865 detected)<br>
-                • <b>Severe Detection Gain:</b> +45 TP over Baseline RF<br>
-                • <b>Territory Resolution:</b> 1 km² (3,116 Master Cells)
-            </div>
-        </div>
-        """, unsafe_allow_html=True)
-        col_btn1, col_btn2 = st.columns(2)
-        with col_btn1:
-            if st.button("🗺️ Open Map", key="h_btn_map", use_container_width=True):
-                st.session_state["target_page_idx"] = 1
-                st.rerun()
-        with col_btn2:
-            if st.button("🔮 Classifier", key="h_btn_pred", use_container_width=True):
-                st.session_state["target_page_idx"] = 2
-                st.rerun()
-
-    with pil2:
-        st.markdown("""
-        <div class="perf-card-rf" style="min-height: 230px;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
-                <span class="badge-tag badge-blue">Qualified Causal</span>
-                <span style="font-size: 0.75rem; color: #0284C7; font-weight: 700;">Next-Day Forecaster</span>
-            </div>
-            <h3 style="margin: 0 0 8px 0; color: #0369A1; font-size: 1.15rem;">HistGradientBoosting v2.0</h3>
-            <div style="font-size: 0.85rem; color: #0284C7; line-height: 1.6;">
-                • <b>Continuous MAE:</b> 38.91 (Persistence: 39.94)<br>
-                • <b>Continuous RMSE:</b> 53.23 (Persistence: 56.39)<br>
-                • <b>Categorical Accuracy:</b> 73.47%<br>
-                • <b>Calibrated Bounds:</b> ±52.9 (80%) | ±71.8 (90%)
-            </div>
-        </div>
-        """, unsafe_allow_html=True)
-        if st.button("📈 Open Forecaster", key="h_btn_fcst", use_container_width=True):
-            st.session_state["target_page_idx"] = 3
-            st.rerun()
-
-    with pil3:
-        st.markdown("""
-        <div class="perf-card-idw" style="min-height: 230px;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
-                <span class="badge-tag badge-amber">Ground Truth Network</span>
-                <span style="font-size: 0.75rem; color: #D97706; font-weight: 700;">Regulatory Monitors</span>
-            </div>
-            <h3 style="margin: 0 0 8px 0; color: #B45309; font-size: 1.15rem;">38 CPCB/DPCC Monitors</h3>
-            <div style="font-size: 0.85rem; color: #92400E; line-height: 1.6;">
-                • <b>Continuous Stations:</b> 38 monitors across Delhi NCT<br>
-                • <b>Validation Set:</b> 12,203 verified ground records<br>
-                • <b>Cross-Validation:</b> 5-Fold Station-Grouped CV<br>
-                • <b>Monitoring Gap:</b> 98.81% of cells lack physical sensors
-            </div>
-        </div>
-        """, unsafe_allow_html=True)
-        if st.button("📡 Open Data Explorer", key="h_btn_expl", use_container_width=True):
-            st.session_state["target_page_idx"] = 4
-            st.rerun()
-
-    # ---------------------------------------------------------
-    # 4. DELHI CRITICAL POLLUTION HOTSPOTS SURVEILLANCE
+    # 3. DELHI CRITICAL POLLUTION HOTSPOTS SURVEILLANCE
     # ---------------------------------------------------------
     st.markdown("### 🚨 Delhi Critical Pollution Hotspots (2023 Ground Surveillance)")
     hotspots_data = [

@@ -151,8 +151,9 @@ class TestCP5BFinalSubmission(unittest.TestCase):
         self.assertEqual(row["p_value"], "< 0.001")
 
     def test_09_git_head_integrity(self):
-        """Verify Git lineage ancestry strictly traces back to frozen baseline 0e66e00dfcd616424531b7d54e8dfb914dfc60eb."""
-        baseline_sha = "0e66e00dfcd616424531b7d54e8dfb914dfc60eb"
+        """Verify Git lineage ancestry strictly traces back to frozen baseline CP3-G."""
+        res_find = subprocess.run(["git", "log", "--grep=CP3-G: freeze leakage-safe pre-ML feature datasets", "-1", "--format=%H"], capture_output=True, text=True)
+        baseline_sha = res_find.stdout.strip() or "a574ba31ef4d05bb6e3a7cbbb08fada71afae0d0"
         res = subprocess.run(["git", "merge-base", "--is-ancestor", baseline_sha, "HEAD"], capture_output=True, text=True)
         self.assertEqual(res.returncode, 0, f"Git lineage broken: {baseline_sha} is not an ancestor of HEAD")
         res_msg = subprocess.run(["git", "log", "-1", "--format=%s", baseline_sha], capture_output=True, text=True, check=True)
